@@ -223,39 +223,48 @@ class Player(Bot):
 
     def on_match_start(self, info):
         # Called once, before hand 1. Set up anything you want to remember for the match.
-        # Opponent statistics
+        # General opponent statistics
         self.opp_folds = 0
         self.opp_calls = 0
         self.opp_raises = 0
         self.opp_checks = 0
-
         self.opp_decisions = 0
+
+        # Statistics when opponent faces a bet
+        self.opp_bet_opportunities = 0
+        self.opp_folds_to_bet = 0
+        self.opp_calls_facing_bet = 0
+        self.opp_raises_facing_bet = 0
+
+        self.was_button = False
 
         # Performance statistics
         self.total_hands = 0
         self.total_profit = 0
-
         self.last_equity = 0.0
+
+        # Track opponent re-raises specifically against our raises.
+        self.opp_raises_facing_our_raise = 0
+        self.opp_our_raise_opportunities = 0
 
     def on_hand_start(self, state):
-        # Called at the start of every hand.
         self.last_equity = 0.0
+        self.was_button = state.is_button
 
     # OPPONENT MODELLING
     
     def get_opponent_fold_rate(self):
         """
-        Bayesian smoothing using a Beta(2,2) prior.
-
-        Prevents extreme estimates from small samples.
+        Bayesian estimate of opponent folding
+        when facing a bet.
         """
 
-        alpha = BETA_ALPHA + self.opp_folds
+        alpha = BETA_ALPHA + self.opp_folds_to_bet
 
         beta = (
             BETA_BETA
-            + self.opp_decisions
-            - self.opp_folds
+            + self.opp_bet_opportunities
+            - self.opp_folds_to_bet
         )
 
         return alpha / (alpha + beta)
@@ -271,6 +280,32 @@ class Player(Bot):
         )
 
         return alpha / (alpha + beta)
+    def get_opponent_response_rates(self):
+        """
+        Estimate opponent's response probabilities
+        when facing a bet.
+
+        Uses a Dirichlet prior with alpha = 2
+        for fold, call and raise.
+        """
+
+        folds = self.opp_folds_to_bet
+        calls = self.opp_calls_facing_bet
+        raises = self.opp_raises_facing_bet
+
+        total = folds + calls + raises
+
+        denominator = total + 6
+
+        fold_rate = (folds + 2) / denominator
+        call_rate = (calls + 2) / denominator
+        raise_rate = (raises + 2) / denominator
+
+        return {
+            "fold": fold_rate,
+            "call": call_rate,
+            "raise": raise_rate
+        }
 
     # EQUITY ESTIMATION
 
@@ -404,7 +439,22 @@ class Player(Bot):
             fold_probability * fold_ev
             +
             (1 - fold_probability) * called_ev
-        )        
+        )
+    def get_opponent_reraise_rate(self):
+        """
+        Estimate how often the opponent re-raises
+        when facing one of our raises.
+
+        Uses Beta(2, 2) smoothing.
+        """
+
+        raises = self.opp_raises_facing_our_raise
+        opportunities = self.opp_our_raise_opportunities
+
+        alpha = raises + 2
+        beta = opportunities - raises + 2
+
+        return alpha / (alpha + beta)       
 
     def get_action(self, state):
         # Called every time it is your turn. Must return Fold(), Check(), Call() or Raise(amount).
@@ -497,26 +547,76 @@ class Player(Bot):
 
 
     def on_hand_end(self, result):
-        # Called after every hand with the result.
-        self.total_hands += 1
 
+        self.total_hands += 1
         self.total_profit += result.my_delta
+
+        # Initial blind contributions
+        street_bets = {
+            "me": 2 if self.was_button else 4,
+            "opp": 4 if self.was_button else 2
+        }
+
+        current_street = "preflop"
+        our_raise_pending = False
 
         for street, who, action, amount in result.history:
 
-            if who != "opp":
-                continue
+            # Reset street bets when a new street begins
+            if street != current_street:
+                current_street = street
+                street_bets = {
+                    "me": 0,
+                    "opp": 0
+                }
 
-            self.opp_decisions += 1
+            if who == "opp":
+                # Did the opponent respond to one of our raises?
+                if our_raise_pending and action in ("fold", "call", "raise"):
+                    self.opp_our_raise_opportunities += 1
+                    if action == "raise":
+                        self.opp_raises_facing_our_raise += 1
 
-            if action == "fold":
-                self.opp_folds += 1
+                    our_raise_pending = False
 
-            elif action == "call":
-                self.opp_calls += 1
+                self.opp_decisions += 1
 
-            elif action == "raise":
-                self.opp_raises += 1
+                # Was opponent facing our bet?
+                facing_bet = (
+                    street_bets["me"] > street_bets["opp"]
+                )
 
-            elif action == "check":
-                self.opp_checks += 1
+                if facing_bet and action in ("fold", "call", "raise"):
+
+                    self.opp_bet_opportunities += 1
+
+                    if action == "fold":
+                        self.opp_folds_to_bet += 1
+
+                    elif action == "call":
+                        self.opp_calls_facing_bet += 1
+
+                    elif action == "raise":
+                        self.opp_raises_facing_bet += 1
+
+                # General statistics
+                if action == "fold":
+                    self.opp_folds += 1
+
+                elif action == "call":
+                    self.opp_calls += 1
+                    street_bets[who] = amount
+
+                elif action == "raise":
+                    self.opp_raises += 1
+                    street_bets[who] = amount
+
+                elif action == "check":
+                    self.opp_checks += 1
+
+            else:
+                if action == "raise":
+                    our_raise_pending = True
+                # Update our street contribution
+                if action in ("call", "raise"):
+                    street_bets[who] = amount
