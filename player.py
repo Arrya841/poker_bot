@@ -86,6 +86,72 @@ def calculate_bounty_probability(state):
 
     return 1.0 - no_hit
 
+def estimate_bounty_win_probability(state, iters=300):
+    """
+    Estimate P(we win AND our bounty rank appears).
+
+    Uses Monte Carlo simulation.
+    """
+
+    bounty_rank = state.my_bounty
+
+    # Build a standard 52-card deck.
+    ranks = "23456789TJQKA"
+    suits = "shdc"
+
+    deck = [
+        rank + suit
+        for rank in ranks
+        for suit in suits
+    ]
+
+    # Remove our known cards and the visible board.
+    known = set(state.hole_cards + state.board)
+
+    remaining = [
+        card for card in deck
+        if card not in known
+    ]
+
+    cards_needed = 5 - len(state.board)
+
+    bounty_wins = 0
+
+    for _ in range(iters):
+
+        # Draw opponent's two cards and missing board cards.
+        drawn = random.sample(
+            remaining,
+            2 + cards_needed
+        )
+
+        opponent_cards = drawn[:2]
+
+        future_board = drawn[2:]
+
+        complete_board = state.board + future_board
+
+        # Check whether our bounty rank appears.
+        bounty_triggered = (
+            state.bounty_hit
+            or any(card[0] == bounty_rank
+                   for card in complete_board)
+        )
+
+        # Evaluate both players' final hands.
+        my_score = evaluate(
+            state.hole_cards + complete_board
+        )
+
+        opponent_score = evaluate(
+            opponent_cards + complete_board
+        )
+
+        # Bounty is awarded only if we win outright.
+        if bounty_triggered and my_score > opponent_score:
+            bounty_wins += 1
+
+    return bounty_wins / iters if iters > 0 else 0.0
 
 def reconstruct_contributions(state):
     """
@@ -127,6 +193,31 @@ def reconstruct_contributions(state):
             street_bets[who] = amount
 
     return contributions
+
+def calculate_bounty_ev(state, iters=300):
+    """
+    Calculate expected bounty reward.
+
+    Uses joint probability:
+    P(Win AND Bounty Triggered)
+    """
+
+    bounty_probability = estimate_bounty_win_probability(
+        state,
+        iters=iters
+    )
+
+    # Estimate opponent's total contribution so far.
+    contributions = reconstruct_contributions(state)
+
+    opponent_contribution = contributions["opp"]
+
+    # Engine's actual bounty payout formula.
+    bounty_payout = int(1.5 * opponent_contribution) + 10
+
+    bounty_ev = bounty_probability * bounty_payout
+
+    return bounty_ev
 
 class Player(Bot):
 
@@ -203,26 +294,37 @@ class Player(Bot):
     # BOUNTY EV
 
     def calculate_bounty_ev(self, state, equity):
+        """
+        Expected EXTRA bounty reward.
 
-        bounty_probability = calculate_bounty_probability(
-            state
+        Uses the joint Monte Carlo probability:
+        P(we win outright AND our bounty rank appears).
+
+        The normal pot is already included in call/raise EV,
+        so only the extra bounty reward is added here.
+        """
+
+        joint_probability = estimate_bounty_win_probability(
+            state,
+            iters=200
         )
 
         contributions = reconstruct_contributions(state)
 
-        # Estimate opponent's currently matched contribution.
+        # Estimate the opponent contribution matched by our call.
         matched_opponent_contribution = min(
             contributions["opp"],
             contributions["me"] + state.cost_to_call
         )
 
-        bounty_amount = (
-            int(1.5 * matched_opponent_contribution) + 10
+        # Engine payout = 1.5*C + 10.
+        # The ordinary pot already accounts for C,
+        # so add only the extra 0.5*C + 10.
+        extra_bounty_reward = (
+            0.5 * matched_opponent_contribution + 10
         )
 
-        # Approximate probability of winning AND triggering bounty.
-        joint_probability = equity * bounty_probability
-        return joint_probability * bounty_amount
+        return joint_probability * extra_bounty_reward
 
     # BET SIZING
 
@@ -251,7 +353,8 @@ class Player(Bot):
         self,
         state,
         equity,
-        raise_amount
+        raise_amount,
+        bounty_ev=0.0
     ):
         """
         Simplified raise EV.
@@ -281,20 +384,21 @@ class Player(Bot):
             - (1 - equity) * bet_cost
         )
 
-        # Bounty on an already-triggered condition
-        # can also be won if the opponent folds.
+        # If the bounty condition is already visible, we also
+        # receive its EXTRA reward when the opponent folds.
+        # Do not add the full payout: the pot already contains
+        # the opponent's contribution.
         if state.bounty_hit:
-
             contributions = reconstruct_contributions(state)
-
-            bounty_amount = (
-                int(1.5 * contributions["opp"]) + 10
+            fold_extra_bounty = (
+                0.5 * contributions["opp"] + 10
             )
+            fold_ev += fold_extra_bounty
 
-            fold_ev += bounty_amount
-
-            # Approximate bounty value if the bet is called.
-            called_ev += equity * bounty_amount
+        # If called, use the joint Monte Carlo bounty EV.
+        # This is an approximation using the call-sized
+        # contribution estimate calculated for this decision.
+        called_ev += bounty_ev
 
         return (
             fold_probability * fold_ev
@@ -315,8 +419,7 @@ class Player(Bot):
             equity
         )
 
-        # 3. Estimate opponent behaviour
-        fold_rate = self.get_opponent_fold_rate()
+        # 3. Opponent behaviour is used inside calculate_raise_ev.
 
         # 4. Facing a bet
         if state.cost_to_call > 0:
@@ -340,7 +443,8 @@ class Player(Bot):
                 raise_ev = self.calculate_raise_ev(
                     state,
                     equity,
-                    raise_amount
+                    raise_amount,
+                    bounty_ev
                 )
 
                 if raise_ev > call_ev and raise_ev > 0:
@@ -367,7 +471,8 @@ class Player(Bot):
                 raise_ev = self.calculate_raise_ev(
                     state,
                     equity,
-                    raise_amount
+                    raise_amount,
+                    bounty_ev
                 )
 
                 # Raise only when the estimated EV is positive.
