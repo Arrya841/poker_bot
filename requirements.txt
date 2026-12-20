@@ -1,0 +1,3 @@
+# No packages are needed: the engine uses only the Python standard library.
+# numpy is allowed in your bot if you want it:
+# numpy
