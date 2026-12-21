@@ -1,19 +1,12 @@
-"""
-YOUR BOT. This is the only file you edit and submit.
-
-Run it:   python engine.py
-Rules, the full list of `state` and `result` fields, and tips are in the problem statement.
-
-To make a trial bot to test against: copy this file (e.g. trial_bot_1.py),
-change the logic inside the methods, then run
-    python engine.py --opponent trial_bot_1.py
-"""
-
 from engine import Bot, Fold, Check, Call, Raise, estimate_equity, evaluate
 import math
 import random
 
+
+# ==========================================
 # CONFIGURATION
+# ==========================================
+
 EQUITY_ITERATIONS = {
     "preflop": 250,
     "flop": 350,
@@ -24,30 +17,23 @@ EQUITY_ITERATIONS = {
 BETA_ALPHA = 2
 BETA_BETA = 2
 
+
+# ==========================================
 # MATHEMATICAL FUNCTIONS
+# ==========================================
+
 def calculate_call_ev(equity, pot, cost):
     """
-    EV of calling, relative to folding.
-
-    Winning profit = current pot
-    Losing cost = amount required to call
+    EV of calling relative to folding.
     """
 
     if cost <= 0:
         return 0.0
 
-    return (
-        equity * pot
-        - (1 - equity) * cost
-    )
+    return equity * pot - (1 - equity) * cost
+
 
 def calculate_bounty_probability(state):
-    """
-    Probability that our own bounty condition
-    is triggered by the final board.
-
-    Uses only our cards and the visible board.
-    """
 
     if state.bounty_hit:
         return 1.0
@@ -64,13 +50,8 @@ def calculate_bounty_probability(state):
 
     future_board_cards = 5 - len(state.board)
 
-    if future_board_cards <= 0:
+    if future_board_cards <= 0 or rank_cards_remaining <= 0:
         return 0.0
-
-    if rank_cards_remaining <= 0:
-        return 0.0
-
-    # Probability that none of the remaining board cards contains our bounty rank.
 
     no_hit = (
         math.comb(
@@ -86,16 +67,14 @@ def calculate_bounty_probability(state):
 
     return 1.0 - no_hit
 
+
 def estimate_bounty_win_probability(state, iters=300):
     """
-    Estimate P(we win AND our bounty rank appears).
-
-    Uses Monte Carlo simulation.
+    Estimate P(we win AND bounty triggers).
     """
 
     bounty_rank = state.my_bounty
 
-    # Build a standard 52-card deck.
     ranks = "23456789TJQKA"
     suits = "shdc"
 
@@ -105,7 +84,6 @@ def estimate_bounty_win_probability(state, iters=300):
         for suit in suits
     ]
 
-    # Remove our known cards and the visible board.
     known = set(state.hole_cards + state.board)
 
     remaining = [
@@ -119,7 +97,6 @@ def estimate_bounty_win_probability(state, iters=300):
 
     for _ in range(iters):
 
-        # Draw opponent's two cards and missing board cards.
         drawn = random.sample(
             remaining,
             2 + cards_needed
@@ -131,14 +108,14 @@ def estimate_bounty_win_probability(state, iters=300):
 
         complete_board = state.board + future_board
 
-        # Check whether our bounty rank appears.
         bounty_triggered = (
             state.bounty_hit
-            or any(card[0] == bounty_rank
-                   for card in complete_board)
+            or any(
+                card[0] == bounty_rank
+                for card in complete_board
+            )
         )
 
-        # Evaluate both players' final hands.
         my_score = evaluate(
             state.hole_cards + complete_board
         )
@@ -147,17 +124,15 @@ def estimate_bounty_win_probability(state, iters=300):
             opponent_cards + complete_board
         )
 
-        # Bounty is awarded only if we win outright.
         if bounty_triggered and my_score > opponent_score:
             bounty_wins += 1
 
     return bounty_wins / iters if iters > 0 else 0.0
 
+
 def reconstruct_contributions(state):
     """
-    Reconstruct approximate contributions from public history.
-
-    Includes the initial blinds and subsequent street actions.
+    Reconstruct contributions from public history.
     """
 
     contributions = {
@@ -175,6 +150,7 @@ def reconstruct_contributions(state):
     for street, who, action, amount in state.history:
 
         if street != current_street:
+
             current_street = street
 
             street_bets = {
@@ -194,70 +170,52 @@ def reconstruct_contributions(state):
 
     return contributions
 
-def calculate_bounty_ev(state, iters=300):
-    """
-    Calculate expected bounty reward.
 
-    Uses joint probability:
-    P(Win AND Bounty Triggered)
-    """
-
-    bounty_probability = estimate_bounty_win_probability(
-        state,
-        iters=iters
-    )
-
-    # Estimate opponent's total contribution so far.
-    contributions = reconstruct_contributions(state)
-
-    opponent_contribution = contributions["opp"]
-
-    # Engine's actual bounty payout formula.
-    bounty_payout = int(1.5 * opponent_contribution) + 10
-
-    bounty_ev = bounty_probability * bounty_payout
-
-    return bounty_ev
+# ==========================================
+# PLAYER
+# ==========================================
 
 class Player(Bot):
 
+    # ======================================
+    # INITIALIZATION
+    # ======================================
+
     def on_match_start(self, info):
-        # Called once, before hand 1. Set up anything you want to remember for the match.
-        # General opponent statistics
+
         self.opp_folds = 0
         self.opp_calls = 0
         self.opp_raises = 0
         self.opp_checks = 0
         self.opp_decisions = 0
 
-        # Statistics when opponent faces a bet
+        # Opponent response statistics
         self.opp_bet_opportunities = 0
         self.opp_folds_to_bet = 0
         self.opp_calls_facing_bet = 0
         self.opp_raises_facing_bet = 0
 
+        # Re-raise statistics
+        self.opp_raises_facing_our_raise = 0
+        self.opp_our_raise_opportunities = 0
+        self.opp_reraise_amounts = []
+
         self.was_button = False
 
-        # Performance statistics
         self.total_hands = 0
         self.total_profit = 0
         self.last_equity = 0.0
 
-        # Track opponent re-raises specifically against our raises.
-        self.opp_raises_facing_our_raise = 0
-        self.opp_our_raise_opportunities = 0
-
     def on_hand_start(self, state):
+
         self.last_equity = 0.0
         self.was_button = state.is_button
 
+    # ======================================
     # OPPONENT MODELLING
-    
+    # ======================================
+
     def get_opponent_fold_rate(self):
-        """
-        Bayesian estimate of opponent folding
-        when facing a bet.
-        """
 
         alpha = BETA_ALPHA + self.opp_folds_to_bet
 
@@ -280,13 +238,11 @@ class Player(Bot):
         )
 
         return alpha / (alpha + beta)
+
     def get_opponent_response_rates(self):
         """
-        Estimate opponent's response probabilities
-        when facing a bet.
-
-        Uses a Dirichlet prior with alpha = 2
-        for fold, call and raise.
+        Response probabilities when facing a bet.
+        Uses a Dirichlet prior.
         """
 
         folds = self.opp_folds_to_bet
@@ -297,17 +253,53 @@ class Player(Bot):
 
         denominator = total + 6
 
-        fold_rate = (folds + 2) / denominator
-        call_rate = (calls + 2) / denominator
-        raise_rate = (raises + 2) / denominator
-
         return {
-            "fold": fold_rate,
-            "call": call_rate,
-            "raise": raise_rate
+            "fold": (folds + 2) / denominator,
+            "call": (calls + 2) / denominator,
+            "raise": (raises + 2) / denominator
         }
 
-    # EQUITY ESTIMATION
+    def get_opponent_aggression_frequency(self):
+        """
+        Aggression frequency = Raises / (Raises + Calls).
+        """
+
+        raises = self.opp_raises
+        calls = self.opp_calls
+
+        return (
+            raises + 2
+        ) / (
+            raises + calls + 4
+        )
+
+    def get_opponent_reraise_rate(self):
+        """
+        Probability of re-raising our raises.
+        """
+
+        raises = self.opp_raises_facing_our_raise
+
+        opportunities = self.opp_our_raise_opportunities
+
+        alpha = raises + 2
+        beta = opportunities - raises + 2
+
+        return alpha / (alpha + beta)
+
+    def get_opponent_average_reraise(self):
+
+        if not self.opp_reraise_amounts:
+            return 0.0
+
+        return (
+            sum(self.opp_reraise_amounts)
+            / len(self.opp_reraise_amounts)
+        )
+
+    # ======================================
+    # EQUITY
+    # ======================================
 
     def get_equity(self, state):
 
@@ -326,18 +318,11 @@ class Player(Bot):
 
         return equity
 
+    # ======================================
     # BOUNTY EV
+    # ======================================
 
     def calculate_bounty_ev(self, state, equity):
-        """
-        Expected EXTRA bounty reward.
-
-        Uses the joint Monte Carlo probability:
-        P(we win outright AND our bounty rank appears).
-
-        The normal pot is already included in call/raise EV,
-        so only the extra bounty reward is added here.
-        """
 
         joint_probability = estimate_bounty_win_probability(
             state,
@@ -346,26 +331,26 @@ class Player(Bot):
 
         contributions = reconstruct_contributions(state)
 
-        # Estimate the opponent contribution matched by our call.
         matched_opponent_contribution = min(
             contributions["opp"],
             contributions["me"] + state.cost_to_call
         )
 
-        # Engine payout = 1.5*C + 10.
-        # The ordinary pot already accounts for C,
-        # so add only the extra 0.5*C + 10.
+        # Only extra bounty reward.
+        # Normal pot value is calculated separately.
+
         extra_bounty_reward = (
             0.5 * matched_opponent_contribution + 10
         )
 
         return joint_probability * extra_bounty_reward
 
+    # ======================================
     # BET SIZING
+    # ======================================
 
     def choose_bet_size(self, state):
 
-        # Target approximately half the pot.
         desired = int(
             state.my_bet + max(4, state.pot * 0.5)
         )
@@ -382,7 +367,45 @@ class Player(Bot):
 
         return int(desired)
 
+    # ======================================
+    # RE-RAISE DETECTION
+    # ======================================
+
+    def facing_reraise(self, state):
+
+        history = state.history
+
+        if len(history) < 2:
+            return False
+
+        last = history[-1]
+
+        street, who, action, amount = last
+
+        if who != "opp" or action != "raise":
+            return False
+
+        # Find the immediately preceding action
+        # on the same street.
+
+        for previous in reversed(history[:-1]):
+
+            prev_street, prev_who, prev_action, prev_amount = previous
+
+            if prev_street != street:
+                break
+
+            if prev_who == "opp":
+                return False
+
+            if prev_who == "me":
+                return prev_action == "raise"
+
+        return False
+
+    # ======================================
     # RAISE EV
+    # ======================================
 
     def calculate_raise_ev(
         self,
@@ -392,103 +415,215 @@ class Player(Bot):
         bounty_ev=0.0
     ):
         """
-        Simplified raise EV.
+        Three possible opponent responses:
 
-        Assumes opponent either folds or calls.
-        Re-raises are not modelled yet.
+        1. Fold
+        2. Call
+        3. Re-raise
         """
 
+        bet_cost = raise_amount - state.my_bet
+
+        if bet_cost <= 0:
+            return float("-inf")
+
+        # Opponent probabilities
         fold_probability = self.get_opponent_fold_rate()
 
-        bet_cost = raise_amount - state.my_bet
+        reraise_probability = self.get_opponent_reraise_rate()
+
+        # Remaining probability belongs to calling.
+        call_probability = max(
+            0.0,
+            1.0 - fold_probability - reraise_probability
+        )
+
+        # Normalize probabilities.
+        total_probability = (
+            fold_probability
+            + call_probability
+            + reraise_probability
+        )
+
+        fold_probability /= total_probability
+        call_probability /= total_probability
+        reraise_probability /= total_probability
+
+        # ----------------------------------
+        # Outcome 1: Opponent folds
+        # ----------------------------------
+
+        fold_ev = state.pot
+
+        if state.bounty_hit:
+
+            contributions = reconstruct_contributions(state)
+
+            fold_ev += (
+                0.5 * contributions["opp"] + 10
+            )
+
+        # ----------------------------------
+        # Outcome 2: Opponent calls
+        # ----------------------------------
 
         opponent_call = max(
             0,
             raise_amount - state.opp_bet
         )
 
-        if bet_cost <= 0:
-            return float("-inf")
-
-        # If opponent folds, we win the existing pot.
-        fold_ev = state.pot
-
-        # If opponent calls:
         called_ev = (
-            equity * (state.pot + opponent_call)
-            - (1 - equity) * bet_cost
+            equity * (
+                state.pot + bet_cost + opponent_call
+            )
+            - bet_cost
+            + bounty_ev
         )
 
-        # If the bounty condition is already visible, we also
-        # receive its EXTRA reward when the opponent folds.
-        # Do not add the full payout: the pot already contains
-        # the opponent's contribution.
-        if state.bounty_hit:
-            contributions = reconstruct_contributions(state)
-            fold_extra_bounty = (
-                0.5 * contributions["opp"] + 10
+        # ----------------------------------
+        # Outcome 3: Opponent re-raises
+        # ----------------------------------
+
+        average_reraise = self.get_opponent_average_reraise()
+
+        if average_reraise > 0:
+
+            # Estimate opponent's total street contribution.
+            estimated_opp_total = (
+                state.opp_bet + average_reraise
             )
-            fold_ev += fold_extra_bounty
 
-        # If called, use the joint Monte Carlo bounty EV.
-        # This is an approximation using the call-sized
-        # contribution estimate calculated for this decision.
-        called_ev += bounty_ev
+            call_cost = max(
+                0,
+                estimated_opp_total - raise_amount
+            )
 
-        return (
+            opponent_increment = max(
+                0,
+                estimated_opp_total - state.opp_bet
+            )
+
+            final_pot = (
+                state.pot
+                + bet_cost
+                + opponent_increment
+                + call_cost
+            )
+
+            call_ev = (
+                equity * final_pot
+                - (bet_cost + call_cost)
+                + bounty_ev
+            )
+
+            # If we fold after the re-raise,
+            # our original raise is lost.
+            fold_after_reraise_ev = -bet_cost
+
+            reraise_ev = max(
+                call_ev,
+                fold_after_reraise_ev
+            )
+
+        else:
+
+            # Without historical size information,
+            # conservatively assume we fold.
+            reraise_ev = -bet_cost
+
+        # ----------------------------------
+        # Combined expected value
+        # ----------------------------------
+
+        total_ev = (
             fold_probability * fold_ev
             +
-            (1 - fold_probability) * called_ev
+            call_probability * called_ev
+            +
+            reraise_probability * reraise_ev
         )
-    def get_opponent_reraise_rate(self):
-        """
-        Estimate how often the opponent re-raises
-        when facing one of our raises.
 
-        Uses Beta(2, 2) smoothing.
-        """
+        return total_ev
 
-        raises = self.opp_raises_facing_our_raise
-        opportunities = self.opp_our_raise_opportunities
+    # ======================================
+    # DECISION AFTER RE-RAISE
+    # ======================================
 
-        alpha = raises + 2
-        beta = opportunities - raises + 2
+    def decide_call_after_reraise(
+        self,
+        state,
+        equity,
+        bounty_ev
+    ):
 
-        return alpha / (alpha + beta)       
+        call_cost = state.cost_to_call
+
+        if call_cost <= 0:
+            return Call()
+
+        call_ev = calculate_call_ev(
+            equity,
+            state.pot,
+            call_cost
+        )
+
+        call_ev += bounty_ev
+
+        if call_ev > 0:
+            return Call()
+
+        return Fold()
+
+    # ======================================
+    # MAIN DECISION FUNCTION
+    # ======================================
 
     def get_action(self, state):
-        # Called every time it is your turn. Must return Fold(), Check(), Call() or Raise(amount).
+
         legal = state.legal_actions
 
-        # 1. Estimate equity
+        # 1. Calculate equity
         equity = self.get_equity(state)
 
-        # 2. Estimate bounty value
+        # 2. Calculate bounty EV
         bounty_ev = self.calculate_bounty_ev(
             state,
             equity
         )
 
-        # 3. Opponent behaviour is used inside calculate_raise_ev.
+        # ----------------------------------
+        # 3. Facing a bet
+        # ----------------------------------
 
-        # 4. Facing a bet
         if state.cost_to_call > 0:
 
+            # Special handling when opponent re-raises us.
+            if self.facing_reraise(state):
+
+                if Call in legal:
+
+                    return self.decide_call_after_reraise(
+                        state,
+                        equity,
+                        bounty_ev
+                    )
+
+                if Fold in legal:
+                    return Fold()
+
+            # Normal call EV
             call_ev = calculate_call_ev(
                 equity,
                 state.pot,
                 state.cost_to_call
             )
 
-            # Add estimated bounty value.
             call_ev += bounty_ev
 
-            # Check whether raising is legal.
+            # Consider raising
             if Raise in legal:
 
-                raise_amount = self.choose_bet_size(
-                    state
-                )
+                raise_amount = self.choose_bet_size(state)
 
                 raise_ev = self.calculate_raise_ev(
                     state,
@@ -501,7 +636,7 @@ class Player(Bot):
 
                     return Raise(raise_amount)
 
-            # Call when its estimated EV is positive.
+            # Call when profitable
             if Call in legal and call_ev > 0:
 
                 return Call()
@@ -509,14 +644,15 @@ class Player(Bot):
             if Fold in legal:
                 return Fold()
 
-        # 5. Nobody has bet yet.
+        # ----------------------------------
+        # 4. Nobody has bet yet
+        # ----------------------------------
+
         else:
 
             if Raise in legal:
 
-                raise_amount = self.choose_bet_size(
-                    state
-                )
+                raise_amount = self.choose_bet_size(state)
 
                 raise_ev = self.calculate_raise_ev(
                     state,
@@ -525,7 +661,6 @@ class Player(Bot):
                     bounty_ev
                 )
 
-                # Raise only when the estimated EV is positive.
                 if raise_ev > 0:
 
                     return Raise(raise_amount)
@@ -533,7 +668,10 @@ class Player(Bot):
             if Check in legal:
                 return Check()
 
-        # 6. Safety fallback
+        # ----------------------------------
+        # 5. Safety fallback
+        # ----------------------------------
+
         if Check in legal:
             return Check()
 
@@ -545,37 +683,66 @@ class Player(Bot):
 
         return Fold()
 
+    # ======================================
+    # LEARNING FROM MATCH HISTORY
+    # ======================================
 
     def on_hand_end(self, result):
 
         self.total_hands += 1
         self.total_profit += result.my_delta
 
-        # Initial blind contributions
         street_bets = {
             "me": 2 if self.was_button else 4,
             "opp": 4 if self.was_button else 2
         }
 
         current_street = "preflop"
+
         our_raise_pending = False
 
         for street, who, action, amount in result.history:
 
-            # Reset street bets when a new street begins
             if street != current_street:
+
                 current_street = street
+
                 street_bets = {
                     "me": 0,
                     "opp": 0
                 }
 
+                our_raise_pending = False
+
+            # ----------------------------------
+            # Opponent action
+            # ----------------------------------
+
             if who == "opp":
-                # Did the opponent respond to one of our raises?
-                if our_raise_pending and action in ("fold", "call", "raise"):
+
+                # Did opponent respond to our raise?
+                if our_raise_pending and action in (
+                    "fold",
+                    "call",
+                    "raise"
+                ):
+
                     self.opp_our_raise_opportunities += 1
+
                     if action == "raise":
+
                         self.opp_raises_facing_our_raise += 1
+
+                        previous_opp_bet = street_bets["opp"]
+
+                        reraise_increment = max(
+                            0,
+                            amount - previous_opp_bet
+                        )
+
+                        self.opp_reraise_amounts.append(
+                            reraise_increment
+                        )
 
                     our_raise_pending = False
 
@@ -586,7 +753,11 @@ class Player(Bot):
                     street_bets["me"] > street_bets["opp"]
                 )
 
-                if facing_bet and action in ("fold", "call", "raise"):
+                if facing_bet and action in (
+                    "fold",
+                    "call",
+                    "raise"
+                ):
 
                     self.opp_bet_opportunities += 1
 
@@ -599,24 +770,35 @@ class Player(Bot):
                     elif action == "raise":
                         self.opp_raises_facing_bet += 1
 
-                # General statistics
+                # General opponent statistics
                 if action == "fold":
+
                     self.opp_folds += 1
 
                 elif action == "call":
+
                     self.opp_calls += 1
                     street_bets[who] = amount
 
                 elif action == "raise":
+
                     self.opp_raises += 1
                     street_bets[who] = amount
 
                 elif action == "check":
+
                     self.opp_checks += 1
 
+            # ----------------------------------
+            # Our action
+            # ----------------------------------
+
             else:
+
                 if action == "raise":
+
                     our_raise_pending = True
-                # Update our street contribution
+
                 if action in ("call", "raise"):
+
                     street_bets[who] = amount
