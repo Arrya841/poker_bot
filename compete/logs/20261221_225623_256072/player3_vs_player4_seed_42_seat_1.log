@@ -1,0 +1,6788 @@
+Match: player3 vs player4 | hands 1000 | seed 42
+--- Hand 1 | button: player3 | bounties: player3=Q, player4=3
+player3 Jc 7h | player4 Ks 9d
+player3 calls 4
+player4 checks
+flop: 6c As 6s
+player4 checks
+player3 bets 4
+player4 folds
+player3 wins 4
+--- Hand 2 | button: player4 | bounties: player3=Q, player4=3
+player3 6s 4h | player4 2h Ah
+player4 folds
+player3 wins 2
+--- Hand 3 | button: player3 | bounties: player3=Q, player4=3
+player3 8d 3c | player4 Qc 4c
+player3 calls 4
+player4 checks
+flop: 6d 7h 3d
+player4 checks
+player3 bets 4
+player4 folds
+player3 wins 4
+--- Hand 4 | button: player4 | bounties: player3=Q, player4=3
+player3 Ad 9s | player4 3h 5h
+player4 folds
+player3 wins 2
+--- Hand 5 | button: player3 | bounties: player3=Q, player4=3
+player3 9d 9h | player4 Qh 7d
+player3 raises to 9
+player4 folds
+player3 wins 4
+--- Hand 6 | button: player4 | bounties: player3=Q, player4=3
+player3 Th 4d | player4 Qs 6c
+player4 folds
+player3 wins 2
+--- Hand 7 | button: player3 | bounties: player3=Q, player4=3
+player3 Qd Ks | player4 Jc Qh
+player3 calls 4
+player4 checks
+flop: 7c 7d 6h
+player4 checks
+player3 bets 5
+player4 folds
+player3 wins 16 (bounty!)
+--- Hand 8 | button: player4 | bounties: player3=Q, player4=3
+player3 As Ah | player4 8h 8s
+player4 folds
+player3 wins 2
+--- Hand 9 | button: player3 | bounties: player3=Q, player4=3
+player3 3s 9c | player4 5d 5s
+player3 calls 4
+player4 checks
+flop: 6h 2h Jd
+player4 checks
+player3 checks
+turn: 6h 2h Jd 6s
+player4 checks
+player3 bets 4
+player4 folds
+player3 wins 4
+--- Hand 10 | button: player4 | bounties: player3=Q, player4=3
+player3 9c 9h | player4 Jc Qc
+player4 folds
+player3 wins 2
+--- Hand 11 | button: player3 | bounties: player3=Q, player4=3
+player3 2h Kd | player4 Ks 9c
+player3 calls 4
+player4 checks
+flop: Ad As 3s
+player4 checks
+player3 bets 5
+player4 folds
+player3 wins 4
+--- Hand 12 | button: player4 | bounties: player3=Q, player4=3
+player3 7d 2h | player4 Jc Qd
+player4 folds
+player3 wins 2
+--- Hand 13 | button: player3 | bounties: player3=Q, player4=3
+player3 6h 4d | player4 2d Ad
+player3 calls 4
+player4 checks
+flop: Kh 2h Kc
+player4 checks
+player3 checks
+turn: Kh 2h Kc 6c
+player4 checks
+player3 bets 4
+player4 folds
+player3 wins 4
+--- Hand 14 | button: player4 | bounties: player3=Q, player4=3
+player3 3d Ks | player4 Td 7d
+player4 folds
+player3 wins 2
+--- Hand 15 | button: player3 | bounties: player3=Q, player4=3
+player3 Th 4h | player4 9h 4s
+player3 calls 4
+player4 checks
+flop: Td 9s 8d
+player4 checks
+player3 bets 4
+player4 folds
+player3 wins 4
+--- Hand 16 | button: player4 | bounties: player3=Q, player4=3
+player3 3s Qs | player4 Ks Td
+player4 folds
+player3 wins 13 (bounty!)
+--- Hand 17 | button: player3 | bounties: player3=Q, player4=3
+player3 2h 5h | player4 Ad Qc
+player3 calls 4
+player4 checks
+flop: 9c Ah 4d
+player4 checks
+player3 checks
+turn: 9c Ah 4d 4c
+player4 checks
+player3 checks
+river: 9c Ah 4d 4c Kh
+player4 checks
+player3 checks
+showdown: player3 One Pair, player4 Two Pair
+player4 wins 4
+--- Hand 18 | button: player4 | bounties: player3=Q, player4=3
+player3 Ac 4s | player4 7c Qd
+player4 folds
+player3 wins 2
+--- Hand 19 | button: player3 | bounties: player3=Q, player4=3
+player3 Kd 7d | player4 7h Ks
+player3 calls 4
+player4 checks
+flop: Qc Kh Ad
+player4 checks
+player3 bets 5
+player4 folds
+player3 wins 16 (bounty!)
+--- Hand 20 | button: player4 | bounties: player3=Q, player4=3
+player3 7d Qs | player4 3c 6c
+player4 folds
+player3 wins 13 (bounty!)
+--- Hand 21 | button: player3 | bounties: player3=Q, player4=3
+player3 3h 7h | player4 Qh 4c
+player3 calls 4
+player4 checks
+flop: 5s Jh Ts
+player4 checks
+player3 bets 5
+player4 folds
+player3 wins 4
+--- Hand 22 | button: player4 | bounties: player3=Q, player4=3
+player3 3d Qc | player4 6s Qs
+player4 folds
+player3 wins 13 (bounty!)
+--- Hand 23 | button: player3 | bounties: player3=Q, player4=3
+player3 6c 9h | player4 3c 5s
+player3 calls 4
+player4 checks
+flop: Js Kh Jd
+player4 checks
+player3 checks
+turn: Js Kh Jd Tc
+player4 checks
+player3 bets 5
+player4 folds
+player3 wins 4
+--- Hand 24 | button: player4 | bounties: player3=Q, player4=3
+player3 3h 8s | player4 7s 2d
+player4 folds
+player3 wins 2
+--- Hand 25 | button: player3 | bounties: player3=Q, player4=3
+player3 Ac Jd | player4 3c 5h
+player3 calls 4
+player4 checks
+flop: Th 8c 2s
+player4 checks
+player3 checks
+turn: Th 8c 2s 7h
+player4 checks
+player3 checks
+river: Th 8c 2s 7h Ts
+player4 checks
+player3 checks
+showdown: player3 One Pair, player4 One Pair
+player3 wins 4
+--- Hand 26 | button: player4 | bounties: player3=9, player4=7
+player3 4s Ad | player4 Kd 6d
+player4 folds
+player3 wins 2
+--- Hand 27 | button: player3 | bounties: player3=9, player4=7
+player3 Jh Kd | player4 7s Th
+player3 calls 4
+player4 checks
+flop: Qs 6c Js
+player4 checks
+player3 bets 5
+player4 folds
+player3 wins 4
+--- Hand 28 | button: player4 | bounties: player3=9, player4=7
+player3 Jc Ac | player4 9c As
+player4 folds
+player3 wins 2
+--- Hand 29 | button: player3 | bounties: player3=9, player4=7
+player3 8s Ks | player4 9d 6d
+player3 calls 4
+player4 checks
+flop: 3c 4s 5s
+player4 checks
+player3 bets 4
+player4 folds
+player3 wins 4
+--- Hand 30 | button: player4 | bounties: player3=9, player4=7
+player3 4h 2c | player4 9d Qc
+player4 folds
+player3 wins 2
+--- Hand 31 | button: player3 | bounties: player3=9, player4=7
+player3 Tc Kh | player4 7c Jh
+player3 calls 4
+player4 checks
+flop: 6s 7s Js
+player4 checks
+player3 checks
+turn: 6s 7s Js Qc
+player4 checks
+player3 checks
+river: 6s 7s Js Qc 7h
+player4 checks
+player3 checks
+showdown: player3 One Pair, player4 Full House
+player4 wins 16 (bounty!)
+--- Hand 32 | button: player4 | bounties: player3=9, player4=7
+player3 4s 2s | player4 4c Ac
+player4 folds
+player3 wins 2
+--- Hand 33 | button: player3 | bounties: player3=9, player4=7
+player3 4d 3h | player4 Ts 5c
+player3 folds
+player4 wins 2
+--- Hand 34 | button: player4 | bounties: player3=9, player4=7
+player3 5d 2s | player4 9h 4s
+player4 folds
+player3 wins 2
+--- Hand 35 | button: player3 | bounties: player3=9, player4=7
+player3 Kd Jc | player4 7d Ah
+player3 calls 4
+player4 checks
+flop: 7s 5c Ad
+player4 checks
+player3 bets 5
+player4 folds
+player3 wins 4
+--- Hand 36 | button: player4 | bounties: player3=9, player4=7
+player3 3s Tc | player4 Qh 5h
+player4 folds
+player3 wins 2
+--- Hand 37 | button: player3 | bounties: player3=9, player4=7
+player3 Td Ts | player4 Jc Tc
+player3 calls 4
+player4 checks
+flop: Th Kc 8c
+player4 checks
+player3 bets 5
+player4 folds
+player3 wins 4
+--- Hand 38 | button: player4 | bounties: player3=9, player4=7
+player3 5h 9s | player4 6s 6c
+player4 folds
+player3 wins 13 (bounty!)
+--- Hand 39 | button: player3 | bounties: player3=9, player4=7
+player3 2s Js | player4 Th Ks
+player3 calls 4
+player4 checks
+flop: 9c Kd 8d
+player4 checks
+player3 checks
+turn: 9c Kd 8d Kc
+player4 checks
+player3 checks
+river: 9c Kd 8d Kc 2h
+player4 checks
+player3 bets 4
+player4 folds
+player3 wins 16 (bounty!)
+--- Hand 40 | button: player4 | bounties: player3=9, player4=7
+player3 8d Tc | player4 Qh 2s
+player4 folds
+player3 wins 2
+--- Hand 41 | button: player3 | bounties: player3=9, player4=7
+player3 Qc 6c | player4 5c 4d
+player3 calls 4
+player4 checks
+flop: 2h Js 5d
+player4 checks
+player3 checks
+turn: 2h Js 5d 7c
+player4 checks
+player3 checks
+river: 2h Js 5d 7c Jh
+player4 checks
+player3 checks
+showdown: player3 One Pair, player4 Two Pair
+player4 wins 16 (bounty!)
+--- Hand 42 | button: player4 | bounties: player3=9, player4=7
+player3 Qh Jd | player4 2s 5c
+player4 folds
+player3 wins 2
+--- Hand 43 | button: player3 | bounties: player3=9, player4=7
+player3 3c Tc | player4 7h 7c
+player3 calls 4
+player4 checks
+flop: 2s 2c Th
+player4 checks
+player3 bets 5
+player4 folds
+player3 wins 4
+--- Hand 44 | button: player4 | bounties: player3=9, player4=7
+player3 4s 5h | player4 6h 7h
+player4 folds
+player3 wins 2
+--- Hand 45 | button: player3 | bounties: player3=9, player4=7
+player3 5h 8c | player4 2s 2c
+player3 calls 4
+player4 checks
+flop: Jh Js Qh
+player4 checks
+player3 checks
+turn: Jh Js Qh Qd
+player4 checks
+player3 checks
+river: Jh Js Qh Qd 3h
+player4 checks
+player3 checks
+showdown: player3 Two Pair, player4 Two Pair
+player3 wins 4
+--- Hand 46 | button: player4 | bounties: player3=9, player4=7
+player3 3h 7s | player4 8c Kh
+player4 folds
+player3 wins 2
+--- Hand 47 | button: player3 | bounties: player3=9, player4=7
+player3 Jh Ks | player4 Kc 2d
+player3 calls 4
+player4 checks
+flop: 8s 3d Ah
+player4 checks
+player3 checks
+turn: 8s 3d Ah Ac
+player4 checks
+player3 bets 4
+player4 folds
+player3 wins 4
+--- Hand 48 | button: player4 | bounties: player3=9, player4=7
+player3 6c Jd | player4 8s 3s
+player4 folds
+player3 wins 2
+--- Hand 49 | button: player3 | bounties: player3=9, player4=7
+player3 2h Kc | player4 Ks 9s
+player3 calls 4
+player4 checks
+flop: 7d 8h 4h
+player4 checks
+player3 checks
+turn: 7d 8h 4h 5d
+player4 checks
+player3 checks
+river: 7d 8h 4h 5d 9d
+player4 checks
+player3 checks
+showdown: player3 High Card, player4 One Pair
+player4 wins 16 (bounty!)
+--- Hand 50 | button: player4 | bounties: player3=9, player4=7
+player3 7s 3h | player4 8s Qs
+player4 folds
+player3 wins 2
+--- Hand 51 | button: player3 | bounties: player3=K, player4=J
+player3 Jc Qs | player4 4d 7s
+player3 calls 4
+player4 checks
+flop: Th 5s 6d
+player4 checks
+player3 bets 5
+player4 folds
+player3 wins 4
+--- Hand 52 | button: player4 | bounties: player3=K, player4=J
+player3 Ac Qs | player4 3h Ts
+player4 folds
+player3 wins 2
+--- Hand 53 | button: player3 | bounties: player3=K, player4=J
+player3 8s 4s | player4 Jc 2h
+player3 calls 4
+player4 checks
+flop: Ad 6d Qh
+player4 checks
+player3 bets 4
+player4 folds
+player3 wins 4
+--- Hand 54 | button: player4 | bounties: player3=K, player4=J
+player3 5d 2h | player4 Jh Kd
+player4 folds
+player3 wins 2
+--- Hand 55 | button: player3 | bounties: player3=K, player4=J
+player3 7d 2c | player4 Qh 3s
+player3 folds
+player4 wins 2
+--- Hand 56 | button: player4 | bounties: player3=K, player4=J
+player3 Qc 8h | player4 5s 5c
+player4 folds
+player3 wins 2
+--- Hand 57 | button: player3 | bounties: player3=K, player4=J
+player3 5d 6s | player4 Qs 5h
+player3 calls 4
+player4 checks
+flop: Qd 5s 7s
+player4 checks
+player3 bets 4
+player4 folds
+player3 wins 4
+--- Hand 58 | button: player4 | bounties: player3=K, player4=J
+player3 Qd Ad | player4 Td Jc
+player4 folds
+player3 wins 2
+--- Hand 59 | button: player3 | bounties: player3=K, player4=J
+player3 Qh 7h | player4 Kh 9h
+player3 calls 4
+player4 checks
+flop: 9c 2c 4d
+player4 checks
+player3 checks
+turn: 9c 2c 4d 5c
+player4 checks
+player3 checks
+river: 9c 2c 4d 5c 5d
+player4 checks
+player3 bets 5
+player4 folds
+player3 wins 4
+--- Hand 60 | button: player4 | bounties: player3=K, player4=J
+player3 6h 5d | player4 9d Tc
+player4 folds
+player3 wins 2
+--- Hand 61 | button: player3 | bounties: player3=K, player4=J
+player3 Jc 7h | player4 Kh Ad
+player3 calls 4
+player4 checks
+flop: 5h 7c Ah
+player4 checks
+player3 bets 5
+player4 folds
+player3 wins 4
+--- Hand 62 | button: player4 | bounties: player3=K, player4=J
+player3 9c Qh | player4 Kh 4s
+player4 folds
+player3 wins 2
+--- Hand 63 | button: player3 | bounties: player3=K, player4=J
+player3 Js 7s | player4 9c Tc
+player3 calls 4
+player4 checks
+flop: 6c 9d Th
+player4 checks
+player3 checks
+turn: 6c 9d Th 2d
+player4 checks
+player3 checks
+river: 6c 9d Th 2d 3c
+player4 checks
+player3 checks
+showdown: player3 High Card, player4 Two Pair
+player4 wins 4
+--- Hand 64 | button: player4 | bounties: player3=K, player4=J
+player3 2c 7d | player4 Tc Jc
+player4 folds
+player3 wins 2
+--- Hand 65 | button: player3 | bounties: player3=K, player4=J
+player3 3s 3h | player4 Jc 7d
+player3 raises to 9
+player4 folds
+player3 wins 4
+--- Hand 66 | button: player4 | bounties: player3=K, player4=J
+player3 Qh 2h | player4 6s Ac
+player4 folds
+player3 wins 2
+--- Hand 67 | button: player3 | bounties: player3=K, player4=J
+player3 4c 3c | player4 6c 9d
+player3 calls 4
+player4 checks
+flop: 5c Qc 9h
+player4 checks
+player3 bets 5
+player4 folds
+player3 wins 4
+--- Hand 68 | button: player4 | bounties: player3=K, player4=J
+player3 As 9h | player4 Jd 6c
+player4 folds
+player3 wins 2
+--- Hand 69 | button: player3 | bounties: player3=K, player4=J
+player3 8d Kh | player4 Kc 3s
+player3 calls 4
+player4 checks
+flop: Qc 7h 4d
+player4 checks
+player3 checks
+turn: Qc 7h 4d As
+player4 checks
+player3 bets 5
+player4 folds
+player3 wins 16 (bounty!)
+--- Hand 70 | button: player4 | bounties: player3=K, player4=J
+player3 8s Qd | player4 5d 4s
+player4 folds
+player3 wins 2
+--- Hand 71 | button: player3 | bounties: player3=K, player4=J
+player3 2d 7s | player4 As Kc
+player3 folds
+player4 wins 2
+--- Hand 72 | button: player4 | bounties: player3=K, player4=J
+player3 2h Tc | player4 7d 5s
+player4 folds
+player3 wins 2
+--- Hand 73 | button: player3 | bounties: player3=K, player4=J
+player3 Td 6s | player4 2s Js
+player3 calls 4
+player4 checks
+flop: Ad Tc 8c
+player4 checks
+player3 bets 5
+player4 folds
+player3 wins 4
+--- Hand 74 | button: player4 | bounties: player3=K, player4=J
+player3 2h Kc | player4 Kd Qc
+player4 folds
+player3 wins 13 (bounty!)
+--- Hand 75 | button: player3 | bounties: player3=K, player4=J
+player3 6d 6s | player4 Qs 7s
+player3 calls 4
+player4 checks
+flop: Jh Ad As
+player4 checks
+player3 bets 4
+player4 folds
+player3 wins 4
+--- Hand 76 | button: player4 | bounties: player3=9, player4=T
+player3 3d 8d | player4 5c 6s
+player4 folds
+player3 wins 2
+--- Hand 77 | button: player3 | bounties: player3=9, player4=T
+player3 Qd Kc | player4 6c 7c
+player3 calls 4
+player4 checks
+flop: 5c 5h Ks
+player4 checks
+player3 bets 4
+player4 folds
+player3 wins 4
+--- Hand 78 | button: player4 | bounties: player3=9, player4=T
+player3 Th 5c | player4 5h Ah
+player4 folds
+player3 wins 2
+--- Hand 79 | button: player3 | bounties: player3=9, player4=T
+player3 8c 3c | player4 Ks Tc
+player3 calls 4
+player4 checks
+flop: 4h Ah 9h
+player4 checks
+player3 checks
+turn: 4h Ah 9h Th
+player4 checks
+player3 checks
+river: 4h Ah 9h Th 4s
+player4 checks
+player3 checks
+showdown: player3 One Pair, player4 Two Pair
+player4 wins 16 (bounty!)
+--- Hand 80 | button: player4 | bounties: player3=9, player4=T
+player3 Ad 5d | player4 9s 6s
+player4 folds
+player3 wins 2
+--- Hand 81 | button: player3 | bounties: player3=9, player4=T
+player3 4h 4c | player4 5s 3c
+player3 calls 4
+player4 checks
+flop: 7s Qs 4s
+player4 checks
+player3 bets 5
+player4 folds
+player3 wins 4
+--- Hand 82 | button: player4 | bounties: player3=9, player4=T
+player3 5d 6s | player4 9c 7c
+player4 folds
+player3 wins 2
+--- Hand 83 | button: player3 | bounties: player3=9, player4=T
+player3 9d 5c | player4 Kc Qh
+player3 calls 4
+player4 checks
+flop: Jh Tc 9h
+player4 checks
+player3 bets 5
+player4 folds
+player3 wins 16 (bounty!)
+--- Hand 84 | button: player4 | bounties: player3=9, player4=T
+player3 Jc 8c | player4 Ah 7c
+player4 folds
+player3 wins 2
+--- Hand 85 | button: player3 | bounties: player3=9, player4=T
+player3 Kd Td | player4 2d 9s
+player3 raises to 8
+player4 folds
+player3 wins 4
+--- Hand 86 | button: player4 | bounties: player3=9, player4=T
+player3 Qc Jh | player4 Ac 6h
+player4 folds
+player3 wins 2
+--- Hand 87 | button: player3 | bounties: player3=9, player4=T
+player3 8s 3c | player4 Th 2d
+player3 calls 4
+player4 checks
+flop: Ac 7c Ah
+player4 checks
+player3 checks
+turn: Ac 7c Ah 3s
+player4 checks
+player3 bets 4
+player4 folds
+player3 wins 4
+--- Hand 88 | button: player4 | bounties: player3=9, player4=T
+player3 Qd Tc | player4 4h Ac
+player4 folds
+player3 wins 2
+--- Hand 89 | button: player3 | bounties: player3=9, player4=T
+player3 7d 2d | player4 3s Td
+player3 calls 4
+player4 checks
+flop: 7h 5s 4d
+player4 checks
+player3 bets 4
+player4 folds
+player3 wins 4
+--- Hand 90 | button: player4 | bounties: player3=9, player4=T
+player3 6c 8d | player4 Qs 9d
+player4 folds
+player3 wins 2
+--- Hand 91 | button: player3 | bounties: player3=9, player4=T
+player3 9h 5h | player4 5s Jd
+player3 raises to 8
+player4 folds
+player3 wins 16 (bounty!)
+--- Hand 92 | button: player4 | bounties: player3=9, player4=T
+player3 4c 6s | player4 Qd Jh
+player4 folds
+player3 wins 2
+--- Hand 93 | button: player3 | bounties: player3=9, player4=T
+player3 4c 9c | player4 4h 8h
+player3 calls 4
+player4 checks
+flop: 8c 7s 4d
+player4 checks
+player3 bets 4
+player4 folds
+player3 wins 16 (bounty!)
+--- Hand 94 | button: player4 | bounties: player3=9, player4=T
+player3 Kd Ac | player4 Td 8d
+player4 folds
+player3 wins 2
+--- Hand 95 | button: player3 | bounties: player3=9, player4=T
+player3 5h Qc | player4 Ad Jd
+player3 calls 4
+player4 checks
+flop: 2d Ah 5c
+player4 checks
+player3 bets 4
+player4 folds
+player3 wins 4
+--- Hand 96 | button: player4 | bounties: player3=9, player4=T
+player3 3d 8s | player4 7h 5c
+player4 folds
+player3 wins 2
+--- Hand 97 | button: player3 | bounties: player3=9, player4=T
+player3 Qs As | player4 Kd Qh
+player3 calls 4
+player4 checks
+flop: Qd 2d 4h
+player4 checks
+player3 bets 5
+player4 folds
+player3 wins 4
+--- Hand 98 | button: player4 | bounties: player3=9, player4=T
+player3 7c 2c | player4 6c 5c
+player4 folds
+player3 wins 2
+--- Hand 99 | button: player3 | bounties: player3=9, player4=T
+player3 6s 5h | player4 5c Jc
+player3 calls 4
+player4 checks
+flop: Ad 3c Ac
+player4 checks
+player3 checks
+turn: Ad 3c Ac Td
+player4 checks
+player3 checks
+river: Ad 3c Ac Td Qh
+player4 checks
+player3 checks
+showdown: player3 One Pair, player4 One Pair
+player4 wins 16 (bounty!)
+--- Hand 100 | button: player4 | bounties: player3=9, player4=T
+player3 8s 8d | player4 Ts 5h
+player4 folds
+player3 wins 2
+--- Hand 101 | button: player3 | bounties: player3=K, player4=K
+player3 4h Kh | player4 Qs 8d
+player3 calls 4
+player4 checks
+flop: Js 3s 5h
+player4 checks
+player3 checks
+turn: Js 3s 5h 2c
+player4 checks
+player3 checks
+river: Js 3s 5h 2c Td
+player4 checks
+player3 checks
+showdown: player3 High Card, player4 High Card
+player3 wins 16 (bounty!)
+--- Hand 102 | button: player4 | bounties: player3=K, player4=K
+player3 6c 7s | player4 5h Td
+player4 folds
+player3 wins 2
+--- Hand 103 | button: player3 | bounties: player3=K, player4=K
+player3 Tc Qh | player4 Kd Jh
+player3 raises to 8
+player4 folds
+player3 wins 4
+--- Hand 104 | button: player4 | bounties: player3=K, player4=K
+player3 5s 7c | player4 Ad 8c
+player4 folds
+player3 wins 2
+--- Hand 105 | button: player3 | bounties: player3=K, player4=K
+player3 4d 7s | player4 Qs 6s
+player3 calls 4
+player4 checks
+flop: Kh Ac Kc
+player4 checks
+player3 checks
+turn: Kh Ac Kc Js
+player4 checks
+player3 checks
+river: Kh Ac Kc Js 3d
+player4 checks
+player3 checks
+showdown: player3 One Pair, player4 One Pair
+player4 wins 16 (bounty!)
+--- Hand 106 | button: player4 | bounties: player3=K, player4=K
+player3 9c Kc | player4 7h 2s
+player4 folds
+player3 wins 13 (bounty!)
+--- Hand 107 | button: player3 | bounties: player3=K, player4=K
+player3 Ac 9c | player4 6h 4s
+player3 calls 4
+player4 checks
+flop: 5h 9s 5s
+player4 checks
+player3 bets 5
+player4 folds
+player3 wins 4
+--- Hand 108 | button: player4 | bounties: player3=K, player4=K
+player3 2h Ah | player4 Ts 5h
+player4 folds
+player3 wins 2
+--- Hand 109 | button: player3 | bounties: player3=K, player4=K
+player3 Qd Js | player4 4d Ac
+player3 calls 4
+player4 checks
+flop: Ah 9c Ad
+player4 checks
+player3 bets 4
+player4 folds
+player3 wins 4
+--- Hand 110 | button: player4 | bounties: player3=K, player4=K
+player3 5h 6d | player4 2h Qh
+player4 folds
+player3 wins 2
+--- Hand 111 | button: player3 | bounties: player3=K, player4=K
+player3 Jh Qd | player4 6d 3c
+player3 calls 4
+player4 checks
+flop: 2c 7d Ac
+player4 checks
+player3 checks
+turn: 2c 7d Ac Qh
+player4 checks
+player3 bets 5
+player4 folds
+player3 wins 4
+--- Hand 112 | button: player4 | bounties: player3=K, player4=K
+player3 4s 2s | player4 Ks 8h
+player4 folds
+player3 wins 2
+--- Hand 113 | button: player3 | bounties: player3=K, player4=K
+player3 As 8s | player4 8d Jd
+player3 raises to 8
+player4 folds
+player3 wins 4
+--- Hand 114 | button: player4 | bounties: player3=K, player4=K
+player3 2d 4s | player4 5h 3c
+player4 folds
+player3 wins 2
+--- Hand 115 | button: player3 | bounties: player3=K, player4=K
+player3 9h Kd | player4 9s 7h
+player3 raises to 8
+player4 folds
+player3 wins 16 (bounty!)
+--- Hand 116 | button: player4 | bounties: player3=K, player4=K
+player3 Th 4s | player4 Jh Jd
+player4 folds
+player3 wins 2
+--- Hand 117 | button: player3 | bounties: player3=K, player4=K
+player3 6s Td | player4 3d Kd
+player3 raises to 8
+player4 folds
+player3 wins 4
+--- Hand 118 | button: player4 | bounties: player3=K, player4=K
+player3 6c 2h | player4 7h Kc
+player4 folds
+player3 wins 2
+--- Hand 119 | button: player3 | bounties: player3=K, player4=K
+player3 Td 4d | player4 3h 9h
+player3 calls 4
+player4 checks
+flop: Ts 7h Tc
+player4 checks
+player3 checks
+turn: Ts 7h Tc 9s
+player4 checks
+player3 bets 8
+player4 folds
+player3 wins 4
+--- Hand 120 | button: player4 | bounties: player3=K, player4=K
+player3 2s Qc | player4 2h 5h
+player4 folds
+player3 wins 2
+--- Hand 121 | button: player3 | bounties: player3=K, player4=K
+player3 7h 4d | player4 6s 2c
+player3 calls 4
+player4 checks
+flop: Jh Ah Qh
+player4 checks
+player3 checks
+turn: Jh Ah Qh 8c
+player4 checks
+player3 bets 4
+player4 folds
+player3 wins 4
+--- Hand 122 | button: player4 | bounties: player3=K, player4=K
+player3 9s Ac | player4 4c 5c
+player4 folds
+player3 wins 2
+--- Hand 123 | button: player3 | bounties: player3=K, player4=K
+player3 Ks Jh | player4 Ad 6s
+player3 calls 4
+player4 checks
+flop: Kh 7d 9s
+player4 checks
+player3 bets 6
+player4 folds
+player3 wins 16 (bounty!)
+--- Hand 124 | button: player4 | bounties: player3=K, player4=K
+player3 6h Kc | player4 5s 7s
+player4 folds
+player3 wins 13 (bounty!)
+--- Hand 125 | button: player3 | bounties: player3=K, player4=K
+player3 6d 9s | player4 8s 5h
+player3 calls 4
+player4 checks
+flop: 3s 8d Jc
+player4 checks
+player3 checks
+turn: 3s 8d Jc 2c
+player4 checks
+player3 bets 5
+player4 folds
+player3 wins 4
+--- Hand 126 | button: player4 | bounties: player3=J, player4=7
+player3 Ts 6s | player4 9h 7h
+player4 folds
+player3 wins 2
+--- Hand 127 | button: player3 | bounties: player3=J, player4=7
+player3 9h 8h | player4 7s 7d
+player3 calls 4
+player4 checks
+flop: 2c 6d 3s
+player4 checks
+player3 bets 4
+player4 folds
+player3 wins 4
+--- Hand 128 | button: player4 | bounties: player3=J, player4=7
+player3 4s 3d | player4 Jh 2h
+player4 folds
+player3 wins 2
+--- Hand 129 | button: player3 | bounties: player3=J, player4=7
+player3 4s 6c | player4 Js 6s
+player3 calls 4
+player4 checks
+flop: 8c 6d 8d
+player4 checks
+player3 bets 4
+player4 folds
+player3 wins 4
+--- Hand 130 | button: player4 | bounties: player3=J, player4=7
+player3 5s 4s | player4 3d 5d
+player4 folds
+player3 wins 2
+--- Hand 131 | button: player3 | bounties: player3=J, player4=7
+player3 9s 7s | player4 2d As
+player3 calls 4
+player4 checks
+flop: Jh Qs 9h
+player4 checks
+player3 bets 5
+player4 folds
+player3 wins 16 (bounty!)
+--- Hand 132 | button: player4 | bounties: player3=J, player4=7
+player3 4h 8c | player4 2c 9h
+player4 folds
+player3 wins 2
+--- Hand 133 | button: player3 | bounties: player3=J, player4=7
+player3 Ah 5s | player4 9c Ks
+player3 calls 4
+player4 checks
+flop: As 6d Qd
+player4 checks
+player3 bets 5
+player4 folds
+player3 wins 4
+--- Hand 134 | button: player4 | bounties: player3=J, player4=7
+player3 8c 4c | player4 7c Jh
+player4 folds
+player3 wins 2
+--- Hand 135 | button: player3 | bounties: player3=J, player4=7
+player3 As 5h | player4 2s Ks
+player3 calls 4
+player4 checks
+flop: Th 6h 9h
+player4 checks
+player3 bets 4
+player4 folds
+player3 wins 4
+--- Hand 136 | button: player4 | bounties: player3=J, player4=7
+player3 3h 5h | player4 8d Ad
+player4 folds
+player3 wins 2
+--- Hand 137 | button: player3 | bounties: player3=J, player4=7
+player3 Ts 3h | player4 8h 8s
+player3 calls 4
+player4 checks
+flop: 8d 5d 4h
+player4 checks
+player3 bets 4
+player4 folds
+player3 wins 4
+--- Hand 138 | button: player4 | bounties: player3=J, player4=7
+player3 3s 9s | player4 6h 4c
+player4 folds
+player3 wins 2
+--- Hand 139 | button: player3 | bounties: player3=J, player4=7
+player3 2c 8h | player4 3d 2d
+player3 calls 4
+player4 checks
+flop: Ah 5s 7s
+player4 checks
+player3 bets 4
+player4 folds
+player3 wins 4
+--- Hand 140 | button: player4 | bounties: player3=J, player4=7
+player3 3d 8c | player4 3c 7d
+player4 folds
+player3 wins 2
+--- Hand 141 | button: player3 | bounties: player3=J, player4=7
+player3 As 8h | player4 Qs 7s
+player3 calls 4
+player4 checks
+flop: 8c 2c 4d
+player4 checks
+player3 bets 5
+player4 folds
+player3 wins 4
+--- Hand 142 | button: player4 | bounties: player3=J, player4=7
+player3 8d Jh | player4 9h Qs
+player4 folds
+player3 wins 13 (bounty!)
+--- Hand 143 | button: player3 | bounties: player3=J, player4=7
+player3 9c 9d | player4 7c Ad
+player3 calls 4
+player4 checks
+flop: 5c Kh Ts
+player4 checks
+player3 bets 4
+player4 folds
+player3 wins 4
+--- Hand 144 | button: player4 | bounties: player3=J, player4=7
+player3 8h 3c | player4 5d Qs
+player4 folds
+player3 wins 2
+--- Hand 145 | button: player3 | bounties: player3=J, player4=7
+player3 9c Jc | player4 Ad Qc
+player3 calls 4
+player4 checks
+flop: Ks 6h 4h
+player4 checks
+player3 checks
+turn: Ks 6h 4h 8c
+player4 checks
+player3 bets 5
+player4 folds
+player3 wins 16 (bounty!)
+--- Hand 146 | button: player4 | bounties: player3=J, player4=7
+player3 7d Ks | player4 Ah 6s
+player4 folds
+player3 wins 2
+--- Hand 147 | button: player3 | bounties: player3=J, player4=7
+player3 6c Ac | player4 Kc 2h
+player3 calls 4
+player4 checks
+flop: 8h Ts 5s
+player4 checks
+player3 checks
+turn: 8h Ts 5s 5d
+player4 checks
+player3 checks
+river: 8h Ts 5s 5d 2c
+player4 checks
+player3 bets 5
+player4 folds
+player3 wins 4
+--- Hand 148 | button: player4 | bounties: player3=J, player4=7
+player3 6s 6d | player4 Ks 8s
+player4 folds
+player3 wins 2
+--- Hand 149 | button: player3 | bounties: player3=J, player4=7
+player3 Qh Ad | player4 6h 9h
+player3 calls 4
+player4 checks
+flop: 8c 9c 4d
+player4 checks
+player3 bets 4
+player4 folds
+player3 wins 4
+--- Hand 150 | button: player4 | bounties: player3=J, player4=7
+player3 Qc 2d | player4 Qh Qd
+player4 folds
+player3 wins 2
+--- Hand 151 | button: player3 | bounties: player3=7, player4=6
+player3 Td 2c | player4 5d 8s
+player3 calls 4
+player4 checks
+flop: 7s Tc 9c
+player4 checks
+player3 bets 4
+player4 folds
+player3 wins 16 (bounty!)
+--- Hand 152 | button: player4 | bounties: player3=7, player4=6
+player3 3h 7c | player4 Kc 4d
+player4 folds
+player3 wins 13 (bounty!)
+--- Hand 153 | button: player3 | bounties: player3=7, player4=6
+player3 Kc 3h | player4 Qh Ts
+player3 calls 4
+player4 checks
+flop: 2s 3d 7h
+player4 checks
+player3 bets 4
+player4 folds
+player3 wins 16 (bounty!)
+--- Hand 154 | button: player4 | bounties: player3=7, player4=6
+player3 8h 8c | player4 Th Tc
+player4 folds
+player3 wins 2
+--- Hand 155 | button: player3 | bounties: player3=7, player4=6
+player3 4c 3s | player4 5h Ts
+player3 folds
+player4 wins 2
+--- Hand 156 | button: player4 | bounties: player3=7, player4=6
+player3 Ah 2h | player4 Th 6h
+player4 folds
+player3 wins 2
+--- Hand 157 | button: player3 | bounties: player3=7, player4=6
+player3 Ah 6h | player4 4d 3d
+player3 calls 4
+player4 checks
+flop: Qc Ts Js
+player4 checks
+player3 bets 4
+player4 folds
+player3 wins 4
+--- Hand 158 | button: player4 | bounties: player3=7, player4=6
+player3 3c 9s | player4 As 9c
+player4 folds
+player3 wins 2
+--- Hand 159 | button: player3 | bounties: player3=7, player4=6
+player3 6h 3h | player4 Kc Td
+player3 calls 4
+player4 checks
+flop: Tc Ts 6d
+player4 checks
+player3 bets 4
+player4 folds
+player3 wins 4
+--- Hand 160 | button: player4 | bounties: player3=7, player4=6
+player3 Tc Qh | player4 As 9c
+player4 folds
+player3 wins 2
+--- Hand 161 | button: player3 | bounties: player3=7, player4=6
+player3 Qh Qs | player4 3s Kc
+player3 raises to 8
+player4 folds
+player3 wins 4
+--- Hand 162 | button: player4 | bounties: player3=7, player4=6
+player3 6d 5h | player4 Td Ad
+player4 folds
+player3 wins 2
+--- Hand 163 | button: player3 | bounties: player3=7, player4=6
+player3 4d 9d | player4 Ks 7c
+player3 raises to 8
+player4 folds
+player3 wins 4
+--- Hand 164 | button: player4 | bounties: player3=7, player4=6
+player3 4c Qd | player4 6s 9d
+player4 folds
+player3 wins 2
+--- Hand 165 | button: player3 | bounties: player3=7, player4=6
+player3 6s 4c | player4 5d Jc
+player3 calls 4
+player4 checks
+flop: 7d 2s Qd
+player4 checks
+player3 bets 4
+player4 folds
+player3 wins 16 (bounty!)
+--- Hand 166 | button: player4 | bounties: player3=7, player4=6
+player3 4s 9s | player4 3h 7d
+player4 folds
+player3 wins 2
+--- Hand 167 | button: player3 | bounties: player3=7, player4=6
+player3 3h 7h | player4 8h 3d
+player3 calls 4
+player4 checks
+flop: 7s 2s 7d
+player4 checks
+player3 bets 8
+player4 folds
+player3 wins 16 (bounty!)
+--- Hand 168 | button: player4 | bounties: player3=7, player4=6
+player3 5s 2d | player4 Tc 6c
+player4 folds
+player3 wins 2
+--- Hand 169 | button: player3 | bounties: player3=7, player4=6
+player3 4h Ah | player4 7c Th
+player3 calls 4
+player4 checks
+flop: 3c 8s Ts
+player4 checks
+player3 checks
+turn: 3c 8s Ts Tc
+player4 checks
+player3 checks
+river: 3c 8s Ts Tc 3s
+player4 checks
+player3 bets 4
+player4 folds
+player3 wins 4
+--- Hand 170 | button: player4 | bounties: player3=7, player4=6
+player3 4d Tc | player4 3s 5c
+player4 folds
+player3 wins 2
+--- Hand 171 | button: player3 | bounties: player3=7, player4=6
+player3 2c Qc | player4 Kd Kh
+player3 calls 4
+player4 checks
+flop: 3h 7c Ah
+player4 checks
+player3 checks
+turn: 3h 7c Ah Ks
+player4 checks
+player3 bets 4
+player4 folds
+player3 wins 16 (bounty!)
+--- Hand 172 | button: player4 | bounties: player3=7, player4=6
+player3 6d Kc | player4 As 6h
+player4 folds
+player3 wins 2
+--- Hand 173 | button: player3 | bounties: player3=7, player4=6
+player3 Th 3h | player4 3c Ah
+player3 calls 4
+player4 checks
+flop: 3d 2s Ks
+player4 checks
+player3 bets 4
+player4 folds
+player3 wins 4
+--- Hand 174 | button: player4 | bounties: player3=7, player4=6
+player3 8c 5h | player4 Ac 7d
+player4 folds
+player3 wins 2
+--- Hand 175 | button: player3 | bounties: player3=7, player4=6
+player3 Qc 6s | player4 Ac 9d
+player3 calls 4
+player4 checks
+flop: Tc 9h 3s
+player4 checks
+player3 checks
+turn: Tc 9h 3s 7s
+player4 checks
+player3 checks
+river: Tc 9h 3s 7s Jc
+player4 checks
+player3 checks
+showdown: player3 High Card, player4 One Pair
+player4 wins 4
+--- Hand 176 | button: player4 | bounties: player3=8, player4=3
+player3 As 5s | player4 8s 9s
+player4 folds
+player3 wins 2
+--- Hand 177 | button: player3 | bounties: player3=8, player4=3
+player3 4s 6d | player4 Js Kd
+player3 calls 4
+player4 checks
+flop: 7c Qh Ah
+player4 checks
+player3 checks
+turn: 7c Qh Ah 7s
+player4 checks
+player3 bets 5
+player4 folds
+player3 wins 4
+--- Hand 178 | button: player4 | bounties: player3=8, player4=3
+player3 8d 3h | player4 3d 2d
+player4 folds
+player3 wins 13 (bounty!)
+--- Hand 179 | button: player3 | bounties: player3=8, player4=3
+player3 8s 6s | player4 2s 2c
+player3 calls 4
+player4 checks
+flop: 7c Ac 7s
+player4 checks
+player3 bets 5
+player4 folds
+player3 wins 16 (bounty!)
+--- Hand 180 | button: player4 | bounties: player3=8, player4=3
+player3 Jd 3d | player4 6d 3h
+player4 folds
+player3 wins 2
+--- Hand 181 | button: player3 | bounties: player3=8, player4=3
+player3 8c Ad | player4 8s Th
+player3 calls 4
+player4 checks
+flop: Ac 2h 2c
+player4 checks
+player3 checks
+turn: Ac 2h 2c Td
+player4 checks
+player3 bets 6
+player4 folds
+player3 wins 16 (bounty!)
+--- Hand 182 | button: player4 | bounties: player3=8, player4=3
+player3 Qc Jc | player4 9d Kc
+player4 folds
+player3 wins 2
+--- Hand 183 | button: player3 | bounties: player3=8, player4=3
+player3 4s 3h | player4 Ks 9d
+player3 folds
+player4 wins 2
+--- Hand 184 | button: player4 | bounties: player3=8, player4=3
+player3 Ad 2h | player4 6d Ac
+player4 folds
+player3 wins 2
+--- Hand 185 | button: player3 | bounties: player3=8, player4=3
+player3 8c 3s | player4 7s 7d
+player3 calls 4
+player4 checks
+flop: 3h 9d 3d
+player4 checks
+player3 checks
+turn: 3h 9d 3d 8h
+player4 checks
+player3 bets 9
+player4 folds
+player3 wins 16 (bounty!)
+--- Hand 186 | button: player4 | bounties: player3=8, player4=3
+player3 Kh Qh | player4 Jh Ts
+player4 folds
+player3 wins 2
+--- Hand 187 | button: player3 | bounties: player3=8, player4=3
+player3 2d 8c | player4 5d 5c
+player3 calls 4
+player4 checks
+flop: Js Qd 9h
+player4 checks
+player3 bets 4
+player4 folds
+player3 wins 16 (bounty!)
+--- Hand 188 | button: player4 | bounties: player3=8, player4=3
+player3 5s Js | player4 Ts 7h
+player4 folds
+player3 wins 2
+--- Hand 189 | button: player3 | bounties: player3=8, player4=3
+player3 Kd Qh | player4 5s 2c
+player3 calls 4
+player4 checks
+flop: 2h Jc Jd
+player4 checks
+player3 bets 4
+player4 folds
+player3 wins 4
+--- Hand 190 | button: player4 | bounties: player3=8, player4=3
+player3 5s 6c | player4 Qc Ad
+player4 folds
+player3 wins 2
+--- Hand 191 | button: player3 | bounties: player3=8, player4=3
+player3 7s 2c | player4 3h Qh
+player3 folds
+player4 wins 13 (bounty!)
+--- Hand 192 | button: player4 | bounties: player3=8, player4=3
+player3 Qs 2d | player4 9c Ac
+player4 folds
+player3 wins 2
+--- Hand 193 | button: player3 | bounties: player3=8, player4=3
+player3 6s Jh | player4 Ac Th
+player3 calls 4
+player4 checks
+flop: 7c Ah Jd
+player4 checks
+player3 bets 4
+player4 folds
+player3 wins 4
+--- Hand 194 | button: player4 | bounties: player3=8, player4=3
+player3 8s Kc | player4 7s Ac
+player4 folds
+player3 wins 13 (bounty!)
+--- Hand 195 | button: player3 | bounties: player3=8, player4=3
+player3 4s 3c | player4 Qc 6s
+player3 folds
+player4 wins 2
+--- Hand 196 | button: player4 | bounties: player3=8, player4=3
+player3 7s Kd | player4 5d 4h
+player4 folds
+player3 wins 2
+--- Hand 197 | button: player3 | bounties: player3=8, player4=3
+player3 Kd 5h | player4 6h 2c
+player3 calls 4
+player4 checks
+flop: Jh 2s 8d
+player4 checks
+player3 checks
+turn: Jh 2s 8d Tc
+player4 checks
+player3 checks
+river: Jh 2s 8d Tc Ah
+player4 checks
+player3 checks
+showdown: player3 High Card, player4 One Pair
+player4 wins 4
+--- Hand 198 | button: player4 | bounties: player3=8, player4=3
+player3 8h 5h | player4 6d Td
+player4 folds
+player3 wins 13 (bounty!)
+--- Hand 199 | button: player3 | bounties: player3=8, player4=3
+player3 9h 5c | player4 2h 5s
+player3 calls 4
+player4 checks
+flop: 2c 4c Ad
+player4 checks
+player3 checks
+turn: 2c 4c Ad 3s
+player4 checks
+player3 checks
+river: 2c 4c Ad 3s Js
+player4 checks
+player3 bets 6
+player4 folds
+player3 wins 4
+--- Hand 200 | button: player4 | bounties: player3=8, player4=3
+player3 6s Ts | player4 9s 9c
+player4 folds
+player3 wins 2
+--- Hand 201 | button: player3 | bounties: player3=9, player4=2
+player3 Jh 5c | player4 2h 5s
+player3 raises to 9
+player4 folds
+player3 wins 4
+--- Hand 202 | button: player4 | bounties: player3=9, player4=2
+player3 9c 5d | player4 As Td
+player4 folds
+player3 wins 13 (bounty!)
+--- Hand 203 | button: player3 | bounties: player3=9, player4=2
+player3 Ah Jc | player4 9d 8d
+player3 raises to 9
+player4 folds
+player3 wins 4
+--- Hand 204 | button: player4 | bounties: player3=9, player4=2
+player3 Kc 7s | player4 5d 9c
+player4 folds
+player3 wins 2
+--- Hand 205 | button: player3 | bounties: player3=9, player4=2
+player3 Tc Ac | player4 Ts 7h
+player3 calls 4
+player4 checks
+flop: 4h Kd Qc
+player4 checks
+player3 bets 4
+player4 folds
+player3 wins 4
+--- Hand 206 | button: player4 | bounties: player3=9, player4=2
+player3 Qs 8d | player4 2d 9h
+player4 folds
+player3 wins 2
+--- Hand 207 | button: player3 | bounties: player3=9, player4=2
+player3 Kd Tc | player4 2d 6s
+player3 calls 4
+player4 checks
+flop: 6h Qh 4d
+player4 checks
+player3 checks
+turn: 6h Qh 4d Jh
+player4 checks
+player3 checks
+river: 6h Qh 4d Jh Ac
+player4 checks
+player3 bets 6
+player4 folds
+player3 wins 4
+--- Hand 208 | button: player4 | bounties: player3=9, player4=2
+player3 9c Qd | player4 7s 4s
+player4 folds
+player3 wins 13 (bounty!)
+--- Hand 209 | button: player3 | bounties: player3=9, player4=2
+player3 Kc Th | player4 8h 7s
+player3 raises to 8
+player4 folds
+player3 wins 4
+--- Hand 210 | button: player4 | bounties: player3=9, player4=2
+player3 Kd 4s | player4 9d As
+player4 folds
+player3 wins 2
+--- Hand 211 | button: player3 | bounties: player3=9, player4=2
+player3 Qh 4s | player4 Jd Ac
+player3 calls 4
+player4 checks
+flop: 5d 8h Kh
+player4 checks
+player3 checks
+turn: 5d 8h Kh Js
+player4 checks
+player3 checks
+river: 5d 8h Kh Js 6d
+player4 checks
+player3 checks
+showdown: player3 High Card, player4 One Pair
+player4 wins 4
+--- Hand 212 | button: player4 | bounties: player3=9, player4=2
+player3 4d Th | player4 3h 8c
+player4 folds
+player3 wins 2
+--- Hand 213 | button: player3 | bounties: player3=9, player4=2
+player3 5c 2s | player4 Kd 4h
+player3 folds
+player4 wins 2
+--- Hand 214 | button: player4 | bounties: player3=9, player4=2
+player3 7d Jc | player4 Qd 2d
+player4 folds
+player3 wins 2
+--- Hand 215 | button: player3 | bounties: player3=9, player4=2
+player3 8s Jh | player4 4s 2s
+player3 calls 4
+player4 checks
+flop: 3h Ts 9h
+player4 checks
+player3 bets 5
+player4 folds
+player3 wins 16 (bounty!)
+--- Hand 216 | button: player4 | bounties: player3=9, player4=2
+player3 Th Kd | player4 Kh 8d
+player4 folds
+player3 wins 2
+--- Hand 217 | button: player3 | bounties: player3=9, player4=2
+player3 5c Kd | player4 Qd 3c
+player3 calls 4
+player4 checks
+flop: 9s 5h 9h
+player4 checks
+player3 bets 5
+player4 folds
+player3 wins 16 (bounty!)
+--- Hand 218 | button: player4 | bounties: player3=9, player4=2
+player3 5d Kd | player4 8h Jh
+player4 folds
+player3 wins 2
+--- Hand 219 | button: player3 | bounties: player3=9, player4=2
+player3 5d 9s | player4 3h 5c
+player3 calls 4
+player4 checks
+flop: Kd Ac Tc
+player4 checks
+player3 checks
+turn: Kd Ac Tc 3d
+player4 checks
+player3 checks
+river: Kd Ac Tc 3d 2h
+player4 checks
+player3 checks
+showdown: player3 High Card, player4 One Pair
+player4 wins 16 (bounty!)
+--- Hand 220 | button: player4 | bounties: player3=9, player4=2
+player3 Qs 9h | player4 Qh Ac
+player4 folds
+player3 wins 13 (bounty!)
+--- Hand 221 | button: player3 | bounties: player3=9, player4=2
+player3 8s 7c | player4 5d As
+player3 calls 4
+player4 checks
+flop: 2h Ks Jd
+player4 checks
+player3 bets 5
+player4 folds
+player3 wins 4
+--- Hand 222 | button: player4 | bounties: player3=9, player4=2
+player3 Jd Ad | player4 6h As
+player4 folds
+player3 wins 2
+--- Hand 223 | button: player3 | bounties: player3=9, player4=2
+player3 5s Jd | player4 5c Qh
+player3 raises to 9
+player4 folds
+player3 wins 4
+--- Hand 224 | button: player4 | bounties: player3=9, player4=2
+player3 Jd Ad | player4 9s Kd
+player4 folds
+player3 wins 2
+--- Hand 225 | button: player3 | bounties: player3=9, player4=2
+player3 3s Td | player4 Jh 7c
+player3 calls 4
+player4 checks
+flop: 3d Qc Qs
+player4 checks
+player3 bets 4
+player4 folds
+player3 wins 4
+--- Hand 226 | button: player4 | bounties: player3=6, player4=9
+player3 Ks 8h | player4 9c 5s
+player4 folds
+player3 wins 2
+--- Hand 227 | button: player3 | bounties: player3=6, player4=9
+player3 4c Jc | player4 Ah 5h
+player3 calls 4
+player4 checks
+flop: 7d Ks As
+player4 checks
+player3 bets 4
+player4 folds
+player3 wins 4
+--- Hand 228 | button: player4 | bounties: player3=6, player4=9
+player3 5s 6s | player4 Qh Ts
+player4 folds
+player3 wins 13 (bounty!)
+--- Hand 229 | button: player3 | bounties: player3=6, player4=9
+player3 7d 4s | player4 Th 3s
+player3 calls 4
+player4 checks
+flop: Td 3c 5s
+player4 checks
+player3 checks
+turn: Td 3c 5s 4c
+player4 checks
+player3 bets 4
+player4 folds
+player3 wins 4
+--- Hand 230 | button: player4 | bounties: player3=6, player4=9
+player3 2c 7s | player4 9c 9d
+player4 folds
+player3 wins 2
+--- Hand 231 | button: player3 | bounties: player3=6, player4=9
+player3 Tc Ad | player4 4s 5s
+player3 calls 4
+player4 checks
+flop: Th Kd 8h
+player4 checks
+player3 bets 5
+player4 folds
+player3 wins 4
+--- Hand 232 | button: player4 | bounties: player3=6, player4=9
+player3 8h 7c | player4 Jh 2d
+player4 folds
+player3 wins 2
+--- Hand 233 | button: player3 | bounties: player3=6, player4=9
+player3 7h 9c | player4 Jh 3d
+player3 raises to 8
+player4 folds
+player3 wins 4
+--- Hand 234 | button: player4 | bounties: player3=6, player4=9
+player3 8s Ac | player4 9h Td
+player4 folds
+player3 wins 2
+--- Hand 235 | button: player3 | bounties: player3=6, player4=9
+player3 Td Ad | player4 5h 9s
+player3 calls 4
+player4 checks
+flop: 5d 6s Kh
+player4 checks
+player3 bets 5
+player4 folds
+player3 wins 16 (bounty!)
+--- Hand 236 | button: player4 | bounties: player3=6, player4=9
+player3 5c 5h | player4 9s Js
+player4 folds
+player3 wins 2
+--- Hand 237 | button: player3 | bounties: player3=6, player4=9
+player3 Ad 6s | player4 Kd 8c
+player3 calls 4
+player4 checks
+flop: Qc Th 7h
+player4 checks
+player3 checks
+turn: Qc Th 7h 9s
+player4 checks
+player3 checks
+river: Qc Th 7h 9s 3c
+player4 checks
+player3 checks
+showdown: player3 High Card, player4 High Card
+player3 wins 16 (bounty!)
+--- Hand 238 | button: player4 | bounties: player3=6, player4=9
+player3 Ac Td | player4 Ad Ah
+player4 folds
+player3 wins 2
+--- Hand 239 | button: player3 | bounties: player3=6, player4=9
+player3 2s 6d | player4 4d Kc
+player3 folds
+player4 wins 2
+--- Hand 240 | button: player4 | bounties: player3=6, player4=9
+player3 3c 4d | player4 9s As
+player4 folds
+player3 wins 2
+--- Hand 241 | button: player3 | bounties: player3=6, player4=9
+player3 9d 7c | player4 5c 7s
+player3 calls 4
+player4 checks
+flop: 3s 6s Kd
+player4 checks
+player3 checks
+turn: 3s 6s Kd 5d
+player4 checks
+player3 checks
+river: 3s 6s Kd 5d 4s
+player4 checks
+player3 bets 6
+player4 folds
+player3 wins 16 (bounty!)
+--- Hand 242 | button: player4 | bounties: player3=6, player4=9
+player3 Ks 8c | player4 Qh 6c
+player4 folds
+player3 wins 2
+--- Hand 243 | button: player3 | bounties: player3=6, player4=9
+player3 Tc Td | player4 Kc Jc
+player3 calls 4
+player4 checks
+flop: Ad Qh 2h
+player4 checks
+player3 bets 4
+player4 folds
+player3 wins 4
+--- Hand 244 | button: player4 | bounties: player3=6, player4=9
+player3 Ac Kc | player4 9d 4s
+player4 folds
+player3 wins 2
+--- Hand 245 | button: player3 | bounties: player3=6, player4=9
+player3 Ad 2c | player4 3h 5d
+player3 calls 4
+player4 checks
+flop: Qs Qc Jh
+player4 checks
+player3 bets 4
+player4 folds
+player3 wins 4
+--- Hand 246 | button: player4 | bounties: player3=6, player4=9
+player3 Ac Js | player4 7h Ks
+player4 folds
+player3 wins 2
+--- Hand 247 | button: player3 | bounties: player3=6, player4=9
+player3 4c 3h | player4 4h 8c
+player3 folds
+player4 wins 2
+--- Hand 248 | button: player4 | bounties: player3=6, player4=9
+player3 Tc 2c | player4 Jh 9c
+player4 folds
+player3 wins 2
+--- Hand 249 | button: player3 | bounties: player3=6, player4=9
+player3 Kh 4s | player4 2h 3d
+player3 calls 4
+player4 checks
+flop: Js Jc Qd
+player4 checks
+player3 bets 4
+player4 folds
+player3 wins 4
+--- Hand 250 | button: player4 | bounties: player3=6, player4=9
+player3 Td 8d | player4 Jc 4s
+player4 folds
+player3 wins 2
+--- Hand 251 | button: player3 | bounties: player3=4, player4=6
+player3 5d Ks | player4 3s 2d
+player3 calls 4
+player4 checks
+flop: 6d 8s 9h
+player4 checks
+player3 bets 4
+player4 folds
+player3 wins 4
+--- Hand 252 | button: player4 | bounties: player3=4, player4=6
+player3 8s 3s | player4 9d 4s
+player4 folds
+player3 wins 2
+--- Hand 253 | button: player3 | bounties: player3=4, player4=6
+player3 Qs 5h | player4 2c 6s
+player3 calls 4
+player4 checks
+flop: Ks 5s Qd
+player4 checks
+player3 bets 8
+player4 folds
+player3 wins 4
+--- Hand 254 | button: player4 | bounties: player3=4, player4=6
+player3 Ad Ks | player4 2d 9d
+player4 folds
+player3 wins 2
+--- Hand 255 | button: player3 | bounties: player3=4, player4=6
+player3 Jd Ac | player4 5d 7c
+player3 calls 4
+player4 checks
+flop: As 7s 5s
+player4 checks
+player3 bets 4
+player4 folds
+player3 wins 4
+--- Hand 256 | button: player4 | bounties: player3=4, player4=6
+player3 7h 5c | player4 2d 2h
+player4 folds
+player3 wins 2
+--- Hand 257 | button: player3 | bounties: player3=4, player4=6
+player3 3s 5s | player4 6h Ah
+player3 calls 4
+player4 checks
+flop: 7h As 9s
+player4 checks
+player3 checks
+turn: 7h As 9s Kc
+player4 checks
+player3 checks
+river: 7h As 9s Kc 7d
+player4 checks
+player3 checks
+showdown: player3 One Pair, player4 Two Pair
+player4 wins 16 (bounty!)
+--- Hand 258 | button: player4 | bounties: player3=4, player4=6
+player3 Jc 6s | player4 Qc 8c
+player4 folds
+player3 wins 2
+--- Hand 259 | button: player3 | bounties: player3=4, player4=6
+player3 2c Ac | player4 Jc 5h
+player3 calls 4
+player4 checks
+flop: 7d Js Tc
+player4 checks
+player3 checks
+turn: 7d Js Tc 4d
+player4 checks
+player3 checks
+river: 7d Js Tc 4d Ad
+player4 checks
+player3 bets 5
+player4 folds
+player3 wins 16 (bounty!)
+--- Hand 260 | button: player4 | bounties: player3=4, player4=6
+player3 5h Tc | player4 4h Kc
+player4 folds
+player3 wins 2
+--- Hand 261 | button: player3 | bounties: player3=4, player4=6
+player3 8d 3h | player4 Qd 4h
+player3 calls 4
+player4 checks
+flop: 7d 7c Kd
+player4 checks
+player3 bets 4
+player4 folds
+player3 wins 4
+--- Hand 262 | button: player4 | bounties: player3=4, player4=6
+player3 7c Ts | player4 4d 6d
+player4 folds
+player3 wins 2
+--- Hand 263 | button: player3 | bounties: player3=4, player4=6
+player3 Jh 4d | player4 6c Th
+player3 calls 4
+player4 checks
+flop: 6h Ks Kh
+player4 checks
+player3 bets 4
+player4 folds
+player3 wins 16 (bounty!)
+--- Hand 264 | button: player4 | bounties: player3=4, player4=6
+player3 9h 3d | player4 Qc 5h
+player4 folds
+player3 wins 2
+--- Hand 265 | button: player3 | bounties: player3=4, player4=6
+player3 7h 9h | player4 2h Ks
+player3 calls 4
+player4 checks
+flop: Jc Qs 4d
+player4 checks
+player3 bets 5
+player4 folds
+player3 wins 16 (bounty!)
+--- Hand 266 | button: player4 | bounties: player3=4, player4=6
+player3 Th 6s | player4 8h Jd
+player4 folds
+player3 wins 2
+--- Hand 267 | button: player3 | bounties: player3=4, player4=6
+player3 8s Ts | player4 5s Ac
+player3 raises to 9
+player4 folds
+player3 wins 4
+--- Hand 268 | button: player4 | bounties: player3=4, player4=6
+player3 5s 3s | player4 Th As
+player4 folds
+player3 wins 2
+--- Hand 269 | button: player3 | bounties: player3=4, player4=6
+player3 2c 9c | player4 Qs 3h
+player3 calls 4
+player4 checks
+flop: 8s 9h 8c
+player4 checks
+player3 bets 4
+player4 folds
+player3 wins 4
+--- Hand 270 | button: player4 | bounties: player3=4, player4=6
+player3 8s Jc | player4 6c 4c
+player4 folds
+player3 wins 2
+--- Hand 271 | button: player3 | bounties: player3=4, player4=6
+player3 3h 5s | player4 7h Jh
+player3 folds
+player4 wins 2
+--- Hand 272 | button: player4 | bounties: player3=4, player4=6
+player3 Ks 7d | player4 Qh 2s
+player4 folds
+player3 wins 2
+--- Hand 273 | button: player3 | bounties: player3=4, player4=6
+player3 3c Kd | player4 Ad Jc
+player3 calls 4
+player4 checks
+flop: Qh Js 6h
+player4 checks
+player3 bets 5
+player4 folds
+player3 wins 4
+--- Hand 274 | button: player4 | bounties: player3=4, player4=6
+player3 6h 9s | player4 4d 2h
+player4 folds
+player3 wins 2
+--- Hand 275 | button: player3 | bounties: player3=4, player4=6
+player3 4s 7c | player4 2h 2d
+player3 calls 4
+player4 checks
+flop: Ks 8c Qh
+player4 checks
+player3 bets 5
+player4 folds
+player3 wins 16 (bounty!)
+--- Hand 276 | button: player4 | bounties: player3=8, player4=8
+player3 Ks As | player4 Js Ts
+player4 folds
+player3 wins 2
+--- Hand 277 | button: player3 | bounties: player3=8, player4=8
+player3 Qh Jd | player4 Ac 8c
+player3 calls 4
+player4 checks
+flop: Jh 8s Jc
+player4 checks
+player3 bets 9
+player4 folds
+player3 wins 16 (bounty!)
+--- Hand 278 | button: player4 | bounties: player3=8, player4=8
+player3 4s Ad | player4 9h 5h
+player4 folds
+player3 wins 2
+--- Hand 279 | button: player3 | bounties: player3=8, player4=8
+player3 4s Ac | player4 3s Jh
+player3 calls 4
+player4 checks
+flop: As Qd 7d
+player4 checks
+player3 bets 4
+player4 folds
+player3 wins 4
+--- Hand 280 | button: player4 | bounties: player3=8, player4=8
+player3 2h Td | player4 Ts 5s
+player4 folds
+player3 wins 2
+--- Hand 281 | button: player3 | bounties: player3=8, player4=8
+player3 As 3c | player4 7s Kd
+player3 calls 4
+player4 checks
+flop: 3h 8s 9d
+player4 checks
+player3 bets 4
+player4 folds
+player3 wins 16 (bounty!)
+--- Hand 282 | button: player4 | bounties: player3=8, player4=8
+player3 Tc 8c | player4 3d 8s
+player4 folds
+player3 wins 13 (bounty!)
+--- Hand 283 | button: player3 | bounties: player3=8, player4=8
+player3 Ad 8d | player4 7h 6h
+player3 calls 4
+player4 checks
+flop: 2d Th 3h
+player4 checks
+player3 bets 5
+player4 folds
+player3 wins 16 (bounty!)
+--- Hand 284 | button: player4 | bounties: player3=8, player4=8
+player3 Jh 5s | player4 3c 3s
+player4 folds
+player3 wins 2
+--- Hand 285 | button: player3 | bounties: player3=8, player4=8
+player3 4h Qs | player4 5h 5c
+player3 calls 4
+player4 checks
+flop: 4s 6s Qc
+player4 checks
+player3 bets 5
+player4 folds
+player3 wins 4
+--- Hand 286 | button: player4 | bounties: player3=8, player4=8
+player3 2d Jd | player4 6c Kc
+player4 folds
+player3 wins 2
+--- Hand 287 | button: player3 | bounties: player3=8, player4=8
+player3 2h 6s | player4 Ts As
+player3 folds
+player4 wins 2
+--- Hand 288 | button: player4 | bounties: player3=8, player4=8
+player3 Qh Td | player4 5c 7s
+player4 folds
+player3 wins 2
+--- Hand 289 | button: player3 | bounties: player3=8, player4=8
+player3 3s Ac | player4 4d 2c
+player3 calls 4
+player4 checks
+flop: Qs Ts Jh
+player4 checks
+player3 bets 5
+player4 folds
+player3 wins 4
+--- Hand 290 | button: player4 | bounties: player3=8, player4=8
+player3 Ac 2h | player4 9h Qd
+player4 folds
+player3 wins 2
+--- Hand 291 | button: player3 | bounties: player3=8, player4=8
+player3 6h Qd | player4 Kd 7s
+player3 calls 4
+player4 checks
+flop: 8h Js Tc
+player4 checks
+player3 bets 4
+player4 folds
+player3 wins 16 (bounty!)
+--- Hand 292 | button: player4 | bounties: player3=8, player4=8
+player3 Ah Tc | player4 Kd 5d
+player4 folds
+player3 wins 2
+--- Hand 293 | button: player3 | bounties: player3=8, player4=8
+player3 Kc Qs | player4 8s Tc
+player3 calls 4
+player4 checks
+flop: 6s 7d 5s
+player4 checks
+player3 bets 4
+player4 folds
+player3 wins 4
+--- Hand 294 | button: player4 | bounties: player3=8, player4=8
+player3 8c Ah | player4 2h Qs
+player4 folds
+player3 wins 13 (bounty!)
+--- Hand 295 | button: player3 | bounties: player3=8, player4=8
+player3 2c 2d | player4 3s Ad
+player3 calls 4
+player4 checks
+flop: 6c 9s Qh
+player4 checks
+player3 checks
+turn: 6c 9s Qh 4s
+player4 checks
+player3 checks
+river: 6c 9s Qh 4s Kc
+player4 checks
+player3 checks
+showdown: player3 One Pair, player4 High Card
+player3 wins 4
+--- Hand 296 | button: player4 | bounties: player3=8, player4=8
+player3 As 5h | player4 6d 4s
+player4 folds
+player3 wins 2
+--- Hand 297 | button: player3 | bounties: player3=8, player4=8
+player3 Js Ah | player4 7s 6c
+player3 raises to 9
+player4 folds
+player3 wins 4
+--- Hand 298 | button: player4 | bounties: player3=8, player4=8
+player3 Kh Th | player4 2c 9d
+player4 folds
+player3 wins 2
+--- Hand 299 | button: player3 | bounties: player3=8, player4=8
+player3 9s 4s | player4 5d 6c
+player3 calls 4
+player4 checks
+flop: Qh 5h Td
+player4 checks
+player3 bets 5
+player4 folds
+player3 wins 4
+--- Hand 300 | button: player4 | bounties: player3=8, player4=8
+player3 4d As | player4 4h 5h
+player4 folds
+player3 wins 2
+--- Hand 301 | button: player3 | bounties: player3=T, player4=A
+player3 7d 2h | player4 8d 6s
+player3 folds
+player4 wins 2
+--- Hand 302 | button: player4 | bounties: player3=T, player4=A
+player3 Kc 2h | player4 4s 9h
+player4 folds
+player3 wins 2
+--- Hand 303 | button: player3 | bounties: player3=T, player4=A
+player3 2h Jc | player4 Ad Qh
+player3 calls 4
+player4 checks
+flop: 6h 2d 5c
+player4 checks
+player3 checks
+turn: 6h 2d 5c 3c
+player4 checks
+player3 checks
+river: 6h 2d 5c 3c Qs
+player4 checks
+player3 checks
+showdown: player3 One Pair, player4 One Pair
+player4 wins 16 (bounty!)
+--- Hand 304 | button: player4 | bounties: player3=T, player4=A
+player3 Th As | player4 8d 6s
+player4 folds
+player3 wins 13 (bounty!)
+--- Hand 305 | button: player3 | bounties: player3=T, player4=A
+player3 2c Jc | player4 2d Qs
+player3 calls 4
+player4 checks
+flop: 3d Td Qc
+player4 checks
+player3 bets 4
+player4 folds
+player3 wins 16 (bounty!)
+--- Hand 306 | button: player4 | bounties: player3=T, player4=A
+player3 Td Ks | player4 7c 9d
+player4 folds
+player3 wins 13 (bounty!)
+--- Hand 307 | button: player3 | bounties: player3=T, player4=A
+player3 9d 3h | player4 6d 8d
+player3 calls 4
+player4 checks
+flop: 8s Th 3c
+player4 checks
+player3 bets 4
+player4 folds
+player3 wins 16 (bounty!)
+--- Hand 308 | button: player4 | bounties: player3=T, player4=A
+player3 Th 9c | player4 3s 6d
+player4 folds
+player3 wins 13 (bounty!)
+--- Hand 309 | button: player3 | bounties: player3=T, player4=A
+player3 3h 3d | player4 Ah 2c
+player3 calls 4
+player4 checks
+flop: Jh 5d 6h
+player4 checks
+player3 bets 4
+player4 folds
+player3 wins 4
+--- Hand 310 | button: player4 | bounties: player3=T, player4=A
+player3 Qd Qc | player4 Jh 6d
+player4 folds
+player3 wins 2
+--- Hand 311 | button: player3 | bounties: player3=T, player4=A
+player3 7h Qh | player4 Td 7c
+player3 calls 4
+player4 checks
+flop: Js 5h Qc
+player4 checks
+player3 bets 5
+player4 folds
+player3 wins 4
+--- Hand 312 | button: player4 | bounties: player3=T, player4=A
+player3 4d 8s | player4 4h Qs
+player4 folds
+player3 wins 2
+--- Hand 313 | button: player3 | bounties: player3=T, player4=A
+player3 Qh 4d | player4 Ks 5d
+player3 raises to 9
+player4 folds
+player3 wins 4
+--- Hand 314 | button: player4 | bounties: player3=T, player4=A
+player3 2d Kd | player4 4c 9c
+player4 folds
+player3 wins 2
+--- Hand 315 | button: player3 | bounties: player3=T, player4=A
+player3 3s Js | player4 Jh 7c
+player3 calls 4
+player4 checks
+flop: 2d 3c Tc
+player4 checks
+player3 bets 4
+player4 folds
+player3 wins 16 (bounty!)
+--- Hand 316 | button: player4 | bounties: player3=T, player4=A
+player3 3s Kh | player4 Ac 2s
+player4 folds
+player3 wins 2
+--- Hand 317 | button: player3 | bounties: player3=T, player4=A
+player3 5h 9d | player4 4s 3c
+player3 calls 4
+player4 checks
+flop: 2d Kd As
+player4 checks
+player3 checks
+turn: 2d Kd As 3s
+player4 checks
+player3 checks
+river: 2d Kd As 3s Th
+player4 checks
+player3 checks
+showdown: player3 High Card, player4 One Pair
+player4 wins 16 (bounty!)
+--- Hand 318 | button: player4 | bounties: player3=T, player4=A
+player3 7d 7c | player4 Kd 2c
+player4 folds
+player3 wins 2
+--- Hand 319 | button: player3 | bounties: player3=T, player4=A
+player3 5s 6h | player4 2c Js
+player3 calls 4
+player4 checks
+flop: Kc 4d 9h
+player4 checks
+player3 bets 5
+player4 folds
+player3 wins 4
+--- Hand 320 | button: player4 | bounties: player3=T, player4=A
+player3 6h Jh | player4 Qs Kd
+player4 folds
+player3 wins 2
+--- Hand 321 | button: player3 | bounties: player3=T, player4=A
+player3 8d 2d | player4 4d 9h
+player3 calls 4
+player4 checks
+flop: 7s Tc 3c
+player4 checks
+player3 bets 5
+player4 folds
+player3 wins 16 (bounty!)
+--- Hand 322 | button: player4 | bounties: player3=T, player4=A
+player3 Tc 9d | player4 2s 8c
+player4 folds
+player3 wins 13 (bounty!)
+--- Hand 323 | button: player3 | bounties: player3=T, player4=A
+player3 Tc 6s | player4 4c Ks
+player3 calls 4
+player4 checks
+flop: 2h 7h 9h
+player4 checks
+player3 checks
+turn: 2h 7h 9h Ts
+player4 checks
+player3 bets 5
+player4 folds
+player3 wins 16 (bounty!)
+--- Hand 324 | button: player4 | bounties: player3=T, player4=A
+player3 4s 9c | player4 8h 7h
+player4 folds
+player3 wins 2
+--- Hand 325 | button: player3 | bounties: player3=T, player4=A
+player3 7c Th | player4 9s 8h
+player3 calls 4
+player4 checks
+flop: 4c 4d Kh
+player4 checks
+player3 checks
+turn: 4c 4d Kh Ac
+player4 checks
+player3 checks
+river: 4c 4d Kh Ac 3d
+player4 checks
+player3 checks
+showdown: player3 One Pair, player4 One Pair
+player3 wins 16 (bounty!)
+--- Hand 326 | button: player4 | bounties: player3=8, player4=5
+player3 Jh Ah | player4 Td Kc
+player4 folds
+player3 wins 2
+--- Hand 327 | button: player3 | bounties: player3=8, player4=5
+player3 4s 7d | player4 2d 8s
+player3 calls 4
+player4 checks
+flop: Ks Ah 8d
+player4 checks
+player3 checks
+turn: Ks Ah 8d As
+player4 checks
+player3 checks
+river: Ks Ah 8d As Jc
+player4 checks
+player3 checks
+showdown: player3 One Pair, player4 Two Pair
+player4 wins 4
+--- Hand 328 | button: player4 | bounties: player3=8, player4=5
+player3 Ad Qs | player4 As 6c
+player4 folds
+player3 wins 2
+--- Hand 329 | button: player3 | bounties: player3=8, player4=5
+player3 6d 8s | player4 7d 4c
+player3 calls 4
+player4 checks
+flop: Ad 6s 9d
+player4 checks
+player3 bets 5
+player4 folds
+player3 wins 16 (bounty!)
+--- Hand 330 | button: player4 | bounties: player3=8, player4=5
+player3 3c 7d | player4 6h Td
+player4 folds
+player3 wins 2
+--- Hand 331 | button: player3 | bounties: player3=8, player4=5
+player3 8d Kc | player4 Qc 9h
+player3 calls 4
+player4 checks
+flop: 7d Qh 8c
+player4 checks
+player3 bets 5
+player4 folds
+player3 wins 16 (bounty!)
+--- Hand 332 | button: player4 | bounties: player3=8, player4=5
+player3 5d 5h | player4 3c 8d
+player4 folds
+player3 wins 2
+--- Hand 333 | button: player3 | bounties: player3=8, player4=5
+player3 8c Kc | player4 Jh 9h
+player3 calls 4
+player4 checks
+flop: Js Qc Ad
+player4 checks
+player3 bets 4
+player4 folds
+player3 wins 16 (bounty!)
+--- Hand 334 | button: player4 | bounties: player3=8, player4=5
+player3 Ac Ah | player4 5c 6s
+player4 folds
+player3 wins 2
+--- Hand 335 | button: player3 | bounties: player3=8, player4=5
+player3 8h 5s | player4 2h Ah
+player3 calls 4
+player4 checks
+flop: 6h Jc 5h
+player4 checks
+player3 bets 5
+player4 folds
+player3 wins 16 (bounty!)
+--- Hand 336 | button: player4 | bounties: player3=8, player4=5
+player3 9s 9c | player4 2c Ad
+player4 folds
+player3 wins 2
+--- Hand 337 | button: player3 | bounties: player3=8, player4=5
+player3 7s Qc | player4 8s 6s
+player3 calls 4
+player4 checks
+flop: 2h Js Ah
+player4 checks
+player3 checks
+turn: 2h Js Ah 5s
+player4 checks
+player3 checks
+river: 2h Js Ah 5s Td
+player4 checks
+player3 bets 4
+player4 folds
+player3 wins 4
+--- Hand 338 | button: player4 | bounties: player3=8, player4=5
+player3 8c 6s | player4 7h Ad
+player4 folds
+player3 wins 13 (bounty!)
+--- Hand 339 | button: player3 | bounties: player3=8, player4=5
+player3 Ks Js | player4 Ad 8d
+player3 calls 4
+player4 checks
+flop: 3d 4s 9c
+player4 checks
+player3 bets 4
+player4 folds
+player3 wins 4
+--- Hand 340 | button: player4 | bounties: player3=8, player4=5
+player3 4s Kd | player4 6h 4d
+player4 folds
+player3 wins 2
+--- Hand 341 | button: player3 | bounties: player3=8, player4=5
+player3 7c 8d | player4 4c 6d
+player3 raises to 9
+player4 folds
+player3 wins 16 (bounty!)
+--- Hand 342 | button: player4 | bounties: player3=8, player4=5
+player3 Ad Kh | player4 8d 3c
+player4 folds
+player3 wins 2
+--- Hand 343 | button: player3 | bounties: player3=8, player4=5
+player3 7d As | player4 3c Th
+player3 calls 4
+player4 checks
+flop: Qd Jd Qc
+player4 checks
+player3 bets 4
+player4 folds
+player3 wins 4
+--- Hand 344 | button: player4 | bounties: player3=8, player4=5
+player3 8d 2c | player4 4s Ac
+player4 folds
+player3 wins 13 (bounty!)
+--- Hand 345 | button: player3 | bounties: player3=8, player4=5
+player3 5c 2h | player4 6s Ad
+player3 folds
+player4 wins 2
+--- Hand 346 | button: player4 | bounties: player3=8, player4=5
+player3 7c Ac | player4 Jh Th
+player4 folds
+player3 wins 2
+--- Hand 347 | button: player3 | bounties: player3=8, player4=5
+player3 Ah Tc | player4 Jh 7s
+player3 raises to 8
+player4 folds
+player3 wins 4
+--- Hand 348 | button: player4 | bounties: player3=8, player4=5
+player3 4h 5h | player4 8d 6c
+player4 folds
+player3 wins 2
+--- Hand 349 | button: player3 | bounties: player3=8, player4=5
+player3 2h 7s | player4 7d 8c
+player3 raises to 9
+player4 folds
+player3 wins 4
+--- Hand 350 | button: player4 | bounties: player3=8, player4=5
+player3 4h Jc | player4 6c 7s
+player4 folds
+player3 wins 2
+--- Hand 351 | button: player3 | bounties: player3=5, player4=5
+player3 Tc 9s | player4 4c Qd
+player3 calls 4
+player4 checks
+flop: Td Ac 7d
+player4 checks
+player3 bets 5
+player4 folds
+player3 wins 4
+--- Hand 352 | button: player4 | bounties: player3=5, player4=5
+player3 7h 7d | player4 9h Kc
+player4 folds
+player3 wins 2
+--- Hand 353 | button: player3 | bounties: player3=5, player4=5
+player3 2d 8h | player4 2s 2h
+player3 calls 4
+player4 checks
+flop: Jd 3c Js
+player4 checks
+player3 bets 5
+player4 folds
+player3 wins 4
+--- Hand 354 | button: player4 | bounties: player3=5, player4=5
+player3 6d 7s | player4 3h Kc
+player4 folds
+player3 wins 2
+--- Hand 355 | button: player3 | bounties: player3=5, player4=5
+player3 7s 9h | player4 2h 5c
+player3 calls 4
+player4 checks
+flop: 3h Ad 6s
+player4 checks
+player3 checks
+turn: 3h Ad 6s 5d
+player4 checks
+player3 checks
+river: 3h Ad 6s 5d Ts
+player4 checks
+player3 checks
+showdown: player3 High Card, player4 One Pair
+player4 wins 16 (bounty!)
+--- Hand 356 | button: player4 | bounties: player3=5, player4=5
+player3 Kd 4h | player4 Ks 2h
+player4 folds
+player3 wins 2
+--- Hand 357 | button: player3 | bounties: player3=5, player4=5
+player3 3c 4h | player4 8d 6c
+player3 folds
+player4 wins 2
+--- Hand 358 | button: player4 | bounties: player3=5, player4=5
+player3 Ad 7d | player4 3d 2s
+player4 folds
+player3 wins 2
+--- Hand 359 | button: player3 | bounties: player3=5, player4=5
+player3 Qc Ad | player4 8s Qs
+player3 calls 4
+player4 checks
+flop: Th Ks Jc
+player4 checks
+player3 bets 6
+player4 folds
+player3 wins 4
+--- Hand 360 | button: player4 | bounties: player3=5, player4=5
+player3 Ad Jc | player4 5d 4s
+player4 folds
+player3 wins 2
+--- Hand 361 | button: player3 | bounties: player3=5, player4=5
+player3 8c Jd | player4 Ts 3c
+player3 calls 4
+player4 checks
+flop: As Td Qs
+player4 checks
+player3 bets 4
+player4 folds
+player3 wins 4
+--- Hand 362 | button: player4 | bounties: player3=5, player4=5
+player3 9d 5c | player4 3h Td
+player4 folds
+player3 wins 13 (bounty!)
+--- Hand 363 | button: player3 | bounties: player3=5, player4=5
+player3 Td Qs | player4 3d 7s
+player3 calls 4
+player4 checks
+flop: 3c Jc 2h
+player4 checks
+player3 checks
+turn: 3c Jc 2h Kd
+player4 checks
+player3 checks
+river: 3c Jc 2h Kd Th
+player4 checks
+player3 bets 4
+player4 folds
+player3 wins 4
+--- Hand 364 | button: player4 | bounties: player3=5, player4=5
+player3 4c 8c | player4 3s As
+player4 folds
+player3 wins 2
+--- Hand 365 | button: player3 | bounties: player3=5, player4=5
+player3 Tc 6s | player4 2c 3c
+player3 calls 4
+player4 checks
+flop: 4c As 4s
+player4 checks
+player3 checks
+turn: 4c As 4s 7c
+player4 checks
+player3 checks
+river: 4c As 4s 7c 9d
+player4 checks
+player3 checks
+showdown: player3 One Pair, player4 One Pair
+player3 wins 4
+--- Hand 366 | button: player4 | bounties: player3=5, player4=5
+player3 Js Ac | player4 Ah 7s
+player4 folds
+player3 wins 2
+--- Hand 367 | button: player3 | bounties: player3=5, player4=5
+player3 4d Ts | player4 Ac 2s
+player3 calls 4
+player4 checks
+flop: Qh Qc 9c
+player4 checks
+player3 checks
+turn: Qh Qc 9c Ks
+player4 checks
+player3 bets 4
+player4 folds
+player3 wins 4
+--- Hand 368 | button: player4 | bounties: player3=5, player4=5
+player3 Ad 5d | player4 2h Js
+player4 folds
+player3 wins 13 (bounty!)
+--- Hand 369 | button: player3 | bounties: player3=5, player4=5
+player3 3h 2c | player4 Ts Qc
+player3 folds
+player4 wins 2
+--- Hand 370 | button: player4 | bounties: player3=5, player4=5
+player3 Ac 3c | player4 7s Ks
+player4 folds
+player3 wins 2
+--- Hand 371 | button: player3 | bounties: player3=5, player4=5
+player3 9c 6d | player4 4s Jd
+player3 calls 4
+player4 checks
+flop: 8c Ah 8h
+player4 checks
+player3 checks
+turn: 8c Ah 8h Qs
+player4 checks
+player3 bets 5
+player4 folds
+player3 wins 4
+--- Hand 372 | button: player4 | bounties: player3=5, player4=5
+player3 Th 9d | player4 4c Qd
+player4 folds
+player3 wins 2
+--- Hand 373 | button: player3 | bounties: player3=5, player4=5
+player3 9h 5c | player4 4d Ts
+player3 calls 4
+player4 checks
+flop: Qh Js 8h
+player4 checks
+player3 bets 5
+player4 folds
+player3 wins 16 (bounty!)
+--- Hand 374 | button: player4 | bounties: player3=5, player4=5
+player3 8s 9c | player4 5s Ks
+player4 folds
+player3 wins 2
+--- Hand 375 | button: player3 | bounties: player3=5, player4=5
+player3 7c 5d | player4 9h 6c
+player3 calls 4
+player4 checks
+flop: 4h 5h Kc
+player4 checks
+player3 bets 5
+player4 folds
+player3 wins 16 (bounty!)
+--- Hand 376 | button: player4 | bounties: player3=7, player4=7
+player3 7h 4d | player4 Ac 4c
+player4 folds
+player3 wins 13 (bounty!)
+--- Hand 377 | button: player3 | bounties: player3=7, player4=7
+player3 Jc 8d | player4 3d 6c
+player3 calls 4
+player4 checks
+flop: Tc 5h 3h
+player4 checks
+player3 checks
+turn: Tc 5h 3h 6d
+player4 checks
+player3 checks
+river: Tc 5h 3h 6d 9h
+player4 checks
+player3 checks
+showdown: player3 High Card, player4 Two Pair
+player4 wins 4
+--- Hand 378 | button: player4 | bounties: player3=7, player4=7
+player3 9h 4s | player4 3s Ac
+player4 folds
+player3 wins 2
+--- Hand 379 | button: player3 | bounties: player3=7, player4=7
+player3 4c Jc | player4 4d 7d
+player3 calls 4
+player4 checks
+flop: Qd 9d 3s
+player4 checks
+player3 checks
+turn: Qd 9d 3s Ah
+player4 checks
+player3 bets 4
+player4 folds
+player3 wins 4
+--- Hand 380 | button: player4 | bounties: player3=7, player4=7
+player3 8h 4s | player4 Jh 7s
+player4 folds
+player3 wins 2
+--- Hand 381 | button: player3 | bounties: player3=7, player4=7
+player3 7d 8s | player4 6s 3c
+player3 calls 4
+player4 checks
+flop: 9d 7c Ac
+player4 checks
+player3 bets 5
+player4 folds
+player3 wins 16 (bounty!)
+--- Hand 382 | button: player4 | bounties: player3=7, player4=7
+player3 6h 9d | player4 Kc 4h
+player4 folds
+player3 wins 2
+--- Hand 383 | button: player3 | bounties: player3=7, player4=7
+player3 8d Tc | player4 Js 5h
+player3 calls 4
+player4 checks
+flop: 6d 8s 7d
+player4 checks
+player3 bets 5
+player4 folds
+player3 wins 16 (bounty!)
+--- Hand 384 | button: player4 | bounties: player3=7, player4=7
+player3 Qc Jh | player4 Ah 8d
+player4 folds
+player3 wins 2
+--- Hand 385 | button: player3 | bounties: player3=7, player4=7
+player3 9h Td | player4 Kh 5d
+player3 raises to 8
+player4 folds
+player3 wins 4
+--- Hand 386 | button: player4 | bounties: player3=7, player4=7
+player3 5d Jc | player4 Kd Kc
+player4 folds
+player3 wins 2
+--- Hand 387 | button: player3 | bounties: player3=7, player4=7
+player3 9s Kd | player4 8h 7d
+player3 calls 4
+player4 checks
+flop: 3h 9c Ac
+player4 checks
+player3 bets 4
+player4 folds
+player3 wins 4
+--- Hand 388 | button: player4 | bounties: player3=7, player4=7
+player3 Th 2h | player4 Kc Jh
+player4 folds
+player3 wins 2
+--- Hand 389 | button: player3 | bounties: player3=7, player4=7
+player3 Kh Qd | player4 As Qs
+player3 calls 4
+player4 checks
+flop: Js 8s 4c
+player4 checks
+player3 checks
+turn: Js 8s 4c 7s
+player4 checks
+player3 checks
+river: Js 8s 4c 7s 8c
+player4 checks
+player3 checks
+showdown: player3 One Pair, player4 Flush
+player4 wins 16 (bounty!)
+--- Hand 390 | button: player4 | bounties: player3=7, player4=7
+player3 As Jh | player4 4h 9s
+player4 folds
+player3 wins 2
+--- Hand 391 | button: player3 | bounties: player3=7, player4=7
+player3 4s 7c | player4 Qc 5s
+player3 calls 4
+player4 checks
+flop: Td As 7s
+player4 checks
+player3 bets 4
+player4 folds
+player3 wins 16 (bounty!)
+--- Hand 392 | button: player4 | bounties: player3=7, player4=7
+player3 6c 3h | player4 5h Th
+player4 folds
+player3 wins 2
+--- Hand 393 | button: player3 | bounties: player3=7, player4=7
+player3 5s 7d | player4 Kd 5c
+player3 calls 4
+player4 checks
+flop: Qh 5d 4s
+player4 checks
+player3 bets 4
+player4 folds
+player3 wins 16 (bounty!)
+--- Hand 394 | button: player4 | bounties: player3=7, player4=7
+player3 7c Kh | player4 5d 6c
+player4 folds
+player3 wins 13 (bounty!)
+--- Hand 395 | button: player3 | bounties: player3=7, player4=7
+player3 4s Kd | player4 Ad 8d
+player3 calls 4
+player4 checks
+flop: Qs 6d 8c
+player4 checks
+player3 checks
+turn: Qs 6d 8c 9c
+player4 checks
+player3 checks
+river: Qs 6d 8c 9c 9h
+player4 checks
+player3 checks
+showdown: player3 One Pair, player4 Two Pair
+player4 wins 4
+--- Hand 396 | button: player4 | bounties: player3=7, player4=7
+player3 Ts Qs | player4 Jc Kc
+player4 folds
+player3 wins 2
+--- Hand 397 | button: player3 | bounties: player3=7, player4=7
+player3 4c Td | player4 6c 2c
+player3 calls 4
+player4 checks
+flop: 7c 8h Qs
+player4 checks
+player3 bets 5
+player4 folds
+player3 wins 16 (bounty!)
+--- Hand 398 | button: player4 | bounties: player3=7, player4=7
+player3 Kd 7d | player4 8s 2c
+player4 folds
+player3 wins 13 (bounty!)
+--- Hand 399 | button: player3 | bounties: player3=7, player4=7
+player3 2h 3d | player4 8d Jc
+player3 folds
+player4 wins 2
+--- Hand 400 | button: player4 | bounties: player3=7, player4=7
+player3 3d 2c | player4 7h 5d
+player4 folds
+player3 wins 2
+--- Hand 401 | button: player3 | bounties: player3=A, player4=A
+player3 Tc 3d | player4 4h Ts
+player3 calls 4
+player4 checks
+flop: 6d 2s 4d
+player4 checks
+player3 checks
+turn: 6d 2s 4d 3c
+player4 checks
+player3 checks
+river: 6d 2s 4d 3c 2c
+player4 checks
+player3 checks
+showdown: player3 Two Pair, player4 Two Pair
+player4 wins 4
+--- Hand 402 | button: player4 | bounties: player3=A, player4=A
+player3 6d 2s | player4 7d Th
+player4 folds
+player3 wins 2
+--- Hand 403 | button: player3 | bounties: player3=A, player4=A
+player3 2h 7d | player4 Tc 3s
+player3 raises to 9
+player4 folds
+player3 wins 4
+--- Hand 404 | button: player4 | bounties: player3=A, player4=A
+player3 Td Kd | player4 2s 5h
+player4 folds
+player3 wins 2
+--- Hand 405 | button: player3 | bounties: player3=A, player4=A
+player3 9c 5d | player4 Td 7s
+player3 calls 4
+player4 checks
+flop: 5c 7c Qc
+player4 checks
+player3 bets 5
+player4 folds
+player3 wins 4
+--- Hand 406 | button: player4 | bounties: player3=A, player4=A
+player3 7d Qh | player4 5h 5c
+player4 folds
+player3 wins 2
+--- Hand 407 | button: player3 | bounties: player3=A, player4=A
+player3 Qh 6h | player4 3c Jh
+player3 calls 4
+player4 checks
+flop: Ks 7h 5c
+player4 checks
+player3 checks
+turn: Ks 7h 5c 4d
+player4 checks
+player3 checks
+river: Ks 7h 5c 4d 8d
+player4 checks
+player3 bets 6
+player4 folds
+player3 wins 4
+--- Hand 408 | button: player4 | bounties: player3=A, player4=A
+player3 Kh 9d | player4 4h As
+player4 folds
+player3 wins 2
+--- Hand 409 | button: player3 | bounties: player3=A, player4=A
+player3 7d Th | player4 4s Td
+player3 calls 4
+player4 checks
+flop: Qs 7s 9c
+player4 checks
+player3 bets 4
+player4 folds
+player3 wins 4
+--- Hand 410 | button: player4 | bounties: player3=A, player4=A
+player3 4c Ks | player4 Jh 3d
+player4 folds
+player3 wins 2
+--- Hand 411 | button: player3 | bounties: player3=A, player4=A
+player3 8d 8c | player4 3s Td
+player3 calls 4
+player4 checks
+flop: Qs 3c Qh
+player4 checks
+player3 bets 4
+player4 folds
+player3 wins 4
+--- Hand 412 | button: player4 | bounties: player3=A, player4=A
+player3 8d 4c | player4 9c Qd
+player4 folds
+player3 wins 2
+--- Hand 413 | button: player3 | bounties: player3=A, player4=A
+player3 Ts Kh | player4 Tc 9c
+player3 calls 4
+player4 checks
+flop: 7s 7d Js
+player4 checks
+player3 checks
+turn: 7s 7d Js 2s
+player4 checks
+player3 checks
+river: 7s 7d Js 2s Th
+player4 checks
+player3 bets 4
+player4 folds
+player3 wins 4
+--- Hand 414 | button: player4 | bounties: player3=A, player4=A
+player3 5d Kd | player4 6s 8c
+player4 folds
+player3 wins 2
+--- Hand 415 | button: player3 | bounties: player3=A, player4=A
+player3 5s Jd | player4 3d Ks
+player3 calls 4
+player4 checks
+flop: 8d Qs Ah
+player4 checks
+player3 checks
+turn: 8d Qs Ah 4c
+player4 checks
+player3 bets 5
+player4 folds
+player3 wins 16 (bounty!)
+--- Hand 416 | button: player4 | bounties: player3=A, player4=A
+player3 Jd Ac | player4 Td 4h
+player4 folds
+player3 wins 13 (bounty!)
+--- Hand 417 | button: player3 | bounties: player3=A, player4=A
+player3 Ts 7s | player4 Ah 6h
+player3 calls 4
+player4 checks
+flop: 5c Kc 7d
+player4 checks
+player3 bets 4
+player4 folds
+player3 wins 4
+--- Hand 418 | button: player4 | bounties: player3=A, player4=A
+player3 9h 7d | player4 8s 2c
+player4 folds
+player3 wins 2
+--- Hand 419 | button: player3 | bounties: player3=A, player4=A
+player3 Ts 8c | player4 Qs Kc
+player3 calls 4
+player4 checks
+flop: Ad Qc 3d
+player4 checks
+player3 bets 5
+player4 folds
+player3 wins 16 (bounty!)
+--- Hand 420 | button: player4 | bounties: player3=A, player4=A
+player3 4d Kh | player4 Jh Ks
+player4 folds
+player3 wins 2
+--- Hand 421 | button: player3 | bounties: player3=A, player4=A
+player3 6c 7h | player4 9c 7d
+player3 calls 4
+player4 checks
+flop: 4d 3d Th
+player4 checks
+player3 checks
+turn: 4d 3d Th Qd
+player4 checks
+player3 bets 5
+player4 folds
+player3 wins 4
+--- Hand 422 | button: player4 | bounties: player3=A, player4=A
+player3 2d 7d | player4 6s Td
+player4 folds
+player3 wins 2
+--- Hand 423 | button: player3 | bounties: player3=A, player4=A
+player3 Jd 9d | player4 5s Td
+player3 calls 4
+player4 checks
+flop: 2h Jc 3c
+player4 checks
+player3 bets 4
+player4 folds
+player3 wins 4
+--- Hand 424 | button: player4 | bounties: player3=A, player4=A
+player3 Ac 9c | player4 Kd 5s
+player4 folds
+player3 wins 13 (bounty!)
+--- Hand 425 | button: player3 | bounties: player3=A, player4=A
+player3 3h 9d | player4 4c Ad
+player3 calls 4
+player4 checks
+flop: 5d As 2c
+player4 checks
+player3 checks
+turn: 5d As 2c Qc
+player4 checks
+player3 checks
+river: 5d As 2c Qc Jh
+player4 checks
+player3 checks
+showdown: player3 High Card, player4 One Pair
+player4 wins 16 (bounty!)
+--- Hand 426 | button: player4 | bounties: player3=J, player4=4
+player3 2d 3c | player4 9c 4h
+player4 folds
+player3 wins 2
+--- Hand 427 | button: player3 | bounties: player3=J, player4=4
+player3 Tc 3c | player4 Jd Jc
+player3 raises to 9
+player4 folds
+player3 wins 4
+--- Hand 428 | button: player4 | bounties: player3=J, player4=4
+player3 As 6h | player4 Tc Th
+player4 folds
+player3 wins 2
+--- Hand 429 | button: player3 | bounties: player3=J, player4=4
+player3 4h 4s | player4 Js Kd
+player3 calls 4
+player4 checks
+flop: Ah 9d 9s
+player4 checks
+player3 checks
+turn: Ah 9d 9s 4d
+player4 checks
+player3 bets 8
+player4 folds
+player3 wins 4
+--- Hand 430 | button: player4 | bounties: player3=J, player4=4
+player3 8h 5s | player4 Qc 7s
+player4 folds
+player3 wins 2
+--- Hand 431 | button: player3 | bounties: player3=J, player4=4
+player3 3c Ac | player4 Ah Ts
+player3 calls 4
+player4 checks
+flop: 6s Tc 7s
+player4 checks
+player3 checks
+turn: 6s Tc 7s 9d
+player4 checks
+player3 checks
+river: 6s Tc 7s 9d 8s
+player4 checks
+player3 checks
+showdown: player3 Straight, player4 Straight
+split pot
+--- Hand 432 | button: player4 | bounties: player3=J, player4=4
+player3 4d 6s | player4 4h Jh
+player4 folds
+player3 wins 2
+--- Hand 433 | button: player3 | bounties: player3=J, player4=4
+player3 5h 4c | player4 6s 5d
+player3 calls 4
+player4 checks
+flop: 7d 8s 2s
+player4 checks
+player3 checks
+turn: 7d 8s 2s 7h
+player4 checks
+player3 bets 5
+player4 folds
+player3 wins 4
+--- Hand 434 | button: player4 | bounties: player3=J, player4=4
+player3 Qh Qs | player4 Kc 8h
+player4 folds
+player3 wins 2
+--- Hand 435 | button: player3 | bounties: player3=J, player4=4
+player3 4h Js | player4 3c 7h
+player3 calls 4
+player4 checks
+flop: Kc 9h 6s
+player4 checks
+player3 bets 5
+player4 folds
+player3 wins 16 (bounty!)
+--- Hand 436 | button: player4 | bounties: player3=J, player4=4
+player3 Js 7h | player4 3c 5c
+player4 folds
+player3 wins 13 (bounty!)
+--- Hand 437 | button: player3 | bounties: player3=J, player4=4
+player3 Ks 3d | player4 8h 9s
+player3 calls 4
+player4 checks
+flop: Jc 2c Tc
+player4 checks
+player3 checks
+turn: Jc 2c Tc Kc
+player4 checks
+player3 checks
+river: Jc 2c Tc Kc 7s
+player4 checks
+player3 bets 5
+player4 folds
+player3 wins 16 (bounty!)
+--- Hand 438 | button: player4 | bounties: player3=J, player4=4
+player3 6s 9c | player4 5d 6d
+player4 folds
+player3 wins 2
+--- Hand 439 | button: player3 | bounties: player3=J, player4=4
+player3 5s 3c | player4 Th Ah
+player3 folds
+player4 wins 2
+--- Hand 440 | button: player4 | bounties: player3=J, player4=4
+player3 6c Jd | player4 9d Th
+player4 folds
+player3 wins 13 (bounty!)
+--- Hand 441 | button: player3 | bounties: player3=J, player4=4
+player3 4d Qs | player4 6d 7c
+player3 calls 4
+player4 checks
+flop: Tc Kh 5c
+player4 checks
+player3 bets 4
+player4 folds
+player3 wins 4
+--- Hand 442 | button: player4 | bounties: player3=J, player4=4
+player3 7h 3c | player4 7c 3s
+player4 folds
+player3 wins 2
+--- Hand 443 | button: player3 | bounties: player3=J, player4=4
+player3 Qh 3s | player4 9c 5h
+player3 calls 4
+player4 checks
+flop: Js 5c Jc
+player4 checks
+player3 checks
+turn: Js 5c Jc Td
+player4 checks
+player3 bets 4
+player4 folds
+player3 wins 16 (bounty!)
+--- Hand 444 | button: player4 | bounties: player3=J, player4=4
+player3 Jd 8s | player4 Qc 8d
+player4 folds
+player3 wins 13 (bounty!)
+--- Hand 445 | button: player3 | bounties: player3=J, player4=4
+player3 As 8h | player4 8d 9s
+player3 calls 4
+player4 checks
+flop: 3c 2c 3h
+player4 checks
+player3 bets 4
+player4 folds
+player3 wins 4
+--- Hand 446 | button: player4 | bounties: player3=J, player4=4
+player3 Ad Qs | player4 As 3c
+player4 folds
+player3 wins 2
+--- Hand 447 | button: player3 | bounties: player3=J, player4=4
+player3 Tc Ad | player4 2h 9d
+player3 calls 4
+player4 checks
+flop: 9h 4d Qh
+player4 checks
+player3 checks
+turn: 9h 4d Qh 8h
+player4 checks
+player3 bets 4
+player4 folds
+player3 wins 4
+--- Hand 448 | button: player4 | bounties: player3=J, player4=4
+player3 6h Qs | player4 5h Jc
+player4 folds
+player3 wins 2
+--- Hand 449 | button: player3 | bounties: player3=J, player4=4
+player3 4c 2c | player4 9s 8h
+player3 calls 4
+player4 checks
+flop: Qs 2s 6d
+player4 checks
+player3 bets 4
+player4 folds
+player3 wins 4
+--- Hand 450 | button: player4 | bounties: player3=J, player4=4
+player3 5s Kh | player4 Jd 3c
+player4 folds
+player3 wins 2
+--- Hand 451 | button: player3 | bounties: player3=4, player4=K
+player3 Jc 9h | player4 Jd 2h
+player3 calls 4
+player4 checks
+flop: 9c 8c 4d
+player4 checks
+player3 bets 6
+player4 folds
+player3 wins 16 (bounty!)
+--- Hand 452 | button: player4 | bounties: player3=4, player4=K
+player3 4s 5h | player4 Kc Ks
+player4 folds
+player3 wins 13 (bounty!)
+--- Hand 453 | button: player3 | bounties: player3=4, player4=K
+player3 Kc As | player4 Th 2d
+player3 calls 4
+player4 checks
+flop: Kd Td 5d
+player4 checks
+player3 bets 5
+player4 folds
+player3 wins 4
+--- Hand 454 | button: player4 | bounties: player3=4, player4=K
+player3 6h 8c | player4 6c 4d
+player4 folds
+player3 wins 2
+--- Hand 455 | button: player3 | bounties: player3=4, player4=K
+player3 2c 8d | player4 Td Kd
+player3 calls 4
+player4 checks
+flop: 9h Qc 2h
+player4 checks
+player3 checks
+turn: 9h Qc 2h 3c
+player4 checks
+player3 bets 4
+player4 folds
+player3 wins 4
+--- Hand 456 | button: player4 | bounties: player3=4, player4=K
+player3 As 2d | player4 8c 3s
+player4 folds
+player3 wins 2
+--- Hand 457 | button: player3 | bounties: player3=4, player4=K
+player3 4h 2h | player4 Qs 8s
+player3 calls 4
+player4 checks
+flop: Ks 2d 4s
+player4 checks
+player3 bets 5
+player4 folds
+player3 wins 16 (bounty!)
+--- Hand 458 | button: player4 | bounties: player3=4, player4=K
+player3 Ah Tc | player4 6h 7d
+player4 folds
+player3 wins 2
+--- Hand 459 | button: player3 | bounties: player3=4, player4=K
+player3 8s 2d | player4 Kh Kc
+player3 calls 4
+player4 checks
+flop: Tc 2c 6d
+player4 checks
+player3 bets 4
+player4 folds
+player3 wins 4
+--- Hand 460 | button: player4 | bounties: player3=4, player4=K
+player3 Th 6d | player4 2h 6c
+player4 folds
+player3 wins 2
+--- Hand 461 | button: player3 | bounties: player3=4, player4=K
+player3 Kd Ad | player4 6s 3d
+player3 calls 4
+player4 checks
+flop: 5d Td 3h
+player4 checks
+player3 bets 4
+player4 folds
+player3 wins 4
+--- Hand 462 | button: player4 | bounties: player3=4, player4=K
+player3 Jd 9c | player4 9h Qc
+player4 folds
+player3 wins 2
+--- Hand 463 | button: player3 | bounties: player3=4, player4=K
+player3 Ac 3h | player4 5c Jc
+player3 calls 4
+player4 checks
+flop: 9h Kh Js
+player4 checks
+player3 checks
+turn: 9h Kh Js 8s
+player4 checks
+player3 checks
+river: 9h Kh Js 8s 8h
+player4 checks
+player3 checks
+showdown: player3 One Pair, player4 Two Pair
+player4 wins 16 (bounty!)
+--- Hand 464 | button: player4 | bounties: player3=4, player4=K
+player3 Ac Qs | player4 6h Tc
+player4 folds
+player3 wins 2
+--- Hand 465 | button: player3 | bounties: player3=4, player4=K
+player3 7s Th | player4 6s Ad
+player3 calls 4
+player4 checks
+flop: Ah 3s Js
+player4 checks
+player3 bets 5
+player4 folds
+player3 wins 4
+--- Hand 466 | button: player4 | bounties: player3=4, player4=K
+player3 Tc Kh | player4 6d 2h
+player4 folds
+player3 wins 2
+--- Hand 467 | button: player3 | bounties: player3=4, player4=K
+player3 Td 5s | player4 7c 3d
+player3 calls 4
+player4 checks
+flop: Kh Ah 9d
+player4 checks
+player3 checks
+turn: Kh Ah 9d Kd
+player4 checks
+player3 bets 5
+player4 folds
+player3 wins 4
+--- Hand 468 | button: player4 | bounties: player3=4, player4=K
+player3 5c Js | player4 6s Qs
+player4 folds
+player3 wins 2
+--- Hand 469 | button: player3 | bounties: player3=4, player4=K
+player3 6d 4s | player4 Th 5d
+player3 calls 4
+player4 checks
+flop: 7d Ac Ts
+player4 checks
+player3 bets 4
+player4 folds
+player3 wins 16 (bounty!)
+--- Hand 470 | button: player4 | bounties: player3=4, player4=K
+player3 3c 4d | player4 6s 4c
+player4 folds
+player3 wins 13 (bounty!)
+--- Hand 471 | button: player3 | bounties: player3=4, player4=K
+player3 7d 3s | player4 6h Qc
+player3 raises to 9
+player4 folds
+player3 wins 4
+--- Hand 472 | button: player4 | bounties: player3=4, player4=K
+player3 7h Qs | player4 Js 7d
+player4 folds
+player3 wins 2
+--- Hand 473 | button: player3 | bounties: player3=4, player4=K
+player3 3h Tc | player4 Qc 7s
+player3 calls 4
+player4 checks
+flop: Ac 8d 2s
+player4 checks
+player3 checks
+turn: Ac 8d 2s 2d
+player4 checks
+player3 checks
+river: Ac 8d 2s 2d Ad
+player4 checks
+player3 checks
+showdown: player3 Two Pair, player4 Two Pair
+player4 wins 4
+--- Hand 474 | button: player4 | bounties: player3=4, player4=K
+player3 Qd 7h | player4 6s Td
+player4 folds
+player3 wins 2
+--- Hand 475 | button: player3 | bounties: player3=4, player4=K
+player3 7h 2c | player4 Ad 2h
+player3 folds
+player4 wins 2
+--- Hand 476 | button: player4 | bounties: player3=9, player4=6
+player3 4s 3c | player4 As Ac
+player4 folds
+player3 wins 2
+--- Hand 477 | button: player3 | bounties: player3=9, player4=6
+player3 Tc 3h | player4 7d Ah
+player3 calls 4
+player4 checks
+flop: Js Kh 2s
+player4 checks
+player3 checks
+turn: Js Kh 2s Th
+player4 checks
+player3 bets 4
+player4 folds
+player3 wins 4
+--- Hand 478 | button: player4 | bounties: player3=9, player4=6
+player3 4d Kc | player4 Tc Ks
+player4 folds
+player3 wins 2
+--- Hand 479 | button: player3 | bounties: player3=9, player4=6
+player3 9d 7s | player4 2s 7h
+player3 calls 4
+player4 checks
+flop: 9h Kh 3h
+player4 checks
+player3 bets 4
+player4 folds
+player3 wins 16 (bounty!)
+--- Hand 480 | button: player4 | bounties: player3=9, player4=6
+player3 6c As | player4 9s Js
+player4 folds
+player3 wins 2
+--- Hand 481 | button: player3 | bounties: player3=9, player4=6
+player3 6c Jd | player4 6d 7d
+player3 calls 4
+player4 checks
+flop: Ah Qc 5s
+player4 checks
+player3 checks
+turn: Ah Qc 5s 7c
+player4 checks
+player3 checks
+river: Ah Qc 5s 7c Ad
+player4 checks
+player3 checks
+showdown: player3 One Pair, player4 Two Pair
+player4 wins 16 (bounty!)
+--- Hand 482 | button: player4 | bounties: player3=9, player4=6
+player3 4h Ac | player4 5s 6d
+player4 folds
+player3 wins 2
+--- Hand 483 | button: player3 | bounties: player3=9, player4=6
+player3 9c 8c | player4 3c 3h
+player3 calls 4
+player4 checks
+flop: 6s 2c Tc
+player4 checks
+player3 bets 4
+player4 folds
+player3 wins 16 (bounty!)
+--- Hand 484 | button: player4 | bounties: player3=9, player4=6
+player3 2d 8c | player4 7h 8s
+player4 folds
+player3 wins 2
+--- Hand 485 | button: player3 | bounties: player3=9, player4=6
+player3 Qd 5d | player4 7s Ks
+player3 calls 4
+player4 checks
+flop: Th 5s 9s
+player4 checks
+player3 bets 4
+player4 folds
+player3 wins 16 (bounty!)
+--- Hand 486 | button: player4 | bounties: player3=9, player4=6
+player3 3c 9d | player4 4s 3s
+player4 folds
+player3 wins 13 (bounty!)
+--- Hand 487 | button: player3 | bounties: player3=9, player4=6
+player3 9c Ts | player4 2h Ac
+player3 raises to 9
+player4 folds
+player3 wins 16 (bounty!)
+--- Hand 488 | button: player4 | bounties: player3=9, player4=6
+player3 7h 6h | player4 Ks Ah
+player4 folds
+player3 wins 2
+--- Hand 489 | button: player3 | bounties: player3=9, player4=6
+player3 2s 9h | player4 5s Jc
+player3 calls 4
+player4 checks
+flop: 6h 7h Js
+player4 checks
+player3 checks
+turn: 6h 7h Js 6d
+player4 checks
+player3 checks
+river: 6h 7h Js 6d 8s
+player4 checks
+player3 checks
+showdown: player3 One Pair, player4 Two Pair
+player4 wins 16 (bounty!)
+--- Hand 490 | button: player4 | bounties: player3=9, player4=6
+player3 4h 4c | player4 Tc 2s
+player4 folds
+player3 wins 2
+--- Hand 491 | button: player3 | bounties: player3=9, player4=6
+player3 2h Kh | player4 2s 8h
+player3 raises to 9
+player4 folds
+player3 wins 4
+--- Hand 492 | button: player4 | bounties: player3=9, player4=6
+player3 Qs 6h | player4 As Kh
+player4 folds
+player3 wins 2
+--- Hand 493 | button: player3 | bounties: player3=9, player4=6
+player3 8c 4c | player4 3c 8h
+player3 calls 4
+player4 checks
+flop: Qh 5d 7s
+player4 checks
+player3 bets 5
+player4 folds
+player3 wins 4
+--- Hand 494 | button: player4 | bounties: player3=9, player4=6
+player3 Qc 6c | player4 Ts 3s
+player4 folds
+player3 wins 2
+--- Hand 495 | button: player3 | bounties: player3=9, player4=6
+player3 9s Ah | player4 9h Ac
+player3 calls 4
+player4 checks
+flop: As 7h 7c
+player4 checks
+player3 checks
+turn: As 7h 7c 5h
+player4 checks
+player3 bets 5
+player4 folds
+player3 wins 16 (bounty!)
+--- Hand 496 | button: player4 | bounties: player3=9, player4=6
+player3 5d 4s | player4 Qd 9h
+player4 folds
+player3 wins 2
+--- Hand 497 | button: player3 | bounties: player3=9, player4=6
+player3 Jc 8h | player4 Qs 7c
+player3 calls 4
+player4 checks
+flop: Qc Ks 9h
+player4 checks
+player3 bets 4
+player4 folds
+player3 wins 16 (bounty!)
+--- Hand 498 | button: player4 | bounties: player3=9, player4=6
+player3 Ah Tc | player4 As Ks
+player4 folds
+player3 wins 2
+--- Hand 499 | button: player3 | bounties: player3=9, player4=6
+player3 7d Qd | player4 Ks 4d
+player3 calls 4
+player4 checks
+flop: 6d Kc 8d
+player4 checks
+player3 bets 4
+player4 folds
+player3 wins 4
+--- Hand 500 | button: player4 | bounties: player3=9, player4=6
+player3 6c 9d | player4 5h Qc
+player4 folds
+player3 wins 13 (bounty!)
+--- Hand 501 | button: player3 | bounties: player3=2, player4=J
+player3 2d 4d | player4 Ac 5c
+player3 calls 4
+player4 checks
+flop: 3s Td Jc
+player4 checks
+player3 checks
+turn: 3s Td Jc 3c
+player4 checks
+player3 checks
+river: 3s Td Jc 3c Ts
+player4 checks
+player3 bets 4
+player4 folds
+player3 wins 16 (bounty!)
+--- Hand 502 | button: player4 | bounties: player3=2, player4=J
+player3 7d 3h | player4 Ad 5h
+player4 folds
+player3 wins 2
+--- Hand 503 | button: player3 | bounties: player3=2, player4=J
+player3 7h 5s | player4 6c 9s
+player3 calls 4
+player4 checks
+flop: Qs 8c 5c
+player4 checks
+player3 bets 4
+player4 folds
+player3 wins 4
+--- Hand 504 | button: player4 | bounties: player3=2, player4=J
+player3 3c 5s | player4 5c Th
+player4 folds
+player3 wins 2
+--- Hand 505 | button: player3 | bounties: player3=2, player4=J
+player3 4c 5s | player4 3h 4d
+player3 calls 4
+player4 checks
+flop: 9s 6c Qd
+player4 checks
+player3 checks
+turn: 9s 6c Qd Qh
+player4 checks
+player3 checks
+river: 9s 6c Qd Qh 3s
+player4 checks
+player3 checks
+showdown: player3 One Pair, player4 Two Pair
+player4 wins 4
+--- Hand 506 | button: player4 | bounties: player3=2, player4=J
+player3 Jh 7c | player4 4h Tc
+player4 folds
+player3 wins 2
+--- Hand 507 | button: player3 | bounties: player3=2, player4=J
+player3 2c Kc | player4 2d 4c
+player3 calls 4
+player4 checks
+flop: Kh 8c 7d
+player4 checks
+player3 bets 5
+player4 folds
+player3 wins 16 (bounty!)
+--- Hand 508 | button: player4 | bounties: player3=2, player4=J
+player3 Ad 8s | player4 2h 2c
+player4 folds
+player3 wins 2
+--- Hand 509 | button: player3 | bounties: player3=2, player4=J
+player3 8d 7h | player4 Jh 7s
+player3 calls 4
+player4 checks
+flop: Ks 9h 9c
+player4 checks
+player3 checks
+turn: Ks 9h 9c 7c
+player4 checks
+player3 bets 4
+player4 folds
+player3 wins 4
+--- Hand 510 | button: player4 | bounties: player3=2, player4=J
+player3 8c 4h | player4 5c Jc
+player4 folds
+player3 wins 2
+--- Hand 511 | button: player3 | bounties: player3=2, player4=J
+player3 5h Qd | player4 Th 5s
+player3 calls 4
+player4 checks
+flop: Ah 6d 8h
+player4 checks
+player3 bets 5
+player4 folds
+player3 wins 4
+--- Hand 512 | button: player4 | bounties: player3=2, player4=J
+player3 9h Qc | player4 6c 5s
+player4 folds
+player3 wins 2
+--- Hand 513 | button: player3 | bounties: player3=2, player4=J
+player3 Ts 5s | player4 5d Th
+player3 raises to 8
+player4 folds
+player3 wins 4
+--- Hand 514 | button: player4 | bounties: player3=2, player4=J
+player3 6c Ts | player4 8s Ad
+player4 folds
+player3 wins 2
+--- Hand 515 | button: player3 | bounties: player3=2, player4=J
+player3 Ah 8c | player4 7d Js
+player3 calls 4
+player4 checks
+flop: Kd Qs Ts
+player4 checks
+player3 checks
+turn: Kd Qs Ts Qd
+player4 checks
+player3 bets 4
+player4 folds
+player3 wins 4
+--- Hand 516 | button: player4 | bounties: player3=2, player4=J
+player3 2d Qs | player4 Qh 4h
+player4 folds
+player3 wins 13 (bounty!)
+--- Hand 517 | button: player3 | bounties: player3=2, player4=J
+player3 7h 8c | player4 Jc Js
+player3 raises to 9
+player4 folds
+player3 wins 4
+--- Hand 518 | button: player4 | bounties: player3=2, player4=J
+player3 Ts 5d | player4 4c As
+player4 folds
+player3 wins 2
+--- Hand 519 | button: player3 | bounties: player3=2, player4=J
+player3 3c 7d | player4 4c Ah
+player3 folds
+player4 wins 2
+--- Hand 520 | button: player4 | bounties: player3=2, player4=J
+player3 Ac Ah | player4 6c 3h
+player4 folds
+player3 wins 2
+--- Hand 521 | button: player3 | bounties: player3=2, player4=J
+player3 5c 8s | player4 Kh 8h
+player3 calls 4
+player4 checks
+flop: Td As 6h
+player4 checks
+player3 bets 4
+player4 folds
+player3 wins 4
+--- Hand 522 | button: player4 | bounties: player3=2, player4=J
+player3 3d 8s | player4 Qh 5d
+player4 folds
+player3 wins 2
+--- Hand 523 | button: player3 | bounties: player3=2, player4=J
+player3 Tc 7c | player4 6h 4h
+player3 raises to 8
+player4 folds
+player3 wins 4
+--- Hand 524 | button: player4 | bounties: player3=2, player4=J
+player3 5s 4s | player4 6c 4c
+player4 folds
+player3 wins 2
+--- Hand 525 | button: player3 | bounties: player3=2, player4=J
+player3 Ah Kd | player4 Qd Ks
+player3 calls 4
+player4 checks
+flop: 4d 7s 5c
+player4 checks
+player3 bets 4
+player4 folds
+player3 wins 4
+--- Hand 526 | button: player4 | bounties: player3=K, player4=J
+player3 Kd 2h | player4 6s 2d
+player4 folds
+player3 wins 13 (bounty!)
+--- Hand 527 | button: player3 | bounties: player3=K, player4=J
+player3 Qs Qc | player4 5s 4h
+player3 raises to 9
+player4 folds
+player3 wins 4
+--- Hand 528 | button: player4 | bounties: player3=K, player4=J
+player3 Ah 8c | player4 7d As
+player4 folds
+player3 wins 2
+--- Hand 529 | button: player3 | bounties: player3=K, player4=J
+player3 Kh 8d | player4 Td 2h
+player3 raises to 9
+player4 folds
+player3 wins 16 (bounty!)
+--- Hand 530 | button: player4 | bounties: player3=K, player4=J
+player3 Tc 7h | player4 3h Kd
+player4 folds
+player3 wins 2
+--- Hand 531 | button: player3 | bounties: player3=K, player4=J
+player3 5d 2h | player4 8s 4d
+player3 folds
+player4 wins 2
+--- Hand 532 | button: player4 | bounties: player3=K, player4=J
+player3 7d Kd | player4 3s 8d
+player4 folds
+player3 wins 13 (bounty!)
+--- Hand 533 | button: player3 | bounties: player3=K, player4=J
+player3 Kd 7c | player4 8c Jc
+player3 calls 4
+player4 checks
+flop: 9d 7h Jd
+player4 checks
+player3 bets 5
+player4 folds
+player3 wins 16 (bounty!)
+--- Hand 534 | button: player4 | bounties: player3=K, player4=J
+player3 6d Kc | player4 3c 9d
+player4 folds
+player3 wins 13 (bounty!)
+--- Hand 535 | button: player3 | bounties: player3=K, player4=J
+player3 6h 2h | player4 7h 4d
+player3 folds
+player4 wins 2
+--- Hand 536 | button: player4 | bounties: player3=K, player4=J
+player3 Ad Th | player4 2c Kh
+player4 folds
+player3 wins 2
+--- Hand 537 | button: player3 | bounties: player3=K, player4=J
+player3 5h Kd | player4 9s 8s
+player3 calls 4
+player4 checks
+flop: 2c 4h 6s
+player4 checks
+player3 bets 5
+player4 folds
+player3 wins 16 (bounty!)
+--- Hand 538 | button: player4 | bounties: player3=K, player4=J
+player3 5h 6h | player4 Jc 4d
+player4 folds
+player3 wins 2
+--- Hand 539 | button: player3 | bounties: player3=K, player4=J
+player3 Qc As | player4 4h 6c
+player3 calls 4
+player4 checks
+flop: 6s 9h Th
+player4 checks
+player3 checks
+turn: 6s 9h Th 9c
+player4 checks
+player3 bets 4
+player4 folds
+player3 wins 4
+--- Hand 540 | button: player4 | bounties: player3=K, player4=J
+player3 2c 8c | player4 4h Ks
+player4 folds
+player3 wins 2
+--- Hand 541 | button: player3 | bounties: player3=K, player4=J
+player3 7h 9d | player4 Th 4s
+player3 calls 4
+player4 checks
+flop: Qs Qh 2c
+player4 checks
+player3 checks
+turn: Qs Qh 2c 5c
+player4 checks
+player3 checks
+river: Qs Qh 2c 5c 7c
+player4 checks
+player3 bets 5
+player4 folds
+player3 wins 4
+--- Hand 542 | button: player4 | bounties: player3=K, player4=J
+player3 8s Qh | player4 3h 9d
+player4 folds
+player3 wins 2
+--- Hand 543 | button: player3 | bounties: player3=K, player4=J
+player3 4c Jc | player4 8c 3d
+player3 raises to 8
+player4 folds
+player3 wins 4
+--- Hand 544 | button: player4 | bounties: player3=K, player4=J
+player3 Qh 6h | player4 Jc Ah
+player4 folds
+player3 wins 2
+--- Hand 545 | button: player3 | bounties: player3=K, player4=J
+player3 7h 9c | player4 8d Kd
+player3 calls 4
+player4 checks
+flop: Qh 6c 7s
+player4 checks
+player3 bets 4
+player4 folds
+player3 wins 4
+--- Hand 546 | button: player4 | bounties: player3=K, player4=J
+player3 7s 6c | player4 4d Ks
+player4 folds
+player3 wins 2
+--- Hand 547 | button: player3 | bounties: player3=K, player4=J
+player3 2d 7h | player4 4d 8c
+player3 folds
+player4 wins 2
+--- Hand 548 | button: player4 | bounties: player3=K, player4=J
+player3 3h 9d | player4 5s 3c
+player4 folds
+player3 wins 2
+--- Hand 549 | button: player3 | bounties: player3=K, player4=J
+player3 Qd 5s | player4 Kd Ks
+player3 raises to 8
+player4 folds
+player3 wins 4
+--- Hand 550 | button: player4 | bounties: player3=K, player4=J
+player3 Tc 4c | player4 7c 6c
+player4 folds
+player3 wins 2
+--- Hand 551 | button: player3 | bounties: player3=A, player4=6
+player3 Tc 2c | player4 As Kd
+player3 calls 4
+player4 checks
+flop: 4d 8s Jh
+player4 checks
+player3 checks
+turn: 4d 8s Jh 6s
+player4 checks
+player3 bets 5
+player4 folds
+player3 wins 4
+--- Hand 552 | button: player4 | bounties: player3=A, player4=6
+player3 Ks 2h | player4 4c 5d
+player4 folds
+player3 wins 2
+--- Hand 553 | button: player3 | bounties: player3=A, player4=6
+player3 Js 2c | player4 2d 8d
+player3 calls 4
+player4 checks
+flop: 5c Qh Kd
+player4 checks
+player3 checks
+turn: 5c Qh Kd 4c
+player4 checks
+player3 checks
+river: 5c Qh Kd 4c Jh
+player4 checks
+player3 bets 4
+player4 folds
+player3 wins 4
+--- Hand 554 | button: player4 | bounties: player3=A, player4=6
+player3 Kc 5c | player4 9d 4s
+player4 folds
+player3 wins 2
+--- Hand 555 | button: player3 | bounties: player3=A, player4=6
+player3 6c Th | player4 7s 5d
+player3 raises to 8
+player4 folds
+player3 wins 4
+--- Hand 556 | button: player4 | bounties: player3=A, player4=6
+player3 4h 5d | player4 9d 9c
+player4 folds
+player3 wins 2
+--- Hand 557 | button: player3 | bounties: player3=A, player4=6
+player3 5s Tc | player4 Kh 8d
+player3 calls 4
+player4 checks
+flop: 6s 3h 5c
+player4 checks
+player3 bets 4
+player4 folds
+player3 wins 4
+--- Hand 558 | button: player4 | bounties: player3=A, player4=6
+player3 Ts Qh | player4 Td Kd
+player4 folds
+player3 wins 2
+--- Hand 559 | button: player3 | bounties: player3=A, player4=6
+player3 As Qh | player4 9h Ac
+player3 calls 4
+player4 checks
+flop: Jd 5c Td
+player4 checks
+player3 bets 4
+player4 folds
+player3 wins 16 (bounty!)
+--- Hand 560 | button: player4 | bounties: player3=A, player4=6
+player3 4c 9d | player4 Jd 3s
+player4 folds
+player3 wins 2
+--- Hand 561 | button: player3 | bounties: player3=A, player4=6
+player3 9c 7h | player4 9s Qd
+player3 calls 4
+player4 checks
+flop: Ts Jc Kc
+player4 checks
+player3 bets 4
+player4 folds
+player3 wins 4
+--- Hand 562 | button: player4 | bounties: player3=A, player4=6
+player3 5c 8h | player4 Kh 9s
+player4 folds
+player3 wins 2
+--- Hand 563 | button: player3 | bounties: player3=A, player4=6
+player3 Td Jc | player4 Th 6h
+player3 calls 4
+player4 checks
+flop: Kd 5s 4s
+player4 checks
+player3 checks
+turn: Kd 5s 4s 5d
+player4 checks
+player3 checks
+river: Kd 5s 4s 5d 3d
+player4 checks
+player3 bets 4
+player4 folds
+player3 wins 4
+--- Hand 564 | button: player4 | bounties: player3=A, player4=6
+player3 3c 8s | player4 9d 2h
+player4 folds
+player3 wins 2
+--- Hand 565 | button: player3 | bounties: player3=A, player4=6
+player3 2c 4c | player4 6h 2h
+player3 calls 4
+player4 checks
+flop: 5s 8d Ad
+player4 checks
+player3 checks
+turn: 5s 8d Ad 9h
+player4 checks
+player3 checks
+river: 5s 8d Ad 9h 9d
+player4 checks
+player3 checks
+showdown: player3 One Pair, player4 One Pair
+player4 wins 16 (bounty!)
+--- Hand 566 | button: player4 | bounties: player3=A, player4=6
+player3 3d 3h | player4 5c Tc
+player4 folds
+player3 wins 2
+--- Hand 567 | button: player3 | bounties: player3=A, player4=6
+player3 Jd Th | player4 6s 9d
+player3 calls 4
+player4 checks
+flop: Ad Tc Td
+player4 checks
+player3 bets 8
+player4 folds
+player3 wins 16 (bounty!)
+--- Hand 568 | button: player4 | bounties: player3=A, player4=6
+player3 9h Kd | player4 Qs 9s
+player4 folds
+player3 wins 2
+--- Hand 569 | button: player3 | bounties: player3=A, player4=6
+player3 8s Kh | player4 3h 6d
+player3 calls 4
+player4 checks
+flop: 9s 2d 7s
+player4 checks
+player3 checks
+turn: 9s 2d 7s Ts
+player4 checks
+player3 checks
+river: 9s 2d 7s Ts 7c
+player4 checks
+player3 checks
+showdown: player3 One Pair, player4 One Pair
+player3 wins 4
+--- Hand 570 | button: player4 | bounties: player3=A, player4=6
+player3 9h 4c | player4 5s 6d
+player4 folds
+player3 wins 2
+--- Hand 571 | button: player3 | bounties: player3=A, player4=6
+player3 9c 8s | player4 2d 7h
+player3 calls 4
+player4 checks
+flop: 3s Jc 6s
+player4 checks
+player3 checks
+turn: 3s Jc 6s Js
+player4 checks
+player3 checks
+river: 3s Jc 6s Js 9d
+player4 checks
+player3 bets 5
+player4 folds
+player3 wins 4
+--- Hand 572 | button: player4 | bounties: player3=A, player4=6
+player3 2d Kh | player4 5h 9s
+player4 folds
+player3 wins 2
+--- Hand 573 | button: player3 | bounties: player3=A, player4=6
+player3 3h 9d | player4 Qc 2s
+player3 calls 4
+player4 checks
+flop: 7d 7h Jd
+player4 checks
+player3 bets 5
+player4 folds
+player3 wins 4
+--- Hand 574 | button: player4 | bounties: player3=A, player4=6
+player3 6h Th | player4 5d 9s
+player4 folds
+player3 wins 2
+--- Hand 575 | button: player3 | bounties: player3=A, player4=6
+player3 2h Kd | player4 Ac 6d
+player3 calls 4
+player4 checks
+flop: 3s 4h 4s
+player4 checks
+player3 checks
+turn: 3s 4h 4s Qs
+player4 checks
+player3 checks
+river: 3s 4h 4s Qs Js
+player4 checks
+player3 checks
+showdown: player3 One Pair, player4 One Pair
+player4 wins 16 (bounty!)
+--- Hand 576 | button: player4 | bounties: player3=T, player4=6
+player3 Qc Jh | player4 7h 3c
+player4 folds
+player3 wins 2
+--- Hand 577 | button: player3 | bounties: player3=T, player4=6
+player3 Jh 7c | player4 Th 4d
+player3 calls 4
+player4 checks
+flop: 6h 9h 8s
+player4 checks
+player3 checks
+turn: 6h 9h 8s Jd
+player4 checks
+player3 bets 4
+player4 folds
+player3 wins 4
+--- Hand 578 | button: player4 | bounties: player3=T, player4=6
+player3 Js Ts | player4 9d Kd
+player4 folds
+player3 wins 13 (bounty!)
+--- Hand 579 | button: player3 | bounties: player3=T, player4=6
+player3 4s Jc | player4 7h Kh
+player3 calls 4
+player4 checks
+flop: 2h Td Qs
+player4 checks
+player3 bets 4
+player4 folds
+player3 wins 16 (bounty!)
+--- Hand 580 | button: player4 | bounties: player3=T, player4=6
+player3 6s 5s | player4 4d As
+player4 folds
+player3 wins 2
+--- Hand 581 | button: player3 | bounties: player3=T, player4=6
+player3 6s 7h | player4 Jh Ah
+player3 calls 4
+player4 checks
+flop: 9s 4h 5d
+player4 checks
+player3 bets 4
+player4 folds
+player3 wins 4
+--- Hand 582 | button: player4 | bounties: player3=T, player4=6
+player3 As 3h | player4 2c Js
+player4 folds
+player3 wins 2
+--- Hand 583 | button: player3 | bounties: player3=T, player4=6
+player3 8s 4c | player4 3h Td
+player3 calls 4
+player4 checks
+flop: Qc 3s Jd
+player4 checks
+player3 checks
+turn: Qc 3s Jd 5d
+player4 checks
+player3 checks
+river: Qc 3s Jd 5d Ad
+player4 checks
+player3 checks
+showdown: player3 High Card, player4 One Pair
+player4 wins 4
+--- Hand 584 | button: player4 | bounties: player3=T, player4=6
+player3 Qh As | player4 Ks Ts
+player4 folds
+player3 wins 2
+--- Hand 585 | button: player3 | bounties: player3=T, player4=6
+player3 6c 2c | player4 6h Td
+player3 folds
+player4 wins 13 (bounty!)
+--- Hand 586 | button: player4 | bounties: player3=T, player4=6
+player3 Jc 8c | player4 Jd 2h
+player4 folds
+player3 wins 2
+--- Hand 587 | button: player3 | bounties: player3=T, player4=6
+player3 Ts Ad | player4 2s 9s
+player3 calls 4
+player4 checks
+flop: 9h Ah As
+player4 checks
+player3 bets 8
+player4 folds
+player3 wins 16 (bounty!)
+--- Hand 588 | button: player4 | bounties: player3=T, player4=6
+player3 Tc Qc | player4 Ts 7c
+player4 folds
+player3 wins 13 (bounty!)
+--- Hand 589 | button: player3 | bounties: player3=T, player4=6
+player3 4c 7c | player4 Th 6d
+player3 calls 4
+player4 checks
+flop: Kd 2d 5d
+player4 checks
+player3 checks
+turn: Kd 2d 5d 9s
+player4 checks
+player3 checks
+river: Kd 2d 5d 9s 3c
+player4 checks
+player3 bets 4
+player4 folds
+player3 wins 4
+--- Hand 590 | button: player4 | bounties: player3=T, player4=6
+player3 3s Td | player4 8d 5c
+player4 folds
+player3 wins 13 (bounty!)
+--- Hand 591 | button: player3 | bounties: player3=T, player4=6
+player3 3c 6c | player4 2c 8c
+player3 calls 4
+player4 checks
+flop: Qc Td 4d
+player4 checks
+player3 bets 5
+player4 folds
+player3 wins 16 (bounty!)
+--- Hand 592 | button: player4 | bounties: player3=T, player4=6
+player3 9c 7d | player4 8c 5d
+player4 folds
+player3 wins 2
+--- Hand 593 | button: player3 | bounties: player3=T, player4=6
+player3 Jd Kc | player4 5d 7c
+player3 calls 4
+player4 checks
+flop: Ts Td Qs
+player4 checks
+player3 bets 5
+player4 folds
+player3 wins 16 (bounty!)
+--- Hand 594 | button: player4 | bounties: player3=T, player4=6
+player3 3d 8h | player4 8c Ks
+player4 folds
+player3 wins 2
+--- Hand 595 | button: player3 | bounties: player3=T, player4=6
+player3 Qd 5c | player4 Qc 9h
+player3 raises to 9
+player4 folds
+player3 wins 4
+--- Hand 596 | button: player4 | bounties: player3=T, player4=6
+player3 4h 6c | player4 Ac 9d
+player4 folds
+player3 wins 2
+--- Hand 597 | button: player3 | bounties: player3=T, player4=6
+player3 Jc Ts | player4 Td Qd
+player3 calls 4
+player4 checks
+flop: 8d 4d 7h
+player4 checks
+player3 checks
+turn: 8d 4d 7h Kc
+player4 checks
+player3 checks
+river: 8d 4d 7h Kc 6c
+player4 checks
+player3 checks
+showdown: player3 High Card, player4 High Card
+player4 wins 16 (bounty!)
+--- Hand 598 | button: player4 | bounties: player3=T, player4=6
+player3 Js 8c | player4 5h 5d
+player4 folds
+player3 wins 2
+--- Hand 599 | button: player3 | bounties: player3=T, player4=6
+player3 Qh Ad | player4 9s 4d
+player3 calls 4
+player4 checks
+flop: 5d 5c 8s
+player4 checks
+player3 bets 4
+player4 folds
+player3 wins 4
+--- Hand 600 | button: player4 | bounties: player3=T, player4=6
+player3 6d 3c | player4 4c 9d
+player4 folds
+player3 wins 2
+--- Hand 601 | button: player3 | bounties: player3=T, player4=2
+player3 Jh Ac | player4 Jc 7d
+player3 calls 4
+player4 checks
+flop: Th 6s 8s
+player4 checks
+player3 checks
+turn: Th 6s 8s 3s
+player4 checks
+player3 checks
+river: Th 6s 8s 3s Ks
+player4 checks
+player3 checks
+showdown: player3 High Card, player4 High Card
+player3 wins 16 (bounty!)
+--- Hand 602 | button: player4 | bounties: player3=T, player4=2
+player3 9h Td | player4 Ad 5c
+player4 folds
+player3 wins 13 (bounty!)
+--- Hand 603 | button: player3 | bounties: player3=T, player4=2
+player3 Kc 4s | player4 6h Kh
+player3 calls 4
+player4 checks
+flop: Ac 6s Ks
+player4 checks
+player3 bets 4
+player4 folds
+player3 wins 4
+--- Hand 604 | button: player4 | bounties: player3=T, player4=2
+player3 4d 6s | player4 Qs Th
+player4 folds
+player3 wins 2
+--- Hand 605 | button: player3 | bounties: player3=T, player4=2
+player3 9c Ah | player4 7d 8c
+player3 calls 4
+player4 checks
+flop: Jc 8s 6c
+player4 checks
+player3 checks
+turn: Jc 8s 6c 4c
+player4 checks
+player3 bets 4
+player4 folds
+player3 wins 4
+--- Hand 606 | button: player4 | bounties: player3=T, player4=2
+player3 7c Th | player4 Ac Ad
+player4 folds
+player3 wins 13 (bounty!)
+--- Hand 607 | button: player3 | bounties: player3=T, player4=2
+player3 2c Tc | player4 Kd 8d
+player3 calls 4
+player4 checks
+flop: 2s 6c 3h
+player4 checks
+player3 bets 4
+player4 folds
+player3 wins 16 (bounty!)
+--- Hand 608 | button: player4 | bounties: player3=T, player4=2
+player3 5s Jc | player4 8h Ks
+player4 folds
+player3 wins 2
+--- Hand 609 | button: player3 | bounties: player3=T, player4=2
+player3 4h 6c | player4 6s Jc
+player3 calls 4
+player4 checks
+flop: Ad Tc 9d
+player4 checks
+player3 bets 5
+player4 folds
+player3 wins 16 (bounty!)
+--- Hand 610 | button: player4 | bounties: player3=T, player4=2
+player3 Ah Ks | player4 9d 9s
+player4 folds
+player3 wins 2
+--- Hand 611 | button: player3 | bounties: player3=T, player4=2
+player3 6c Kc | player4 Qd 4s
+player3 calls 4
+player4 checks
+flop: 9c 2d 9d
+player4 checks
+player3 bets 4
+player4 folds
+player3 wins 4
+--- Hand 612 | button: player4 | bounties: player3=T, player4=2
+player3 Kh 4c | player4 Ac 8h
+player4 folds
+player3 wins 2
+--- Hand 613 | button: player3 | bounties: player3=T, player4=2
+player3 5d 8h | player4 Td 9c
+player3 calls 4
+player4 checks
+flop: 4h Jc Qs
+player4 checks
+player3 bets 5
+player4 folds
+player3 wins 4
+--- Hand 614 | button: player4 | bounties: player3=T, player4=2
+player3 2c 7s | player4 6c Jc
+player4 folds
+player3 wins 2
+--- Hand 615 | button: player3 | bounties: player3=T, player4=2
+player3 Th 8d | player4 3h 5h
+player3 raises to 9
+player4 folds
+player3 wins 16 (bounty!)
+--- Hand 616 | button: player4 | bounties: player3=T, player4=2
+player3 6d 6h | player4 8h 5c
+player4 folds
+player3 wins 2
+--- Hand 617 | button: player3 | bounties: player3=T, player4=2
+player3 Th 8c | player4 6h Kh
+player3 raises to 8
+player4 folds
+player3 wins 16 (bounty!)
+--- Hand 618 | button: player4 | bounties: player3=T, player4=2
+player3 Ah 6c | player4 2h Jc
+player4 folds
+player3 wins 2
+--- Hand 619 | button: player3 | bounties: player3=T, player4=2
+player3 9d Jd | player4 Ks 7c
+player3 calls 4
+player4 checks
+flop: Ad Ts 6s
+player4 checks
+player3 bets 4
+player4 folds
+player3 wins 16 (bounty!)
+--- Hand 620 | button: player4 | bounties: player3=T, player4=2
+player3 Ah 9c | player4 3h 4h
+player4 folds
+player3 wins 2
+--- Hand 621 | button: player3 | bounties: player3=T, player4=2
+player3 4s Qh | player4 Jc 8s
+player3 calls 4
+player4 checks
+flop: Qd 8d 8h
+player4 checks
+player3 bets 4
+player4 folds
+player3 wins 4
+--- Hand 622 | button: player4 | bounties: player3=T, player4=2
+player3 7h As | player4 2c Qc
+player4 folds
+player3 wins 2
+--- Hand 623 | button: player3 | bounties: player3=T, player4=2
+player3 Ts 8h | player4 Td 6s
+player3 raises to 8
+player4 folds
+player3 wins 16 (bounty!)
+--- Hand 624 | button: player4 | bounties: player3=T, player4=2
+player3 Js 9d | player4 Td 5h
+player4 folds
+player3 wins 2
+--- Hand 625 | button: player3 | bounties: player3=T, player4=2
+player3 5d 2c | player4 3h Th
+player3 folds
+player4 wins 2
+--- Hand 626 | button: player4 | bounties: player3=5, player4=6
+player3 6c Ac | player4 2d Kc
+player4 folds
+player3 wins 2
+--- Hand 627 | button: player3 | bounties: player3=5, player4=6
+player3 Kc 9c | player4 5h Kh
+player3 raises to 9
+player4 folds
+player3 wins 4
+--- Hand 628 | button: player4 | bounties: player3=5, player4=6
+player3 8h 6s | player4 8s 6h
+player4 folds
+player3 wins 2
+--- Hand 629 | button: player3 | bounties: player3=5, player4=6
+player3 5c 3d | player4 Td Jh
+player3 folds
+player4 wins 2
+--- Hand 630 | button: player4 | bounties: player3=5, player4=6
+player3 3s 2d | player4 Kd Tc
+player4 folds
+player3 wins 2
+--- Hand 631 | button: player3 | bounties: player3=5, player4=6
+player3 Tc 3h | player4 Qd Js
+player3 calls 4
+player4 checks
+flop: Kc 9d 6d
+player4 checks
+player3 checks
+turn: Kc 9d 6d 7d
+player4 checks
+player3 checks
+river: Kc 9d 6d 7d 2c
+player4 checks
+player3 checks
+showdown: player3 High Card, player4 High Card
+player4 wins 16 (bounty!)
+--- Hand 632 | button: player4 | bounties: player3=5, player4=6
+player3 9d 7c | player4 Kh 5h
+player4 folds
+player3 wins 2
+--- Hand 633 | button: player3 | bounties: player3=5, player4=6
+player3 6h Ad | player4 9d Ah
+player3 calls 4
+player4 checks
+flop: 4s 2d 6c
+player4 checks
+player3 bets 4
+player4 folds
+player3 wins 4
+--- Hand 634 | button: player4 | bounties: player3=5, player4=6
+player3 6h 3h | player4 4h 6s
+player4 folds
+player3 wins 2
+--- Hand 635 | button: player3 | bounties: player3=5, player4=6
+player3 8h 7d | player4 Th 5d
+player3 calls 4
+player4 checks
+flop: Ac 4c 9d
+player4 checks
+player3 bets 5
+player4 folds
+player3 wins 4
+--- Hand 636 | button: player4 | bounties: player3=5, player4=6
+player3 Ts 8s | player4 Td 7c
+player4 folds
+player3 wins 2
+--- Hand 637 | button: player3 | bounties: player3=5, player4=6
+player3 4d 7c | player4 3d Ks
+player3 calls 4
+player4 checks
+flop: 6c 2d Ad
+player4 checks
+player3 bets 5
+player4 folds
+player3 wins 4
+--- Hand 638 | button: player4 | bounties: player3=5, player4=6
+player3 Th 5c | player4 9h Kd
+player4 folds
+player3 wins 13 (bounty!)
+--- Hand 639 | button: player3 | bounties: player3=5, player4=6
+player3 9s Ad | player4 Ks 4s
+player3 raises to 9
+player4 folds
+player3 wins 4
+--- Hand 640 | button: player4 | bounties: player3=5, player4=6
+player3 2d Jc | player4 9c 2s
+player4 folds
+player3 wins 2
+--- Hand 641 | button: player3 | bounties: player3=5, player4=6
+player3 Jd Ac | player4 8c Ts
+player3 calls 4
+player4 checks
+flop: 3h Td 5d
+player4 checks
+player3 bets 5
+player4 folds
+player3 wins 16 (bounty!)
+--- Hand 642 | button: player4 | bounties: player3=5, player4=6
+player3 9h Kc | player4 2h 9s
+player4 folds
+player3 wins 2
+--- Hand 643 | button: player3 | bounties: player3=5, player4=6
+player3 9d 5c | player4 Kd 5h
+player3 calls 4
+player4 checks
+flop: Th Kh 6d
+player4 checks
+player3 bets 4
+player4 folds
+player3 wins 16 (bounty!)
+--- Hand 644 | button: player4 | bounties: player3=5, player4=6
+player3 Ac Ks | player4 4h Qd
+player4 folds
+player3 wins 2
+--- Hand 645 | button: player3 | bounties: player3=5, player4=6
+player3 Kh As | player4 5s 8s
+player3 calls 4
+player4 checks
+flop: 3s Ah 6s
+player4 checks
+player3 bets 6
+player4 folds
+player3 wins 4
+--- Hand 646 | button: player4 | bounties: player3=5, player4=6
+player3 Th 7c | player4 9d 5h
+player4 folds
+player3 wins 2
+--- Hand 647 | button: player3 | bounties: player3=5, player4=6
+player3 4d 2d | player4 4c Qh
+player3 calls 4
+player4 checks
+flop: 8d Ts Qd
+player4 checks
+player3 checks
+turn: 8d Ts Qd Kh
+player4 checks
+player3 checks
+river: 8d Ts Qd Kh 7s
+player4 checks
+player3 checks
+showdown: player3 High Card, player4 One Pair
+player4 wins 4
+--- Hand 648 | button: player4 | bounties: player3=5, player4=6
+player3 2c 2d | player4 As 8h
+player4 folds
+player3 wins 2
+--- Hand 649 | button: player3 | bounties: player3=5, player4=6
+player3 Qh 4d | player4 4c 4h
+player3 calls 4
+player4 checks
+flop: 5c 3d Jd
+player4 checks
+player3 checks
+turn: 5c 3d Jd 3h
+player4 checks
+player3 checks
+river: 5c 3d Jd 3h Ah
+player4 checks
+player3 bets 5
+player4 folds
+player3 wins 16 (bounty!)
+--- Hand 650 | button: player4 | bounties: player3=5, player4=6
+player3 6h 4h | player4 3h Qc
+player4 folds
+player3 wins 2
+--- Hand 651 | button: player3 | bounties: player3=3, player4=6
+player3 5d 5h | player4 Kc 7c
+player3 raises to 8
+player4 folds
+player3 wins 4
+--- Hand 652 | button: player4 | bounties: player3=3, player4=6
+player3 3h Td | player4 5c 9s
+player4 folds
+player3 wins 13 (bounty!)
+--- Hand 653 | button: player3 | bounties: player3=3, player4=6
+player3 Ad 3h | player4 2h Kc
+player3 raises to 8
+player4 folds
+player3 wins 16 (bounty!)
+--- Hand 654 | button: player4 | bounties: player3=3, player4=6
+player3 2s Qs | player4 6h 8c
+player4 folds
+player3 wins 2
+--- Hand 655 | button: player3 | bounties: player3=3, player4=6
+player3 7s Jd | player4 Th 7d
+player3 raises to 9
+player4 folds
+player3 wins 4
+--- Hand 656 | button: player4 | bounties: player3=3, player4=6
+player3 4c 7s | player4 5d 2d
+player4 folds
+player3 wins 2
+--- Hand 657 | button: player3 | bounties: player3=3, player4=6
+player3 Th 6h | player4 Jc 8h
+player3 raises to 9
+player4 folds
+player3 wins 4
+--- Hand 658 | button: player4 | bounties: player3=3, player4=6
+player3 3c 8c | player4 5d 7h
+player4 folds
+player3 wins 13 (bounty!)
+--- Hand 659 | button: player3 | bounties: player3=3, player4=6
+player3 Kd 9c | player4 7s Jd
+player3 calls 4
+player4 checks
+flop: 4d 9d 2s
+player4 checks
+player3 bets 5
+player4 folds
+player3 wins 4
+--- Hand 660 | button: player4 | bounties: player3=3, player4=6
+player3 Js Ac | player4 Jd Kc
+player4 folds
+player3 wins 2
+--- Hand 661 | button: player3 | bounties: player3=3, player4=6
+player3 6d 3c | player4 5d 8c
+player3 calls 4
+player4 checks
+flop: Td Js 7s
+player4 checks
+player3 checks
+turn: Td Js 7s 2s
+player4 checks
+player3 checks
+river: Td Js 7s 2s Kc
+player4 checks
+player3 checks
+showdown: player3 High Card, player4 High Card
+player4 wins 4
+--- Hand 662 | button: player4 | bounties: player3=3, player4=6
+player3 4c 8c | player4 6d 3c
+player4 folds
+player3 wins 2
+--- Hand 663 | button: player3 | bounties: player3=3, player4=6
+player3 8c 5d | player4 6h Qh
+player3 calls 4
+player4 checks
+flop: 3c 4h 3s
+player4 checks
+player3 checks
+turn: 3c 4h 3s 2c
+player4 checks
+player3 bets 5
+player4 folds
+player3 wins 16 (bounty!)
+--- Hand 664 | button: player4 | bounties: player3=3, player4=6
+player3 3c 6h | player4 4h Ac
+player4 folds
+player3 wins 13 (bounty!)
+--- Hand 665 | button: player3 | bounties: player3=3, player4=6
+player3 9c 8s | player4 7s 4h
+player3 calls 4
+player4 checks
+flop: Th 2h 8h
+player4 checks
+player3 bets 4
+player4 folds
+player3 wins 4
+--- Hand 666 | button: player4 | bounties: player3=3, player4=6
+player3 3s 6d | player4 3d 8d
+player4 folds
+player3 wins 13 (bounty!)
+--- Hand 667 | button: player3 | bounties: player3=3, player4=6
+player3 9s Kc | player4 2d 9d
+player3 raises to 9
+player4 folds
+player3 wins 4
+--- Hand 668 | button: player4 | bounties: player3=3, player4=6
+player3 9h Kc | player4 Qd Th
+player4 folds
+player3 wins 2
+--- Hand 669 | button: player3 | bounties: player3=3, player4=6
+player3 2s 2c | player4 Ah 2d
+player3 calls 4
+player4 checks
+flop: 3c 3h Tc
+player4 checks
+player3 checks
+turn: 3c 3h Tc 8s
+player4 checks
+player3 checks
+river: 3c 3h Tc 8s Js
+player4 checks
+player3 bets 5
+player4 folds
+player3 wins 16 (bounty!)
+--- Hand 670 | button: player4 | bounties: player3=3, player4=6
+player3 Kd Kh | player4 Ks 2c
+player4 folds
+player3 wins 2
+--- Hand 671 | button: player3 | bounties: player3=3, player4=6
+player3 Tc Qd | player4 2d 3h
+player3 calls 4
+player4 checks
+flop: As 3c Jh
+player4 checks
+player3 bets 5
+player4 folds
+player3 wins 16 (bounty!)
+--- Hand 672 | button: player4 | bounties: player3=3, player4=6
+player3 Kh 5s | player4 8c 3h
+player4 folds
+player3 wins 2
+--- Hand 673 | button: player3 | bounties: player3=3, player4=6
+player3 7d Ad | player4 6s 3h
+player3 raises to 9
+player4 folds
+player3 wins 4
+--- Hand 674 | button: player4 | bounties: player3=3, player4=6
+player3 5d 8s | player4 3h 4s
+player4 folds
+player3 wins 2
+--- Hand 675 | button: player3 | bounties: player3=3, player4=6
+player3 Qs 2h | player4 2s 4h
+player3 calls 4
+player4 checks
+flop: Kd 9d 4d
+player4 checks
+player3 checks
+turn: Kd 9d 4d 4s
+player4 checks
+player3 checks
+river: Kd 9d 4d 4s Tc
+player4 checks
+player3 checks
+showdown: player3 One Pair, player4 Three of a Kind
+player4 wins 4
+--- Hand 676 | button: player4 | bounties: player3=2, player4=9
+player3 Js Jh | player4 8s 6s
+player4 folds
+player3 wins 2
+--- Hand 677 | button: player3 | bounties: player3=2, player4=9
+player3 2s Qc | player4 5h 9s
+player3 calls 4
+player4 checks
+flop: Qs Ac 7d
+player4 checks
+player3 bets 5
+player4 folds
+player3 wins 16 (bounty!)
+--- Hand 678 | button: player4 | bounties: player3=2, player4=9
+player3 Ts Jh | player4 4h 2d
+player4 folds
+player3 wins 2
+--- Hand 679 | button: player3 | bounties: player3=2, player4=9
+player3 Ah 7h | player4 8d Jh
+player3 calls 4
+player4 checks
+flop: 7c Tc Js
+player4 checks
+player3 bets 4
+player4 folds
+player3 wins 4
+--- Hand 680 | button: player4 | bounties: player3=2, player4=9
+player3 5c 7h | player4 6h 7d
+player4 folds
+player3 wins 2
+--- Hand 681 | button: player3 | bounties: player3=2, player4=9
+player3 6h 6s | player4 9c 8c
+player3 raises to 8
+player4 folds
+player3 wins 4
+--- Hand 682 | button: player4 | bounties: player3=2, player4=9
+player3 8h 7h | player4 3c Jd
+player4 folds
+player3 wins 2
+--- Hand 683 | button: player3 | bounties: player3=2, player4=9
+player3 7c 6d | player4 4c 8h
+player3 calls 4
+player4 checks
+flop: Qh 4h Td
+player4 checks
+player3 bets 4
+player4 folds
+player3 wins 4
+--- Hand 684 | button: player4 | bounties: player3=2, player4=9
+player3 3c 3s | player4 5s 9c
+player4 folds
+player3 wins 2
+--- Hand 685 | button: player3 | bounties: player3=2, player4=9
+player3 8c 2h | player4 6h 2d
+player3 calls 4
+player4 checks
+flop: Qd Th Td
+player4 checks
+player3 checks
+turn: Qd Th Td Kc
+player4 checks
+player3 bets 4
+player4 folds
+player3 wins 16 (bounty!)
+--- Hand 686 | button: player4 | bounties: player3=2, player4=9
+player3 9c 3h | player4 2c Kh
+player4 folds
+player3 wins 2
+--- Hand 687 | button: player3 | bounties: player3=2, player4=9
+player3 7c 7s | player4 Jh 6c
+player3 calls 4
+player4 checks
+flop: Jd Tc Kd
+player4 checks
+player3 checks
+turn: Jd Tc Kd 2h
+player4 checks
+player3 bets 5
+player4 folds
+player3 wins 16 (bounty!)
+--- Hand 688 | button: player4 | bounties: player3=2, player4=9
+player3 Qc Ac | player4 2c 6c
+player4 folds
+player3 wins 2
+--- Hand 689 | button: player3 | bounties: player3=2, player4=9
+player3 8c 5d | player4 7c 5s
+player3 calls 4
+player4 checks
+flop: Ts 8s 2s
+player4 checks
+player3 bets 4
+player4 folds
+player3 wins 16 (bounty!)
+--- Hand 690 | button: player4 | bounties: player3=2, player4=9
+player3 9h 5d | player4 Ac 3d
+player4 folds
+player3 wins 2
+--- Hand 691 | button: player3 | bounties: player3=2, player4=9
+player3 Jh 8c | player4 3d 8d
+player3 calls 4
+player4 checks
+flop: As Th Tc
+player4 checks
+player3 bets 4
+player4 folds
+player3 wins 4
+--- Hand 692 | button: player4 | bounties: player3=2, player4=9
+player3 Td 8d | player4 6c 4c
+player4 folds
+player3 wins 2
+--- Hand 693 | button: player3 | bounties: player3=2, player4=9
+player3 2s Ah | player4 Kc Th
+player3 calls 4
+player4 checks
+flop: 7c 9d 3d
+player4 checks
+player3 checks
+turn: 7c 9d 3d Td
+player4 checks
+player3 checks
+river: 7c 9d 3d Td Jc
+player4 checks
+player3 checks
+showdown: player3 High Card, player4 One Pair
+player4 wins 16 (bounty!)
+--- Hand 694 | button: player4 | bounties: player3=2, player4=9
+player3 Qc Ah | player4 Ad Jc
+player4 folds
+player3 wins 2
+--- Hand 695 | button: player3 | bounties: player3=2, player4=9
+player3 Th 7s | player4 Jh Ts
+player3 calls 4
+player4 checks
+flop: 2h Kh 7d
+player4 checks
+player3 bets 6
+player4 folds
+player3 wins 16 (bounty!)
+--- Hand 696 | button: player4 | bounties: player3=2, player4=9
+player3 Kc Qs | player4 Td Ks
+player4 folds
+player3 wins 2
+--- Hand 697 | button: player3 | bounties: player3=2, player4=9
+player3 8s 2d | player4 Td 9d
+player3 calls 4
+player4 checks
+flop: 7d 3s 2h
+player4 checks
+player3 bets 4
+player4 folds
+player3 wins 16 (bounty!)
+--- Hand 698 | button: player4 | bounties: player3=2, player4=9
+player3 Js 4s | player4 7s Kh
+player4 folds
+player3 wins 2
+--- Hand 699 | button: player3 | bounties: player3=2, player4=9
+player3 As Js | player4 Ts 3d
+player3 calls 4
+player4 checks
+flop: Ah Th 9c
+player4 checks
+player3 bets 5
+player4 folds
+player3 wins 4
+--- Hand 700 | button: player4 | bounties: player3=2, player4=9
+player3 6c 2c | player4 Th 6d
+player4 folds
+player3 wins 13 (bounty!)
+--- Hand 701 | button: player3 | bounties: player3=2, player4=T
+player3 8s 7d | player4 9d 7s
+player3 calls 4
+player4 checks
+flop: 3s 5d 7c
+player4 checks
+player3 bets 4
+player4 folds
+player3 wins 4
+--- Hand 702 | button: player4 | bounties: player3=2, player4=T
+player3 8h 6c | player4 2c 3s
+player4 folds
+player3 wins 2
+--- Hand 703 | button: player3 | bounties: player3=2, player4=T
+player3 7s Tc | player4 Qh 4s
+player3 raises to 8
+player4 folds
+player3 wins 4
+--- Hand 704 | button: player4 | bounties: player3=2, player4=T
+player3 3c 7c | player4 2d 7s
+player4 folds
+player3 wins 2
+--- Hand 705 | button: player3 | bounties: player3=2, player4=T
+player3 7s 7h | player4 9s 6s
+player3 calls 4
+player4 checks
+flop: Jh Jc 9c
+player4 checks
+player3 bets 4
+player4 folds
+player3 wins 4
+--- Hand 706 | button: player4 | bounties: player3=2, player4=T
+player3 3c 3s | player4 6d 9h
+player4 folds
+player3 wins 2
+--- Hand 707 | button: player3 | bounties: player3=2, player4=T
+player3 8c 9h | player4 Ks 6s
+player3 calls 4
+player4 checks
+flop: Qh Ts Ad
+player4 checks
+player3 checks
+turn: Qh Ts Ad 7d
+player4 checks
+player3 checks
+river: Qh Ts Ad 7d 3c
+player4 checks
+player3 checks
+showdown: player3 High Card, player4 High Card
+player4 wins 16 (bounty!)
+--- Hand 708 | button: player4 | bounties: player3=2, player4=T
+player3 6h 5h | player4 8c 9c
+player4 folds
+player3 wins 2
+--- Hand 709 | button: player3 | bounties: player3=2, player4=T
+player3 Kd 8h | player4 8d 5c
+player3 calls 4
+player4 checks
+flop: 2d Qc Qh
+player4 checks
+player3 bets 5
+player4 folds
+player3 wins 16 (bounty!)
+--- Hand 710 | button: player4 | bounties: player3=2, player4=T
+player3 4s 5c | player4 4d 9c
+player4 folds
+player3 wins 2
+--- Hand 711 | button: player3 | bounties: player3=2, player4=T
+player3 Jc Ts | player4 4c 5h
+player3 calls 4
+player4 checks
+flop: Kd Tc Js
+player4 checks
+player3 bets 4
+player4 folds
+player3 wins 4
+--- Hand 712 | button: player4 | bounties: player3=2, player4=T
+player3 7h Kd | player4 4c 5c
+player4 folds
+player3 wins 2
+--- Hand 713 | button: player3 | bounties: player3=2, player4=T
+player3 Qd Jh | player4 As 6s
+player3 raises to 9
+player4 folds
+player3 wins 4
+--- Hand 714 | button: player4 | bounties: player3=2, player4=T
+player3 Td 5h | player4 2h 7c
+player4 folds
+player3 wins 2
+--- Hand 715 | button: player3 | bounties: player3=2, player4=T
+player3 Ad 7h | player4 3c Th
+player3 calls 4
+player4 checks
+flop: 2c 2d As
+player4 checks
+player3 bets 6
+player4 folds
+player3 wins 16 (bounty!)
+--- Hand 716 | button: player4 | bounties: player3=2, player4=T
+player3 Jd 5h | player4 7c 9d
+player4 folds
+player3 wins 2
+--- Hand 717 | button: player3 | bounties: player3=2, player4=T
+player3 7c Jh | player4 9c 9s
+player3 calls 4
+player4 checks
+flop: 6h 9h 2d
+player4 checks
+player3 bets 5
+player4 folds
+player3 wins 16 (bounty!)
+--- Hand 718 | button: player4 | bounties: player3=2, player4=T
+player3 Ac 6d | player4 5s 8c
+player4 folds
+player3 wins 2
+--- Hand 719 | button: player3 | bounties: player3=2, player4=T
+player3 6s 9c | player4 Td Qh
+player3 calls 4
+player4 checks
+flop: Ah 8h 4c
+player4 checks
+player3 bets 4
+player4 folds
+player3 wins 4
+--- Hand 720 | button: player4 | bounties: player3=2, player4=T
+player3 6d 4d | player4 2h 6c
+player4 folds
+player3 wins 2
+--- Hand 721 | button: player3 | bounties: player3=2, player4=T
+player3 3d 6d | player4 8s Qh
+player3 calls 4
+player4 checks
+flop: 9s 2c 9c
+player4 checks
+player3 checks
+turn: 9s 2c 9c Jd
+player4 checks
+player3 checks
+river: 9s 2c 9c Jd Qd
+player4 checks
+player3 checks
+showdown: player3 One Pair, player4 Two Pair
+player4 wins 4
+--- Hand 722 | button: player4 | bounties: player3=2, player4=T
+player3 Qd 5c | player4 Kh 6d
+player4 folds
+player3 wins 2
+--- Hand 723 | button: player3 | bounties: player3=2, player4=T
+player3 7d 9c | player4 4d 6d
+player3 calls 4
+player4 checks
+flop: 8s 2d 9d
+player4 checks
+player3 bets 6
+player4 folds
+player3 wins 16 (bounty!)
+--- Hand 724 | button: player4 | bounties: player3=2, player4=T
+player3 Jc 3c | player4 3s 8s
+player4 folds
+player3 wins 2
+--- Hand 725 | button: player3 | bounties: player3=2, player4=T
+player3 Jc Kd | player4 Ah Td
+player3 calls 4
+player4 checks
+flop: As Tc 4h
+player4 checks
+player3 bets 4
+player4 folds
+player3 wins 4
+--- Hand 726 | button: player4 | bounties: player3=3, player4=T
+player3 5c As | player4 Tc 6s
+player4 folds
+player3 wins 2
+--- Hand 727 | button: player3 | bounties: player3=3, player4=T
+player3 Qs 9c | player4 3h Ah
+player3 calls 4
+player4 checks
+flop: Ad 8d Kd
+player4 checks
+player3 checks
+turn: Ad 8d Kd 9s
+player4 checks
+player3 bets 4
+player4 folds
+player3 wins 4
+--- Hand 728 | button: player4 | bounties: player3=3, player4=T
+player3 8c 5d | player4 2d Ac
+player4 folds
+player3 wins 2
+--- Hand 729 | button: player3 | bounties: player3=3, player4=T
+player3 4h 2d | player4 As 6h
+player3 raises to 9
+player4 folds
+player3 wins 4
+--- Hand 730 | button: player4 | bounties: player3=3, player4=T
+player3 9d 8c | player4 4c Tc
+player4 folds
+player3 wins 2
+--- Hand 731 | button: player3 | bounties: player3=3, player4=T
+player3 8d Td | player4 3h 8c
+player3 calls 4
+player4 checks
+flop: Jh Qh Ts
+player4 checks
+player3 bets 4
+player4 folds
+player3 wins 4
+--- Hand 732 | button: player4 | bounties: player3=3, player4=T
+player3 Td Qd | player4 6s 5d
+player4 folds
+player3 wins 2
+--- Hand 733 | button: player3 | bounties: player3=3, player4=T
+player3 As Qh | player4 9d 4c
+player3 calls 4
+player4 checks
+flop: 7s Th Jh
+player4 checks
+player3 bets 4
+player4 folds
+player3 wins 4
+--- Hand 734 | button: player4 | bounties: player3=3, player4=T
+player3 8h Tc | player4 4h Jc
+player4 folds
+player3 wins 2
+--- Hand 735 | button: player3 | bounties: player3=3, player4=T
+player3 Qc 7c | player4 8s Ah
+player3 calls 4
+player4 checks
+flop: Qd 3c 5c
+player4 checks
+player3 bets 5
+player4 folds
+player3 wins 16 (bounty!)
+--- Hand 736 | button: player4 | bounties: player3=3, player4=T
+player3 3h Td | player4 2c Qc
+player4 folds
+player3 wins 13 (bounty!)
+--- Hand 737 | button: player3 | bounties: player3=3, player4=T
+player3 5d Th | player4 Jc 3h
+player3 calls 4
+player4 checks
+flop: As 6d Qd
+player4 checks
+player3 checks
+turn: As 6d Qd 5h
+player4 checks
+player3 bets 4
+player4 folds
+player3 wins 4
+--- Hand 738 | button: player4 | bounties: player3=3, player4=T
+player3 2d Kc | player4 9h 4s
+player4 folds
+player3 wins 2
+--- Hand 739 | button: player3 | bounties: player3=3, player4=T
+player3 Td Ac | player4 4s 6h
+player3 calls 4
+player4 checks
+flop: 5h Jh 5d
+player4 checks
+player3 bets 4
+player4 folds
+player3 wins 4
+--- Hand 740 | button: player4 | bounties: player3=3, player4=T
+player3 3s 6h | player4 9c 2s
+player4 folds
+player3 wins 13 (bounty!)
+--- Hand 741 | button: player3 | bounties: player3=3, player4=T
+player3 3c 5c | player4 9s 8s
+player3 calls 4
+player4 checks
+flop: Kc 7d 7s
+player4 checks
+player3 checks
+turn: Kc 7d 7s 3s
+player4 checks
+player3 bets 4
+player4 folds
+player3 wins 16 (bounty!)
+--- Hand 742 | button: player4 | bounties: player3=3, player4=T
+player3 9d 5s | player4 Jc 4c
+player4 folds
+player3 wins 2
+--- Hand 743 | button: player3 | bounties: player3=3, player4=T
+player3 4d Kd | player4 9c Kc
+player3 calls 4
+player4 checks
+flop: 8c 2h Ks
+player4 checks
+player3 bets 5
+player4 folds
+player3 wins 4
+--- Hand 744 | button: player4 | bounties: player3=3, player4=T
+player3 8s 7s | player4 4c 7c
+player4 folds
+player3 wins 2
+--- Hand 745 | button: player3 | bounties: player3=3, player4=T
+player3 2s 9d | player4 Ks 4c
+player3 calls 4
+player4 checks
+flop: Jc 6c 3h
+player4 checks
+player3 checks
+turn: Jc 6c 3h Jd
+player4 checks
+player3 bets 5
+player4 folds
+player3 wins 16 (bounty!)
+--- Hand 746 | button: player4 | bounties: player3=3, player4=T
+player3 Js Jh | player4 Kc 3h
+player4 folds
+player3 wins 2
+--- Hand 747 | button: player3 | bounties: player3=3, player4=T
+player3 8d 9d | player4 5c Ks
+player3 calls 4
+player4 checks
+flop: 6s As 9c
+player4 checks
+player3 bets 4
+player4 folds
+player3 wins 4
+--- Hand 748 | button: player4 | bounties: player3=3, player4=T
+player3 6d Jc | player4 Qh 3s
+player4 folds
+player3 wins 2
+--- Hand 749 | button: player3 | bounties: player3=3, player4=T
+player3 2s 3h | player4 Qh 4c
+player3 folds
+player4 wins 2
+--- Hand 750 | button: player4 | bounties: player3=3, player4=T
+player3 2c Qs | player4 2d 9h
+player4 folds
+player3 wins 2
+--- Hand 751 | button: player3 | bounties: player3=5, player4=5
+player3 9d 8d | player4 Th 5h
+player3 calls 4
+player4 checks
+flop: 6c Ac 6s
+player4 checks
+player3 bets 4
+player4 folds
+player3 wins 4
+--- Hand 752 | button: player4 | bounties: player3=5, player4=5
+player3 Jd 8h | player4 3d 2s
+player4 folds
+player3 wins 2
+--- Hand 753 | button: player3 | bounties: player3=5, player4=5
+player3 Jh 5d | player4 Qh Jc
+player3 calls 4
+player4 checks
+flop: Kd Js 8c
+player4 checks
+player3 bets 6
+player4 folds
+player3 wins 16 (bounty!)
+--- Hand 754 | button: player4 | bounties: player3=5, player4=5
+player3 9h 7h | player4 9c Ks
+player4 folds
+player3 wins 2
+--- Hand 755 | button: player3 | bounties: player3=5, player4=5
+player3 8d Td | player4 8c 5c
+player3 calls 4
+player4 checks
+flop: Ks As 2s
+player4 checks
+player3 checks
+turn: Ks As 2s 8s
+player4 checks
+player3 checks
+river: Ks As 2s 8s Ad
+player4 checks
+player3 checks
+showdown: player3 Two Pair, player4 Two Pair
+split pot
+--- Hand 756 | button: player4 | bounties: player3=5, player4=5
+player3 4h 5d | player4 Qs Ah
+player4 folds
+player3 wins 13 (bounty!)
+--- Hand 757 | button: player3 | bounties: player3=5, player4=5
+player3 5c 9d | player4 8d 3d
+player3 calls 4
+player4 checks
+flop: 2d Jd Js
+player4 checks
+player3 checks
+turn: 2d Jd Js 4d
+player4 checks
+player3 checks
+river: 2d Jd Js 4d Ac
+player4 checks
+player3 checks
+showdown: player3 One Pair, player4 Flush
+player4 wins 4
+--- Hand 758 | button: player4 | bounties: player3=5, player4=5
+player3 Qs 9h | player4 4h 2d
+player4 folds
+player3 wins 2
+--- Hand 759 | button: player3 | bounties: player3=5, player4=5
+player3 4d Qs | player4 3s 9s
+player3 calls 4
+player4 checks
+flop: 3h Ad 6d
+player4 checks
+player3 checks
+turn: 3h Ad 6d 7s
+player4 checks
+player3 checks
+river: 3h Ad 6d 7s 6h
+player4 checks
+player3 bets 5
+player4 folds
+player3 wins 4
+--- Hand 760 | button: player4 | bounties: player3=5, player4=5
+player3 Jd 3s | player4 5d 7h
+player4 folds
+player3 wins 2
+--- Hand 761 | button: player3 | bounties: player3=5, player4=5
+player3 Td 7c | player4 Ac 4d
+player3 calls 4
+player4 checks
+flop: Qc Jh Qs
+player4 checks
+player3 bets 4
+player4 folds
+player3 wins 4
+--- Hand 762 | button: player4 | bounties: player3=5, player4=5
+player3 Jd 4c | player4 As 4h
+player4 folds
+player3 wins 2
+--- Hand 763 | button: player3 | bounties: player3=5, player4=5
+player3 9s 8d | player4 Ac 3c
+player3 calls 4
+player4 checks
+flop: Ad 6h 3s
+player4 checks
+player3 bets 5
+player4 folds
+player3 wins 4
+--- Hand 764 | button: player4 | bounties: player3=5, player4=5
+player3 2h 6s | player4 8d As
+player4 folds
+player3 wins 2
+--- Hand 765 | button: player3 | bounties: player3=5, player4=5
+player3 Qh 3c | player4 5d As
+player3 calls 4
+player4 checks
+flop: 7d 9c Qd
+player4 checks
+player3 bets 4
+player4 folds
+player3 wins 4
+--- Hand 766 | button: player4 | bounties: player3=5, player4=5
+player3 Kc 2h | player4 8h 4s
+player4 folds
+player3 wins 2
+--- Hand 767 | button: player3 | bounties: player3=5, player4=5
+player3 Jh 3h | player4 4c 4d
+player3 raises to 9
+player4 folds
+player3 wins 4
+--- Hand 768 | button: player4 | bounties: player3=5, player4=5
+player3 Th Kd | player4 8s 3d
+player4 folds
+player3 wins 2
+--- Hand 769 | button: player3 | bounties: player3=5, player4=5
+player3 7s 7h | player4 3d Td
+player3 raises to 8
+player4 folds
+player3 wins 4
+--- Hand 770 | button: player4 | bounties: player3=5, player4=5
+player3 Ts Qs | player4 Jh 2d
+player4 folds
+player3 wins 2
+--- Hand 771 | button: player3 | bounties: player3=5, player4=5
+player3 6c Jh | player4 2h 7d
+player3 raises to 9
+player4 folds
+player3 wins 4
+--- Hand 772 | button: player4 | bounties: player3=5, player4=5
+player3 5c Th | player4 Kd 9d
+player4 folds
+player3 wins 13 (bounty!)
+--- Hand 773 | button: player3 | bounties: player3=5, player4=5
+player3 4d Jd | player4 5s 8d
+player3 calls 4
+player4 checks
+flop: Td Ad Kh
+player4 checks
+player3 bets 4
+player4 folds
+player3 wins 4
+--- Hand 774 | button: player4 | bounties: player3=5, player4=5
+player3 6c Kh | player4 4h Tc
+player4 folds
+player3 wins 2
+--- Hand 775 | button: player3 | bounties: player3=5, player4=5
+player3 Qc 9d | player4 Jc 7s
+player3 calls 4
+player4 checks
+flop: Ks 2d Td
+player4 checks
+player3 checks
+turn: Ks 2d Td 3h
+player4 checks
+player3 checks
+river: Ks 2d Td 3h 7c
+player4 checks
+player3 checks
+showdown: player3 High Card, player4 One Pair
+player4 wins 4
+--- Hand 776 | button: player4 | bounties: player3=A, player4=2
+player3 7s 8h | player4 8c 4c
+player4 folds
+player3 wins 2
+--- Hand 777 | button: player3 | bounties: player3=A, player4=2
+player3 Tc 9h | player4 Ad Qc
+player3 calls 4
+player4 checks
+flop: 4h 2s Ah
+player4 checks
+player3 checks
+turn: 4h 2s Ah 4c
+player4 checks
+player3 checks
+river: 4h 2s Ah 4c 3d
+player4 checks
+player3 bets 5
+player4 folds
+player3 wins 16 (bounty!)
+--- Hand 778 | button: player4 | bounties: player3=A, player4=2
+player3 2h 3c | player4 7d 8h
+player4 folds
+player3 wins 2
+--- Hand 779 | button: player3 | bounties: player3=A, player4=2
+player3 9d 4c | player4 7h 9s
+player3 calls 4
+player4 checks
+flop: 6h Jc 9c
+player4 checks
+player3 bets 4
+player4 folds
+player3 wins 4
+--- Hand 780 | button: player4 | bounties: player3=A, player4=2
+player3 Qc 4s | player4 Tc 8s
+player4 folds
+player3 wins 2
+--- Hand 781 | button: player3 | bounties: player3=A, player4=2
+player3 Qs Td | player4 Jh 5d
+player3 calls 4
+player4 checks
+flop: 9h 8d 7h
+player4 checks
+player3 bets 4
+player4 folds
+player3 wins 4
+--- Hand 782 | button: player4 | bounties: player3=A, player4=2
+player3 Qs 8c | player4 7c Jh
+player4 folds
+player3 wins 2
+--- Hand 783 | button: player3 | bounties: player3=A, player4=2
+player3 7c Qh | player4 5c Js
+player3 calls 4
+player4 checks
+flop: Ad 9d 9h
+player4 checks
+player3 bets 5
+player4 folds
+player3 wins 16 (bounty!)
+--- Hand 784 | button: player4 | bounties: player3=A, player4=2
+player3 5c 3s | player4 9h 4s
+player4 folds
+player3 wins 2
+--- Hand 785 | button: player3 | bounties: player3=A, player4=2
+player3 As 7h | player4 7d Ks
+player3 calls 4
+player4 checks
+flop: Ah 2c 5d
+player4 checks
+player3 bets 6
+player4 folds
+player3 wins 16 (bounty!)
+--- Hand 786 | button: player4 | bounties: player3=A, player4=2
+player3 Jd Qd | player4 5c 6s
+player4 folds
+player3 wins 2
+--- Hand 787 | button: player3 | bounties: player3=A, player4=2
+player3 4c 5s | player4 4d Ks
+player3 calls 4
+player4 checks
+flop: Qd 8s 9h
+player4 checks
+player3 bets 5
+player4 folds
+player3 wins 4
+--- Hand 788 | button: player4 | bounties: player3=A, player4=2
+player3 2h 5s | player4 Ks 3c
+player4 folds
+player3 wins 2
+--- Hand 789 | button: player3 | bounties: player3=A, player4=2
+player3 Qs 4s | player4 9c 7s
+player3 calls 4
+player4 checks
+flop: Td 6d Kh
+player4 checks
+player3 bets 5
+player4 folds
+player3 wins 4
+--- Hand 790 | button: player4 | bounties: player3=A, player4=2
+player3 8d Kc | player4 Th 7h
+player4 folds
+player3 wins 2
+--- Hand 791 | button: player3 | bounties: player3=A, player4=2
+player3 9d 4d | player4 7h Jh
+player3 calls 4
+player4 checks
+flop: 4h Kh 8h
+player4 checks
+player3 checks
+turn: 4h Kh 8h 2s
+player4 checks
+player3 bets 4
+player4 folds
+player3 wins 4
+--- Hand 792 | button: player4 | bounties: player3=A, player4=2
+player3 2c 9c | player4 As 4d
+player4 folds
+player3 wins 2
+--- Hand 793 | button: player3 | bounties: player3=A, player4=2
+player3 5d 5c | player4 Th 7s
+player3 calls 4
+player4 checks
+flop: 9c Ac Js
+player4 checks
+player3 bets 5
+player4 folds
+player3 wins 16 (bounty!)
+--- Hand 794 | button: player4 | bounties: player3=A, player4=2
+player3 2s Jd | player4 8h 7h
+player4 folds
+player3 wins 2
+--- Hand 795 | button: player3 | bounties: player3=A, player4=2
+player3 2c 2d | player4 4c Qh
+player3 raises to 8
+player4 folds
+player3 wins 4
+--- Hand 796 | button: player4 | bounties: player3=A, player4=2
+player3 5h 6h | player4 Kc Qs
+player4 folds
+player3 wins 2
+--- Hand 797 | button: player3 | bounties: player3=A, player4=2
+player3 Js Ah | player4 Kc Kh
+player3 calls 4
+player4 checks
+flop: 4s Td 9c
+player4 checks
+player3 bets 4
+player4 folds
+player3 wins 16 (bounty!)
+--- Hand 798 | button: player4 | bounties: player3=A, player4=2
+player3 Ac 6s | player4 9c 8h
+player4 folds
+player3 wins 13 (bounty!)
+--- Hand 799 | button: player3 | bounties: player3=A, player4=2
+player3 2h 7c | player4 3d 5h
+player3 folds
+player4 wins 2
+--- Hand 800 | button: player4 | bounties: player3=A, player4=2
+player3 4d Js | player4 4h 2c
+player4 folds
+player3 wins 2
+--- Hand 801 | button: player3 | bounties: player3=5, player4=5
+player3 5d 9s | player4 Ts Js
+player3 calls 4
+player4 checks
+flop: 4c Td Th
+player4 checks
+player3 checks
+turn: 4c Td Th Jd
+player4 checks
+player3 checks
+river: 4c Td Th Jd 3s
+player4 checks
+player3 checks
+showdown: player3 One Pair, player4 Full House
+player4 wins 4
+--- Hand 802 | button: player4 | bounties: player3=5, player4=5
+player3 9c Qc | player4 9h 3s
+player4 folds
+player3 wins 2
+--- Hand 803 | button: player3 | bounties: player3=5, player4=5
+player3 Kc As | player4 Ac 3h
+player3 calls 4
+player4 checks
+flop: 7c 6d 4h
+player4 checks
+player3 checks
+turn: 7c 6d 4h 9h
+player4 checks
+player3 checks
+river: 7c 6d 4h 9h 7d
+player4 checks
+player3 checks
+showdown: player3 One Pair, player4 One Pair
+player3 wins 4
+--- Hand 804 | button: player4 | bounties: player3=5, player4=5
+player3 8s 7s | player4 6c 3d
+player4 folds
+player3 wins 2
+--- Hand 805 | button: player3 | bounties: player3=5, player4=5
+player3 3s 5c | player4 3h Kc
+player3 folds
+player4 wins 2
+--- Hand 806 | button: player4 | bounties: player3=5, player4=5
+player3 7h 8h | player4 Jh Qc
+player4 folds
+player3 wins 2
+--- Hand 807 | button: player3 | bounties: player3=5, player4=5
+player3 9c 5c | player4 Js 2d
+player3 calls 4
+player4 checks
+flop: Ad Jd Td
+player4 checks
+player3 checks
+turn: Ad Jd Td Qd
+player4 checks
+player3 checks
+river: Ad Jd Td Qd Kh
+player4 checks
+player3 checks
+showdown: player3 Straight, player4 Flush
+player4 wins 4
+--- Hand 808 | button: player4 | bounties: player3=5, player4=5
+player3 3c 2s | player4 7s 3d
+player4 folds
+player3 wins 2
+--- Hand 809 | button: player3 | bounties: player3=5, player4=5
+player3 3h Th | player4 4s Kd
+player3 calls 4
+player4 checks
+flop: 4h 8s Qh
+player4 checks
+player3 checks
+turn: 4h 8s Qh 7d
+player4 checks
+player3 checks
+river: 4h 8s Qh 7d 7s
+player4 checks
+player3 checks
+showdown: player3 One Pair, player4 Two Pair
+player4 wins 4
+--- Hand 810 | button: player4 | bounties: player3=5, player4=5
+player3 5d 8s | player4 2h 7d
+player4 folds
+player3 wins 13 (bounty!)
+--- Hand 811 | button: player3 | bounties: player3=5, player4=5
+player3 7d Qs | player4 5c 3d
+player3 calls 4
+player4 checks
+flop: 4s Js 3s
+player4 checks
+player3 bets 4
+player4 folds
+player3 wins 4
+--- Hand 812 | button: player4 | bounties: player3=5, player4=5
+player3 As 3h | player4 3c 2h
+player4 folds
+player3 wins 2
+--- Hand 813 | button: player3 | bounties: player3=5, player4=5
+player3 9s 2c | player4 2s 8s
+player3 calls 4
+player4 checks
+flop: 4c 5h Js
+player4 checks
+player3 checks
+turn: 4c 5h Js Jd
+player4 checks
+player3 checks
+river: 4c 5h Js Jd Th
+player4 checks
+player3 checks
+showdown: player3 One Pair, player4 One Pair
+player3 wins 16 (bounty!)
+--- Hand 814 | button: player4 | bounties: player3=5, player4=5
+player3 7d 3d | player4 4d 4c
+player4 folds
+player3 wins 2
+--- Hand 815 | button: player3 | bounties: player3=5, player4=5
+player3 4h 3h | player4 9d Jd
+player3 calls 4
+player4 checks
+flop: Ks 7c 7d
+player4 checks
+player3 checks
+turn: Ks 7c 7d 4s
+player4 checks
+player3 bets 4
+player4 folds
+player3 wins 4
+--- Hand 816 | button: player4 | bounties: player3=5, player4=5
+player3 Js Ah | player4 6h 5c
+player4 folds
+player3 wins 2
+--- Hand 817 | button: player3 | bounties: player3=5, player4=5
+player3 7d 8s | player4 9h Ks
+player3 calls 4
+player4 checks
+flop: Kd 7s Qh
+player4 checks
+player3 bets 4
+player4 folds
+player3 wins 4
+--- Hand 818 | button: player4 | bounties: player3=5, player4=5
+player3 3h Ac | player4 7h 4c
+player4 folds
+player3 wins 2
+--- Hand 819 | button: player3 | bounties: player3=5, player4=5
+player3 Ks Kh | player4 Js Th
+player3 raises to 8
+player4 folds
+player3 wins 4
+--- Hand 820 | button: player4 | bounties: player3=5, player4=5
+player3 9c 9d | player4 3c Kd
+player4 folds
+player3 wins 2
+--- Hand 821 | button: player3 | bounties: player3=5, player4=5
+player3 Ah 7d | player4 3h Kh
+player3 calls 4
+player4 checks
+flop: Tc 9c 6d
+player4 checks
+player3 checks
+turn: Tc 9c 6d Ac
+player4 checks
+player3 bets 4
+player4 folds
+player3 wins 4
+--- Hand 822 | button: player4 | bounties: player3=5, player4=5
+player3 4s Ac | player4 Jh Kd
+player4 folds
+player3 wins 2
+--- Hand 823 | button: player3 | bounties: player3=5, player4=5
+player3 Tc 7s | player4 3s Kh
+player3 calls 4
+player4 checks
+flop: 2c Td Qs
+player4 checks
+player3 bets 4
+player4 folds
+player3 wins 4
+--- Hand 824 | button: player4 | bounties: player3=5, player4=5
+player3 Th 4s | player4 5h Kd
+player4 folds
+player3 wins 2
+--- Hand 825 | button: player3 | bounties: player3=5, player4=5
+player3 4s Kd | player4 Ks Ts
+player3 calls 4
+player4 checks
+flop: Ad 9h Jh
+player4 checks
+player3 bets 4
+player4 folds
+player3 wins 4
+--- Hand 826 | button: player4 | bounties: player3=T, player4=4
+player3 8c 8d | player4 Td 8h
+player4 folds
+player3 wins 2
+--- Hand 827 | button: player3 | bounties: player3=T, player4=4
+player3 2s 4h | player4 2c 4c
+player3 folds
+player4 wins 13 (bounty!)
+--- Hand 828 | button: player4 | bounties: player3=T, player4=4
+player3 5h Jd | player4 Ac Kh
+player4 folds
+player3 wins 2
+--- Hand 829 | button: player3 | bounties: player3=T, player4=4
+player3 Kd Ad | player4 7s 3h
+player3 calls 4
+player4 checks
+flop: 5c Kc 9c
+player4 checks
+player3 bets 4
+player4 folds
+player3 wins 4
+--- Hand 830 | button: player4 | bounties: player3=T, player4=4
+player3 Js Ks | player4 Ah Ad
+player4 folds
+player3 wins 2
+--- Hand 831 | button: player3 | bounties: player3=T, player4=4
+player3 8c 7d | player4 3s Tc
+player3 calls 4
+player4 checks
+flop: Kd Kc 7c
+player4 checks
+player3 bets 5
+player4 folds
+player3 wins 4
+--- Hand 832 | button: player4 | bounties: player3=T, player4=4
+player3 9d 5d | player4 As 7d
+player4 folds
+player3 wins 2
+--- Hand 833 | button: player3 | bounties: player3=T, player4=4
+player3 5h 5d | player4 3s Tc
+player3 calls 4
+player4 checks
+flop: 4s 8h Jd
+player4 checks
+player3 bets 4
+player4 folds
+player3 wins 4
+--- Hand 834 | button: player4 | bounties: player3=T, player4=4
+player3 Qd 6s | player4 Kh 2d
+player4 folds
+player3 wins 2
+--- Hand 835 | button: player3 | bounties: player3=T, player4=4
+player3 9s 2d | player4 7h 6c
+player3 calls 4
+player4 checks
+flop: Ad 3d Jd
+player4 checks
+player3 checks
+turn: Ad 3d Jd Jc
+player4 checks
+player3 checks
+river: Ad 3d Jd Jc 8c
+player4 checks
+player3 checks
+showdown: player3 One Pair, player4 One Pair
+player3 wins 4
+--- Hand 836 | button: player4 | bounties: player3=T, player4=4
+player3 Th 2s | player4 7s 3c
+player4 folds
+player3 wins 13 (bounty!)
+--- Hand 837 | button: player3 | bounties: player3=T, player4=4
+player3 Jh 2s | player4 3s 9c
+player3 calls 4
+player4 checks
+flop: 5h 4s Qs
+player4 checks
+player3 checks
+turn: 5h 4s Qs 2c
+player4 checks
+player3 checks
+river: 5h 4s Qs 2c Td
+player4 checks
+player3 checks
+showdown: player3 One Pair, player4 High Card
+player3 wins 16 (bounty!)
+--- Hand 838 | button: player4 | bounties: player3=T, player4=4
+player3 2c 5d | player4 Th 3d
+player4 folds
+player3 wins 2
+--- Hand 839 | button: player3 | bounties: player3=T, player4=4
+player3 Ts 4h | player4 9h Ks
+player3 calls 4
+player4 checks
+flop: Js Ac 3h
+player4 checks
+player3 bets 5
+player4 folds
+player3 wins 16 (bounty!)
+--- Hand 840 | button: player4 | bounties: player3=T, player4=4
+player3 Td 5h | player4 Qd 4c
+player4 folds
+player3 wins 13 (bounty!)
+--- Hand 841 | button: player3 | bounties: player3=T, player4=4
+player3 9h 4c | player4 Kd 5s
+player3 calls 4
+player4 checks
+flop: 6d 9d 8c
+player4 checks
+player3 bets 4
+player4 folds
+player3 wins 4
+--- Hand 842 | button: player4 | bounties: player3=T, player4=4
+player3 3h Ks | player4 8c 2c
+player4 folds
+player3 wins 2
+--- Hand 843 | button: player3 | bounties: player3=T, player4=4
+player3 7h 6h | player4 Js As
+player3 calls 4
+player4 checks
+flop: 3d 4h Tc
+player4 checks
+player3 checks
+turn: 3d 4h Tc 2s
+player4 checks
+player3 checks
+river: 3d 4h Tc 2s 8d
+player4 checks
+player3 checks
+showdown: player3 High Card, player4 High Card
+player4 wins 16 (bounty!)
+--- Hand 844 | button: player4 | bounties: player3=T, player4=4
+player3 Qh 3s | player4 2c 2h
+player4 folds
+player3 wins 2
+--- Hand 845 | button: player3 | bounties: player3=T, player4=4
+player3 6s 9c | player4 Jc Qs
+player3 raises to 9
+player4 folds
+player3 wins 4
+--- Hand 846 | button: player4 | bounties: player3=T, player4=4
+player3 Jc 3d | player4 Js 8s
+player4 folds
+player3 wins 2
+--- Hand 847 | button: player3 | bounties: player3=T, player4=4
+player3 5s 6h | player4 Jh Jc
+player3 calls 4
+player4 checks
+flop: 7s 9d 6c
+player4 checks
+player3 bets 4
+player4 folds
+player3 wins 4
+--- Hand 848 | button: player4 | bounties: player3=T, player4=4
+player3 9s 6c | player4 Th 5d
+player4 folds
+player3 wins 2
+--- Hand 849 | button: player3 | bounties: player3=T, player4=4
+player3 2h 2c | player4 2s 5d
+player3 calls 4
+player4 checks
+flop: Th Jc 4c
+player4 checks
+player3 bets 5
+player4 folds
+player3 wins 16 (bounty!)
+--- Hand 850 | button: player4 | bounties: player3=T, player4=4
+player3 8d Qc | player4 Js 3c
+player4 folds
+player3 wins 2
+--- Hand 851 | button: player3 | bounties: player3=6, player4=6
+player3 3h 9c | player4 9s Jc
+player3 calls 4
+player4 checks
+flop: 9h Th Kc
+player4 checks
+player3 bets 4
+player4 folds
+player3 wins 4
+--- Hand 852 | button: player4 | bounties: player3=6, player4=6
+player3 3c 2s | player4 8s Kh
+player4 folds
+player3 wins 2
+--- Hand 853 | button: player3 | bounties: player3=6, player4=6
+player3 Jd 5s | player4 4c Ks
+player3 calls 4
+player4 checks
+flop: 2h 9d 6h
+player4 checks
+player3 bets 5
+player4 folds
+player3 wins 16 (bounty!)
+--- Hand 854 | button: player4 | bounties: player3=6, player4=6
+player3 5h 8c | player4 7s Js
+player4 folds
+player3 wins 2
+--- Hand 855 | button: player3 | bounties: player3=6, player4=6
+player3 6c 9d | player4 4h Js
+player3 raises to 8
+player4 folds
+player3 wins 16 (bounty!)
+--- Hand 856 | button: player4 | bounties: player3=6, player4=6
+player3 Ad 7d | player4 Jh Qc
+player4 folds
+player3 wins 2
+--- Hand 857 | button: player3 | bounties: player3=6, player4=6
+player3 7h 9s | player4 9d 5s
+player3 calls 4
+player4 checks
+flop: Qc Ac 4d
+player4 checks
+player3 bets 4
+player4 folds
+player3 wins 4
+--- Hand 858 | button: player4 | bounties: player3=6, player4=6
+player3 As 6d | player4 Ac Ah
+player4 folds
+player3 wins 13 (bounty!)
+--- Hand 859 | button: player3 | bounties: player3=6, player4=6
+player3 3s 5c | player4 Th Ac
+player3 folds
+player4 wins 2
+--- Hand 860 | button: player4 | bounties: player3=6, player4=6
+player3 4c 6d | player4 Kc Tc
+player4 folds
+player3 wins 13 (bounty!)
+--- Hand 861 | button: player3 | bounties: player3=6, player4=6
+player3 8d 8h | player4 9h 2h
+player3 calls 4
+player4 checks
+flop: 7s 2d 6c
+player4 checks
+player3 bets 6
+player4 folds
+player3 wins 16 (bounty!)
+--- Hand 862 | button: player4 | bounties: player3=6, player4=6
+player3 4c 4d | player4 3h 6d
+player4 folds
+player3 wins 2
+--- Hand 863 | button: player3 | bounties: player3=6, player4=6
+player3 5s Tc | player4 6d Td
+player3 calls 4
+player4 checks
+flop: 3d Jd 7h
+player4 checks
+player3 checks
+turn: 3d Jd 7h 3c
+player4 checks
+player3 checks
+river: 3d Jd 7h 3c Js
+player4 checks
+player3 checks
+showdown: player3 Two Pair, player4 Two Pair
+split pot
+--- Hand 864 | button: player4 | bounties: player3=6, player4=6
+player3 Qh 6c | player4 Td 7h
+player4 folds
+player3 wins 13 (bounty!)
+--- Hand 865 | button: player3 | bounties: player3=6, player4=6
+player3 3d 2c | player4 Td 5d
+player3 folds
+player4 wins 2
+--- Hand 866 | button: player4 | bounties: player3=6, player4=6
+player3 Ts 7h | player4 Kd 5c
+player4 folds
+player3 wins 2
+--- Hand 867 | button: player3 | bounties: player3=6, player4=6
+player3 2s Jh | player4 9s 3c
+player3 calls 4
+player4 checks
+flop: 9h 5c As
+player4 checks
+player3 bets 4
+player4 folds
+player3 wins 4
+--- Hand 868 | button: player4 | bounties: player3=6, player4=6
+player3 9c Jd | player4 8d Ts
+player4 folds
+player3 wins 2
+--- Hand 869 | button: player3 | bounties: player3=6, player4=6
+player3 5c Jh | player4 Ah 8h
+player3 calls 4
+player4 checks
+flop: Qd As 7h
+player4 checks
+player3 checks
+turn: Qd As 7h Ks
+player4 checks
+player3 checks
+river: Qd As 7h Ks 8c
+player4 checks
+player3 checks
+showdown: player3 High Card, player4 Two Pair
+player4 wins 4
+--- Hand 870 | button: player4 | bounties: player3=6, player4=6
+player3 7d Ts | player4 Tc 9d
+player4 folds
+player3 wins 2
+--- Hand 871 | button: player3 | bounties: player3=6, player4=6
+player3 Ah Th | player4 5h Ad
+player3 calls 4
+player4 checks
+flop: 7s Ks 8d
+player4 checks
+player3 bets 5
+player4 folds
+player3 wins 4
+--- Hand 872 | button: player4 | bounties: player3=6, player4=6
+player3 5s Td | player4 7s 8s
+player4 folds
+player3 wins 2
+--- Hand 873 | button: player3 | bounties: player3=6, player4=6
+player3 7h Js | player4 9s Ts
+player3 calls 4
+player4 checks
+flop: 7d 5c Kh
+player4 checks
+player3 bets 4
+player4 folds
+player3 wins 4
+--- Hand 874 | button: player4 | bounties: player3=6, player4=6
+player3 Kc As | player4 7d 8d
+player4 folds
+player3 wins 2
+--- Hand 875 | button: player3 | bounties: player3=6, player4=6
+player3 6h 4s | player4 Js Td
+player3 calls 4
+player4 checks
+flop: 2h 2d 3h
+player4 checks
+player3 checks
+turn: 2h 2d 3h Jh
+player4 checks
+player3 checks
+river: 2h 2d 3h Jh 4h
+player4 checks
+player3 bets 4
+player4 folds
+player3 wins 16 (bounty!)
+--- Hand 876 | button: player4 | bounties: player3=K, player4=6
+player3 Jh 6d | player4 9c Jc
+player4 folds
+player3 wins 2
+--- Hand 877 | button: player3 | bounties: player3=K, player4=6
+player3 Qh Kh | player4 2c Jc
+player3 calls 4
+player4 checks
+flop: 3c 5h 4c
+player4 checks
+player3 checks
+turn: 3c 5h 4c 7s
+player4 checks
+player3 checks
+river: 3c 5h 4c 7s 7d
+player4 checks
+player3 checks
+showdown: player3 One Pair, player4 One Pair
+player3 wins 16 (bounty!)
+--- Hand 878 | button: player4 | bounties: player3=K, player4=6
+player3 6s 9h | player4 6h 4s
+player4 folds
+player3 wins 2
+--- Hand 879 | button: player3 | bounties: player3=K, player4=6
+player3 Kd Js | player4 6d 6h
+player3 calls 4
+player4 checks
+flop: Qh Ac 5d
+player4 checks
+player3 bets 4
+player4 folds
+player3 wins 16 (bounty!)
+--- Hand 880 | button: player4 | bounties: player3=K, player4=6
+player3 Jd 9h | player4 Jc Kd
+player4 folds
+player3 wins 2
+--- Hand 881 | button: player3 | bounties: player3=K, player4=6
+player3 7d Ks | player4 8h Ad
+player3 raises to 9
+player4 folds
+player3 wins 16 (bounty!)
+--- Hand 882 | button: player4 | bounties: player3=K, player4=6
+player3 Qd 7h | player4 5s Jd
+player4 folds
+player3 wins 2
+--- Hand 883 | button: player3 | bounties: player3=K, player4=6
+player3 9c Ts | player4 3s As
+player3 calls 4
+player4 checks
+flop: Kh Jd Th
+player4 checks
+player3 bets 4
+player4 folds
+player3 wins 16 (bounty!)
+--- Hand 884 | button: player4 | bounties: player3=K, player4=6
+player3 4h 8d | player4 4c 7d
+player4 folds
+player3 wins 2
+--- Hand 885 | button: player3 | bounties: player3=K, player4=6
+player3 4h Jd | player4 4d Jh
+player3 raises to 8
+player4 folds
+player3 wins 4
+--- Hand 886 | button: player4 | bounties: player3=K, player4=6
+player3 Qc 9h | player4 6d Tc
+player4 folds
+player3 wins 2
+--- Hand 887 | button: player3 | bounties: player3=K, player4=6
+player3 6s 4h | player4 5h Ts
+player3 calls 4
+player4 checks
+flop: 7s 8s 4c
+player4 checks
+player3 bets 4
+player4 folds
+player3 wins 4
+--- Hand 888 | button: player4 | bounties: player3=K, player4=6
+player3 8h As | player4 3c 2d
+player4 folds
+player3 wins 2
+--- Hand 889 | button: player3 | bounties: player3=K, player4=6
+player3 4c 7c | player4 6c 3d
+player3 calls 4
+player4 checks
+flop: 8s 9s Jd
+player4 checks
+player3 checks
+turn: 8s 9s Jd Ac
+player4 checks
+player3 bets 5
+player4 folds
+player3 wins 4
+--- Hand 890 | button: player4 | bounties: player3=K, player4=6
+player3 9d Ts | player4 2s Kd
+player4 folds
+player3 wins 2
+--- Hand 891 | button: player3 | bounties: player3=K, player4=6
+player3 Qc 5d | player4 4h 4s
+player3 calls 4
+player4 checks
+flop: 5h 2d 8c
+player4 checks
+player3 bets 4
+player4 folds
+player3 wins 4
+--- Hand 892 | button: player4 | bounties: player3=K, player4=6
+player3 9c 4c | player4 Jh Qs
+player4 folds
+player3 wins 2
+--- Hand 893 | button: player3 | bounties: player3=K, player4=6
+player3 2c Kd | player4 5d 4h
+player3 calls 4
+player4 checks
+flop: Qc Th 4c
+player4 checks
+player3 checks
+turn: Qc Th 4c 5s
+player4 checks
+player3 checks
+river: Qc Th 4c 5s 9h
+player4 checks
+player3 checks
+showdown: player3 High Card, player4 Two Pair
+player4 wins 4
+--- Hand 894 | button: player4 | bounties: player3=K, player4=6
+player3 As Ad | player4 6c 3d
+player4 folds
+player3 wins 2
+--- Hand 895 | button: player3 | bounties: player3=K, player4=6
+player3 8h Ad | player4 5c 6s
+player3 calls 4
+player4 checks
+flop: 7d 4h 3s
+player4 checks
+player3 checks
+turn: 7d 4h 3s Jc
+player4 checks
+player3 checks
+river: 7d 4h 3s Jc 3h
+player4 checks
+player3 checks
+showdown: player3 One Pair, player4 Straight
+player4 wins 16 (bounty!)
+--- Hand 896 | button: player4 | bounties: player3=K, player4=6
+player3 9d Ks | player4 3c Kc
+player4 folds
+player3 wins 13 (bounty!)
+--- Hand 897 | button: player3 | bounties: player3=K, player4=6
+player3 2s 8c | player4 4s 2c
+player3 calls 4
+player4 checks
+flop: Js Td 4c
+player4 checks
+player3 checks
+turn: Js Td 4c 3d
+player4 checks
+player3 bets 4
+player4 folds
+player3 wins 4
+--- Hand 898 | button: player4 | bounties: player3=K, player4=6
+player3 4s 7s | player4 8d 5s
+player4 folds
+player3 wins 2
+--- Hand 899 | button: player3 | bounties: player3=K, player4=6
+player3 4s As | player4 3c Qd
+player3 raises to 9
+player4 folds
+player3 wins 4
+--- Hand 900 | button: player4 | bounties: player3=K, player4=6
+player3 6h Ks | player4 6c 3d
+player4 folds
+player3 wins 13 (bounty!)
+--- Hand 901 | button: player3 | bounties: player3=5, player4=7
+player3 9c 3h | player4 2h As
+player3 calls 4
+player4 checks
+flop: 7d Tc Qh
+player4 checks
+player3 bets 5
+player4 folds
+player3 wins 4
+--- Hand 902 | button: player4 | bounties: player3=5, player4=7
+player3 9c Ac | player4 4h 2s
+player4 folds
+player3 wins 2
+--- Hand 903 | button: player3 | bounties: player3=5, player4=7
+player3 3d Th | player4 2c Js
+player3 calls 4
+player4 checks
+flop: Ac 7c 5d
+player4 checks
+player3 checks
+turn: Ac 7c 5d 9h
+player4 checks
+player3 checks
+river: Ac 7c 5d 9h 5h
+player4 checks
+player3 bets 4
+player4 folds
+player3 wins 16 (bounty!)
+--- Hand 904 | button: player4 | bounties: player3=5, player4=7
+player3 6h 5s | player4 Kh 3d
+player4 folds
+player3 wins 13 (bounty!)
+--- Hand 905 | button: player3 | bounties: player3=5, player4=7
+player3 8s 3c | player4 5c Ks
+player3 calls 4
+player4 checks
+flop: 6c 2s Js
+player4 checks
+player3 checks
+turn: 6c 2s Js Th
+player4 checks
+player3 checks
+river: 6c 2s Js Th Jc
+player4 checks
+player3 checks
+showdown: player3 One Pair, player4 One Pair
+player4 wins 4
+--- Hand 906 | button: player4 | bounties: player3=5, player4=7
+player3 9s 3h | player4 Qh 2s
+player4 folds
+player3 wins 2
+--- Hand 907 | button: player3 | bounties: player3=5, player4=7
+player3 2h 9s | player4 3s Jd
+player3 calls 4
+player4 checks
+flop: Qd 5d 7h
+player4 checks
+player3 checks
+turn: Qd 5d 7h 7s
+player4 checks
+player3 checks
+river: Qd 5d 7h 7s Ac
+player4 checks
+player3 checks
+showdown: player3 One Pair, player4 One Pair
+player4 wins 16 (bounty!)
+--- Hand 908 | button: player4 | bounties: player3=5, player4=7
+player3 6h 7s | player4 As Ks
+player4 folds
+player3 wins 2
+--- Hand 909 | button: player3 | bounties: player3=5, player4=7
+player3 As Qh | player4 6d 9d
+player3 calls 4
+player4 checks
+flop: Jd Qd 9s
+player4 checks
+player3 bets 5
+player4 folds
+player3 wins 4
+--- Hand 910 | button: player4 | bounties: player3=5, player4=7
+player3 2d 7s | player4 8h 6d
+player4 folds
+player3 wins 2
+--- Hand 911 | button: player3 | bounties: player3=5, player4=7
+player3 8d 2c | player4 6c Jh
+player3 calls 4
+player4 checks
+flop: Js 8s 8c
+player4 checks
+player3 bets 8
+player4 folds
+player3 wins 4
+--- Hand 912 | button: player4 | bounties: player3=5, player4=7
+player3 3c Qh | player4 3h 4d
+player4 folds
+player3 wins 2
+--- Hand 913 | button: player3 | bounties: player3=5, player4=7
+player3 Ad 7d | player4 Qs 4c
+player3 calls 4
+player4 checks
+flop: 7c 8c 4d
+player4 checks
+player3 bets 4
+player4 folds
+player3 wins 4
+--- Hand 914 | button: player4 | bounties: player3=5, player4=7
+player3 8c Ts | player4 Tc 3d
+player4 folds
+player3 wins 2
+--- Hand 915 | button: player3 | bounties: player3=5, player4=7
+player3 8h Jd | player4 Qs 5h
+player3 calls 4
+player4 checks
+flop: Qd Td 9s
+player4 checks
+player3 bets 8
+player4 folds
+player3 wins 4
+--- Hand 916 | button: player4 | bounties: player3=5, player4=7
+player3 As Kd | player4 Qc 4d
+player4 folds
+player3 wins 2
+--- Hand 917 | button: player3 | bounties: player3=5, player4=7
+player3 Jd Jc | player4 4c Qh
+player3 raises to 9
+player4 folds
+player3 wins 4
+--- Hand 918 | button: player4 | bounties: player3=5, player4=7
+player3 5h 5s | player4 Qh Ac
+player4 folds
+player3 wins 13 (bounty!)
+--- Hand 919 | button: player3 | bounties: player3=5, player4=7
+player3 3c Ac | player4 2s 2d
+player3 raises to 9
+player4 folds
+player3 wins 4
+--- Hand 920 | button: player4 | bounties: player3=5, player4=7
+player3 Jc Tc | player4 8h Ks
+player4 folds
+player3 wins 2
+--- Hand 921 | button: player3 | bounties: player3=5, player4=7
+player3 Qh Ks | player4 2h Jd
+player3 calls 4
+player4 checks
+flop: 5h Ah 8d
+player4 checks
+player3 bets 4
+player4 folds
+player3 wins 16 (bounty!)
+--- Hand 922 | button: player4 | bounties: player3=5, player4=7
+player3 Qh Tc | player4 9s Kd
+player4 folds
+player3 wins 2
+--- Hand 923 | button: player3 | bounties: player3=5, player4=7
+player3 Qs 6d | player4 5c Ah
+player3 raises to 9
+player4 folds
+player3 wins 4
+--- Hand 924 | button: player4 | bounties: player3=5, player4=7
+player3 7d Ts | player4 4s 9s
+player4 folds
+player3 wins 2
+--- Hand 925 | button: player3 | bounties: player3=5, player4=7
+player3 8h Kd | player4 5d 3c
+player3 calls 4
+player4 checks
+flop: 4s Ts 4d
+player4 checks
+player3 checks
+turn: 4s Ts 4d 7d
+player4 checks
+player3 checks
+river: 4s Ts 4d 7d Jc
+player4 checks
+player3 bets 5
+player4 folds
+player3 wins 4
+--- Hand 926 | button: player4 | bounties: player3=Q, player4=3
+player3 9d Kd | player4 Td 4h
+player4 folds
+player3 wins 2
+--- Hand 927 | button: player3 | bounties: player3=Q, player4=3
+player3 2c 3s | player4 7c 5h
+player3 folds
+player4 wins 2
+--- Hand 928 | button: player4 | bounties: player3=Q, player4=3
+player3 8s Qs | player4 Qd Jc
+player4 folds
+player3 wins 13 (bounty!)
+--- Hand 929 | button: player3 | bounties: player3=Q, player4=3
+player3 8c Ah | player4 4c Jc
+player3 calls 4
+player4 checks
+flop: 8h Js 9h
+player4 checks
+player3 bets 4
+player4 folds
+player3 wins 4
+--- Hand 930 | button: player4 | bounties: player3=Q, player4=3
+player3 Qh 4c | player4 Tc 6h
+player4 folds
+player3 wins 13 (bounty!)
+--- Hand 931 | button: player3 | bounties: player3=Q, player4=3
+player3 3h 2d | player4 Jc Ah
+player3 raises to 9
+player4 folds
+player3 wins 4
+--- Hand 932 | button: player4 | bounties: player3=Q, player4=3
+player3 4s Qs | player4 8d 9h
+player4 folds
+player3 wins 13 (bounty!)
+--- Hand 933 | button: player3 | bounties: player3=Q, player4=3
+player3 Ts Kd | player4 6d 4h
+player3 calls 4
+player4 checks
+flop: Kh 8h 6s
+player4 checks
+player3 bets 4
+player4 folds
+player3 wins 4
+--- Hand 934 | button: player4 | bounties: player3=Q, player4=3
+player3 6d Td | player4 6s 9s
+player4 folds
+player3 wins 2
+--- Hand 935 | button: player3 | bounties: player3=Q, player4=3
+player3 9s 8c | player4 Ts As
+player3 calls 4
+player4 checks
+flop: 6c 3h 2d
+player4 checks
+player3 checks
+turn: 6c 3h 2d 6h
+player4 checks
+player3 checks
+river: 6c 3h 2d 6h 7s
+player4 checks
+player3 bets 4
+player4 folds
+player3 wins 4
+--- Hand 936 | button: player4 | bounties: player3=Q, player4=3
+player3 2s 7d | player4 Js 9h
+player4 folds
+player3 wins 2
+--- Hand 937 | button: player3 | bounties: player3=Q, player4=3
+player3 5h 2d | player4 Qc 7c
+player3 raises to 9
+player4 folds
+player3 wins 4
+--- Hand 938 | button: player4 | bounties: player3=Q, player4=3
+player3 Th 4s | player4 8h 8s
+player4 folds
+player3 wins 2
+--- Hand 939 | button: player3 | bounties: player3=Q, player4=3
+player3 9s Qc | player4 7c 3s
+player3 calls 4
+player4 checks
+flop: Td Ah Qd
+player4 checks
+player3 bets 5
+player4 folds
+player3 wins 16 (bounty!)
+--- Hand 940 | button: player4 | bounties: player3=Q, player4=3
+player3 5h 9s | player4 Qc 7d
+player4 folds
+player3 wins 2
+--- Hand 941 | button: player3 | bounties: player3=Q, player4=3
+player3 6s Ad | player4 4s 5c
+player3 calls 4
+player4 checks
+flop: 9d Ah 4c
+player4 checks
+player3 bets 4
+player4 folds
+player3 wins 4
+--- Hand 942 | button: player4 | bounties: player3=Q, player4=3
+player3 9c 4h | player4 Kh Kc
+player4 folds
+player3 wins 2
+--- Hand 943 | button: player3 | bounties: player3=Q, player4=3
+player3 2h 6d | player4 Jh 6c
+player3 folds
+player4 wins 2
+--- Hand 944 | button: player4 | bounties: player3=Q, player4=3
+player3 Ts 7s | player4 Td 6s
+player4 folds
+player3 wins 2
+--- Hand 945 | button: player3 | bounties: player3=Q, player4=3
+player3 2h 6c | player4 4d 2d
+player3 folds
+player4 wins 2
+--- Hand 946 | button: player4 | bounties: player3=Q, player4=3
+player3 3c 9s | player4 6c 8d
+player4 folds
+player3 wins 2
+--- Hand 947 | button: player3 | bounties: player3=Q, player4=3
+player3 Jd Ad | player4 4s 6d
+player3 calls 4
+player4 checks
+flop: 3d Qd Ac
+player4 checks
+player3 bets 6
+player4 folds
+player3 wins 16 (bounty!)
+--- Hand 948 | button: player4 | bounties: player3=Q, player4=3
+player3 Qs 5s | player4 Ad 6h
+player4 folds
+player3 wins 13 (bounty!)
+--- Hand 949 | button: player3 | bounties: player3=Q, player4=3
+player3 Th As | player4 Kd 7h
+player3 raises to 8
+player4 folds
+player3 wins 4
+--- Hand 950 | button: player4 | bounties: player3=Q, player4=3
+player3 7s Td | player4 2h Ts
+player4 folds
+player3 wins 2
+--- Hand 951 | button: player3 | bounties: player3=2, player4=8
+player3 8s Qd | player4 Jc Qh
+player3 calls 4
+player4 checks
+flop: 4d Kh 2s
+player4 checks
+player3 bets 4
+player4 folds
+player3 wins 16 (bounty!)
+--- Hand 952 | button: player4 | bounties: player3=2, player4=8
+player3 9d 3c | player4 Ac Qh
+player4 folds
+player3 wins 2
+--- Hand 953 | button: player3 | bounties: player3=2, player4=8
+player3 9d 2h | player4 Qd 7c
+player3 calls 4
+player4 checks
+flop: 5d 3c 6h
+player4 checks
+player3 checks
+turn: 5d 3c 6h Th
+player4 checks
+player3 bets 5
+player4 folds
+player3 wins 16 (bounty!)
+--- Hand 954 | button: player4 | bounties: player3=2, player4=8
+player3 3h 4s | player4 7d Ts
+player4 folds
+player3 wins 2
+--- Hand 955 | button: player3 | bounties: player3=2, player4=8
+player3 Jc 6c | player4 5d 2c
+player3 calls 4
+player4 checks
+flop: 2s Qh 7c
+player4 checks
+player3 bets 4
+player4 folds
+player3 wins 16 (bounty!)
+--- Hand 956 | button: player4 | bounties: player3=2, player4=8
+player3 2d Ts | player4 Js Jh
+player4 folds
+player3 wins 13 (bounty!)
+--- Hand 957 | button: player3 | bounties: player3=2, player4=8
+player3 Ad 6d | player4 2h 2d
+player3 calls 4
+player4 checks
+flop: 2s 4d Jd
+player4 checks
+player3 bets 5
+player4 folds
+player3 wins 16 (bounty!)
+--- Hand 958 | button: player4 | bounties: player3=2, player4=8
+player3 Td As | player4 4h 8c
+player4 folds
+player3 wins 2
+--- Hand 959 | button: player3 | bounties: player3=2, player4=8
+player3 6c 6d | player4 8h Js
+player3 calls 4
+player4 checks
+flop: 5d As 2h
+player4 checks
+player3 bets 4
+player4 folds
+player3 wins 16 (bounty!)
+--- Hand 960 | button: player4 | bounties: player3=2, player4=8
+player3 9d Ad | player4 Jh 5d
+player4 folds
+player3 wins 2
+--- Hand 961 | button: player3 | bounties: player3=2, player4=8
+player3 6c 9d | player4 2c Jc
+player3 calls 4
+player4 checks
+flop: 6h 2s 3s
+player4 checks
+player3 bets 5
+player4 folds
+player3 wins 16 (bounty!)
+--- Hand 962 | button: player4 | bounties: player3=2, player4=8
+player3 5s Ts | player4 3s 6h
+player4 folds
+player3 wins 2
+--- Hand 963 | button: player3 | bounties: player3=2, player4=8
+player3 2s 7s | player4 3d 8d
+player3 calls 4
+player4 checks
+flop: 4c 8s 6h
+player4 checks
+player3 checks
+turn: 4c 8s 6h 4h
+player4 checks
+player3 checks
+river: 4c 8s 6h 4h 2h
+player4 checks
+player3 bets 4
+player4 folds
+player3 wins 16 (bounty!)
+--- Hand 964 | button: player4 | bounties: player3=2, player4=8
+player3 8d 6c | player4 Qh As
+player4 folds
+player3 wins 2
+--- Hand 965 | button: player3 | bounties: player3=2, player4=8
+player3 7d 2d | player4 Th 9h
+player3 calls 4
+player4 checks
+flop: 3h 6d Qd
+player4 checks
+player3 checks
+turn: 3h 6d Qd 4s
+player4 checks
+player3 bets 5
+player4 folds
+player3 wins 16 (bounty!)
+--- Hand 966 | button: player4 | bounties: player3=2, player4=8
+player3 Th Qc | player4 Ks Td
+player4 folds
+player3 wins 2
+--- Hand 967 | button: player3 | bounties: player3=2, player4=8
+player3 6s Th | player4 Jd 7c
+player3 calls 4
+player4 checks
+flop: Qh 2h 5d
+player4 checks
+player3 checks
+turn: Qh 2h 5d 7h
+player4 checks
+player3 bets 5
+player4 folds
+player3 wins 16 (bounty!)
+--- Hand 968 | button: player4 | bounties: player3=2, player4=8
+player3 8c 8h | player4 6s 5s
+player4 folds
+player3 wins 2
+--- Hand 969 | button: player3 | bounties: player3=2, player4=8
+player3 9c 2c | player4 3c Qc
+player3 calls 4
+player4 checks
+flop: Qs Kc Ts
+player4 checks
+player3 bets 5
+player4 folds
+player3 wins 16 (bounty!)
+--- Hand 970 | button: player4 | bounties: player3=2, player4=8
+player3 3s 8c | player4 4s 8d
+player4 folds
+player3 wins 2
+--- Hand 971 | button: player3 | bounties: player3=2, player4=8
+player3 8c 8d | player4 Jc 9h
+player3 calls 4
+player4 checks
+flop: Jd 2s 2c
+player4 checks
+player3 bets 5
+player4 folds
+player3 wins 16 (bounty!)
+--- Hand 972 | button: player4 | bounties: player3=2, player4=8
+player3 Kh Ac | player4 Td 9d
+player4 folds
+player3 wins 2
+--- Hand 973 | button: player3 | bounties: player3=2, player4=8
+player3 2s Kh | player4 3h 6s
+player3 calls 4
+player4 checks
+flop: 9h 5c Ad
+player4 checks
+player3 bets 5
+player4 folds
+player3 wins 16 (bounty!)
+--- Hand 974 | button: player4 | bounties: player3=2, player4=8
+player3 2s 6d | player4 4h Qc
+player4 folds
+player3 wins 13 (bounty!)
+--- Hand 975 | button: player3 | bounties: player3=2, player4=8
+player3 6h 4c | player4 Jc 8s
+player3 calls 4
+player4 checks
+flop: Kc Qh Kd
+player4 checks
+player3 checks
+turn: Kc Qh Kd As
+player4 checks
+player3 checks
+river: Kc Qh Kd As 3d
+player4 checks
+player3 checks
+showdown: player3 One Pair, player4 One Pair
+player4 wins 16 (bounty!)
+--- Hand 976 | button: player4 | bounties: player3=7, player4=7
+player3 8d 9s | player4 6c Qc
+player4 folds
+player3 wins 2
+--- Hand 977 | button: player3 | bounties: player3=7, player4=7
+player3 2s 5h | player4 6s 6c
+player3 folds
+player4 wins 2
+--- Hand 978 | button: player4 | bounties: player3=7, player4=7
+player3 Qs 3h | player4 Qd 8s
+player4 folds
+player3 wins 2
+--- Hand 979 | button: player3 | bounties: player3=7, player4=7
+player3 9h 9c | player4 Tc 4h
+player3 calls 4
+player4 checks
+flop: 9s Kh 2h
+player4 checks
+player3 bets 8
+player4 folds
+player3 wins 4
+--- Hand 980 | button: player4 | bounties: player3=7, player4=7
+player3 3c 5d | player4 Ah Th
+player4 folds
+player3 wins 2
+--- Hand 981 | button: player3 | bounties: player3=7, player4=7
+player3 5h Kh | player4 3d Jc
+player3 raises to 8
+player4 folds
+player3 wins 4
+--- Hand 982 | button: player4 | bounties: player3=7, player4=7
+player3 7d 2s | player4 Ac Kc
+player4 folds
+player3 wins 13 (bounty!)
+--- Hand 983 | button: player3 | bounties: player3=7, player4=7
+player3 Qs 4s | player4 8d 3h
+player3 calls 4
+player4 checks
+flop: 4d 9d 6c
+player4 checks
+player3 bets 4
+player4 folds
+player3 wins 4
+--- Hand 984 | button: player4 | bounties: player3=7, player4=7
+player3 7h 9h | player4 6c Jc
+player4 folds
+player3 wins 13 (bounty!)
+--- Hand 985 | button: player3 | bounties: player3=7, player4=7
+player3 Qh 8s | player4 3d 6c
+player3 calls 4
+player4 checks
+flop: Jh Td 6h
+player4 checks
+player3 bets 5
+player4 folds
+player3 wins 4
+--- Hand 986 | button: player4 | bounties: player3=7, player4=7
+player3 5d Kd | player4 Ad Kh
+player4 folds
+player3 wins 2
+--- Hand 987 | button: player3 | bounties: player3=7, player4=7
+player3 4c Jc | player4 6h 4h
+player3 calls 4
+player4 checks
+flop: 8c 3s Ac
+player4 checks
+player3 bets 4
+player4 folds
+player3 wins 4
+--- Hand 988 | button: player4 | bounties: player3=7, player4=7
+player3 5s 5d | player4 7c 3c
+player4 folds
+player3 wins 2
+--- Hand 989 | button: player3 | bounties: player3=7, player4=7
+player3 4c 7c | player4 2d 6c
+player3 calls 4
+player4 checks
+flop: Ks 9s Qh
+player4 checks
+player3 checks
+turn: Ks 9s Qh Jc
+player4 checks
+player3 bets 5
+player4 folds
+player3 wins 16 (bounty!)
+--- Hand 990 | button: player4 | bounties: player3=7, player4=7
+player3 Ah 2h | player4 Jh 9h
+player4 folds
+player3 wins 2
+--- Hand 991 | button: player3 | bounties: player3=7, player4=7
+player3 Jd 9s | player4 5s 3d
+player3 calls 4
+player4 checks
+flop: Qs Jh Qh
+player4 checks
+player3 bets 5
+player4 folds
+player3 wins 4
+--- Hand 992 | button: player4 | bounties: player3=7, player4=7
+player3 Jh Ad | player4 2s 5c
+player4 folds
+player3 wins 2
+--- Hand 993 | button: player3 | bounties: player3=7, player4=7
+player3 Ts As | player4 9d 2d
+player3 calls 4
+player4 checks
+flop: Js Qh 6d
+player4 checks
+player3 bets 4
+player4 folds
+player3 wins 4
+--- Hand 994 | button: player4 | bounties: player3=7, player4=7
+player3 Qs 6h | player4 4h 5c
+player4 folds
+player3 wins 2
+--- Hand 995 | button: player3 | bounties: player3=7, player4=7
+player3 Jd 3s | player4 8d 7h
+player3 calls 4
+player4 checks
+flop: 7s Ac 9s
+player4 checks
+player3 checks
+turn: 7s Ac 9s Ts
+player4 checks
+player3 checks
+river: 7s Ac 9s Ts Tc
+player4 checks
+player3 checks
+showdown: player3 One Pair, player4 Two Pair
+player4 wins 16 (bounty!)
+--- Hand 996 | button: player4 | bounties: player3=7, player4=7
+player3 4c 6s | player4 Tc 5s
+player4 folds
+player3 wins 2
+--- Hand 997 | button: player3 | bounties: player3=7, player4=7
+player3 8s 6c | player4 7h Ks
+player3 calls 4
+player4 checks
+flop: 9d 2s 4h
+player4 checks
+player3 bets 4
+player4 folds
+player3 wins 4
+--- Hand 998 | button: player4 | bounties: player3=7, player4=7
+player3 4c 6h | player4 6s 7d
+player4 folds
+player3 wins 2
+--- Hand 999 | button: player3 | bounties: player3=7, player4=7
+player3 3h 6s | player4 Ks Ts
+player3 calls 4
+player4 checks
+flop: 2c Jd 7d
+player4 checks
+player3 checks
+turn: 2c Jd 7d 9h
+player4 checks
+player3 checks
+river: 2c Jd 7d 9h Ah
+player4 checks
+player3 checks
+showdown: player3 High Card, player4 High Card
+player4 wins 16 (bounty!)
+--- Hand 1000 | button: player4 | bounties: player3=7, player4=7
+player3 7c 3s | player4 4h 6c
+player4 folds
+player3 wins 13 (bounty!)
+
