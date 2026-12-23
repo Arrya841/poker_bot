@@ -1,330 +1,212 @@
-"""
-FinDECK PokerBots - player.py
+"""Range-aware PokerBot.
 
-Strategy in one paragraph
--------------------------
-Every decision starts from EQUITY (win chance vs a random hand, Monte Carlo).
-When the opponent bets, equity is DISCOUNTED because bettors hold better than
-random hands. A call is made only if its expected value beats folding, and that
-EV includes the BOUNTY (1.5x + 10 when a bounty hits, ours or theirs).
-With strong hands we bet for value with real sizes. With weak hands, when the
-opponent shows weakness (checks or bets small), we sometimes BLUFF, more often
-if they fold a lot and less often if they do not. Everything is wrapped in a
-safety net so the bot never crashes, never returns an illegal action, and
-never runs out of time.
-"""
+Idea: equity against a random hand overrates us once the opponent has put
+chips in. So every possible opponent holding gets a weight based on what the
+opponent did this hand (hands too weak for that action are down-weighted), and
+equity is measured by Monte Carlo against that weighted range. Then:
 
+    call  if equity > cost / (pot + cost + bounty_extra) + margin
+    raise / bet if equity clears a threshold, sized as a fraction of the pot
+    bluff a little, scaled by how often this opponent folds
+
+The numbers in PARAMS were tuned by simulated matches against the bots in compete/.
+"""
 import random
-import time
+from itertools import combinations
 
-from engine import Bot, Fold, Check, Call, Raise, estimate_equity
+from engine import Bot, Fold, Check, Call, Raise, evaluate
 
-# ----------------------------------------------------------------------------
-# Tunable parameters (kept together so they are easy to test and explain)
-# ----------------------------------------------------------------------------
-DISCOUNT_PER_POT = 0.12     # equity lost per 1.0 of (bet / pot) when facing a bet
-DISCOUNT_CAP = 1.5          # bet/pot ratio beyond which the discount stops growing
+RANKS = "23456789TJQKA"
+DECK = [r + s for r in RANKS for s in "shdc"]
 
-OPEN_RAISE_EQ = 0.60        # pre-flop: raise to 3 big blinds with at least this equity
-PREFLOP_RERAISE_EQ = 0.74   # pre-flop: re-raise a raise with at least this adjusted equity
-POSTFLOP_RERAISE_EQ = 0.78  # post-flop: raise a bet with at least this adjusted equity
-BOUNTY_BUMP = 0.04          # when our bounty has hit, value-bet this much earlier
+# Preflop all-in equity (x1000) of each starting hand against a random hand.
+PREFLOP = {'22':503,'32s':361,'32o':323,'33':538,'42s':368,'42o':332,'43s':386,'43o':349,'44':571,'52s':377,'52o':344,'53s':397,'53o':364,'54s':415,'54o':380,'55':603,'62s':376,'62o':341,'63s':396,'63o':361,'64s':415,'64o':379,'65s':429,'65o':399,'66':633,'72s':383,'72o':345,'73s':400,'73o':365,'74s':418,'74o':386,'75s':434,'75o':403,'76s':456,'76o':422,'77':663,'82s':404,'82o':367,'83s':408,'83o':375,'84s':427,'84o':394,'85s':445,'85o':412,'86s':463,'86o':432,'87s':481,'87o':449,'88':693,'92s':426,'92o':391,'93s':431,'93o':402,'94s':440,'94o':407,'95s':457,'95o':427,'96s':475,'96o':447,'97s':491,'97o':464,'98s':508,'98o':479,'99':719,'T2s':447,'T2o':419,'T3s':456,'T3o':426,'T4s':466,'T4o':436,'T5s':473,'T5o':441,'T6s':489,'T6o':460,'T7s':506,'T7o':479,'T8s':523,'T8o':497,'T9s':539,'T9o':514,'TT':751,'J2s':472,'J2o':444,'J3s':482,'J3o':452,'J4s':491,'J4o':460,'J5s':500,'J5o':473,'J6s':507,'J6o':477,'J7s':523,'J7o':497,'J8s':539,'J8o':515,'J9s':556,'J9o':534,'JTs':576,'JTo':553,'JJ':775,'Q2s':501,'Q2o':473,'Q3s':512,'Q3o':482,'Q4s':518,'Q4o':492,'Q5s':528,'Q5o':500,'Q6s':537,'Q6o':509,'Q7s':543,'Q7o':518,'Q8s':561,'Q8o':537,'Q9s':578,'Q9o':555,'QTs':595,'QTo':571,'QJs':603,'QJo':581,'QQ':800,'K2s':534,'K2o':507,'K3s':540,'K3o':512,'K4s':548,'K4o':520,'K5s':558,'K5o':533,'K6s':567,'K6o':542,'K7s':575,'K7o':552,'K8s':584,'K8o':562,'K9s':601,'K9o':579,'KTs':617,'KTo':598,'KJs':627,'KJo':606,'KQs':635,'KQo':616,'KK':825,'A2s':574,'A2o':550,'A3s':583,'A3o':560,'A4s':591,'A4o':566,'A5s':598,'A5o':577,'A6s':599,'A6o':576,'A7s':610,'A7o':588,'A8s':620,'A8o':599,'A9s':630,'A9o':606,'ATs':646,'ATo':626,'AJs':655,'AJo':636,'AQs':661,'AQo':645,'AKs':671,'AKo':654,'AA':851}
 
-BLUFF_BASE = 0.12           # base bluff frequency
-BLUFF_MAX_EQ = 0.35         # only bluff with hands weaker than this
-BLUFF_SMALL_BET = 0.35      # an opponent bet/pot ratio below this counts as "small"
-BLUFF_MAX_STACK_FRAC = 0.5  # never risk more than this share of our remaining stack
-BLUFF_MIN_SAMPLE = 20       # raises needed before we trust the opponent's fold rate
+PARAMS = {
+    "pre_raise": 0.63,
+    "pre_call": 0.3,
+    "pre_value": 0.58,
+    "post_raise": 0.54,
+    "post_call": 0.35,
+    "reraise": 0.15,
+    "bluff_keep": 0.15,
+    "check_cut": 0.8,
+    "check_keep": 0.6,
+    "value": 0.6,
+    "big": 0.82,
+    "size_value": 0.85,
+    "size_big": 1.0,
+    "size_raise": 0.9,
+    "size_bluff": 0.7,
+    "bluff": 0.15,
+    "bluff_raise": 0.06,
+    "bluff_floor": 0.25,
+    "bounty_boost": 0.04,
+    "pre_margin": -0.04,
+    "margin": 0.08,
+    "stack_margin": 0.04,
+    "raise": 0.72
+}
+
+
+def hand_key(cards):
+    a, b = sorted(cards, key=lambda c: RANKS.index(c[0]), reverse=True)
+    if a[0] == b[0]:
+        return a[0] + b[0]
+    return a[0] + b[0] + ("s" if a[1] == b[1] else "o")
+
+
+def _preflop_percentiles():
+    """Share of starting-hand combos that are weaker than each hand."""
+    combos = [hand_key(c) for c in combinations(DECK, 2)]
+    combos.sort(key=PREFLOP.get)
+    first, last = {}, {}
+    for i, k in enumerate(combos):
+        first.setdefault(k, i)
+        last[k] = i
+    return {k: (first[k] + last[k]) / 2 / len(combos) for k in first}
+
+
+PREFLOP_PCT = _preflop_percentiles()
+COMBO_PCT = {c: PREFLOP_PCT[hand_key(c)] for c in combinations(DECK, 2)}
+
+
+def strength_percentiles(board, combos):
+    """Rank every possible opponent holding by its made hand on this board."""
+    scores = [evaluate(list(c) + board) for c in combos]
+    order = sorted(range(len(combos)), key=scores.__getitem__)
+    pct = [0.0] * len(combos)
+    for place, i in enumerate(order):
+        pct[i] = place / len(combos)
+    return pct
+
+
+def range_equity(hole, board, combos, weights, iters):
+    """Monte Carlo equity against a weighted opponent range."""
+    deck = [c for c in DECK if c not in hole and c not in board]
+    need = 5 - len(board)
+    total = 0.0
+    for opp in random.choices(combos, weights=weights, k=iters):
+        if need:
+            drawn = random.sample(deck, need + 2)
+            full = board + [c for c in drawn if c not in opp][:need]
+        else:
+            full = board
+        mine, theirs = evaluate(hole + full), evaluate(list(opp) + full)
+        total += 1.0 if mine > theirs else 0.5 if mine == theirs else 0.0
+    return total / iters
 
 
 class Player(Bot):
 
-    # ------------------------------------------------------------------
-    # Setup
-    # ------------------------------------------------------------------
-    def __init__(self):
-        self._init_defaults()
-
-    def _init_defaults(self):
-        self.start_stack = 400
-        self.num_hands = 500
-        self.big_blind = 4
-        self.sec_per_iter = 0.00005       # measured and updated during the match
-        # opponent model (all counts are within this match only)
-        self.opp_raises = 0
-        self.opp_calls = 0
-        self.opp_checks = 0
-        self.opp_folds = 0
-        self.my_raises_answered = 0       # our raises the opponent has responded to
-        self.my_raises_folded = 0         # ...and how many of those they folded to
-
     def on_match_start(self, info):
-        self._init_defaults()
-        self.start_stack = info.starting_stack
-        self.num_hands = info.num_hands
-        self.big_blind = info.big_blind
+        self.p = dict(PARAMS)
+        self.folds = 0
+        self.faced = 0
+        self._pct = {}
 
     def on_hand_start(self, state):
-        pass
-
-    # ------------------------------------------------------------------
-    # Main entry point: never crashes, never returns an illegal action
-    # ------------------------------------------------------------------
-    def get_action(self, state):
-        try:
-            action = self._decide(state)
-        except Exception:
-            action = None
-        return self._legalize(action, state)
-
-    def _legalize(self, action, state):
-        legal = state.legal_actions
-        fallback = Check() if Check in legal else Fold()
-        if action is None:
-            return fallback
-        if isinstance(action, Raise):
-            if Raise not in legal:
-                return Call() if Call in legal else fallback
-            try:
-                amount = int(round(action.amount))
-            except Exception:
-                return fallback
-            amount = max(state.min_raise, min(state.max_raise, amount))
-            return Raise(amount)
-        if type(action) in legal:
-            return action
-        return fallback
-
-    # ------------------------------------------------------------------
-    # Decision logic
-    # ------------------------------------------------------------------
-    def _decide(self, state):
-        eq = self._equity(state)
-        facing = state.cost_to_call
-        legal = state.legal_actions
-
-        # Equity against a random hand is too optimistic when they bet.
-        adj = eq - self._discount(state) if facing > 0 else eq
-
-        # 1. Bluff when the opponent shows weakness
-        bluff = self._try_bluff(state, eq)
-        if bluff is not None:
-            return bluff
-
-        # 2. Nothing to pay: bet for value or check
-        if facing == 0:
-            if Raise in legal:
-                value = self._value_bet(state, eq)
-                if value is not None:
-                    return value
-            return Check()
-
-        # 3. Facing a bet: raise for value with a very strong hand
-        if Raise in legal:
-            value = self._value_raise(state, eq, adj)
-            if value is not None:
-                return value
-
-        # 4. Otherwise call only if calling beats folding (bounty included)
-        if self._call_is_profitable(state, adj):
-            return Call()
-        return Fold()
-
-    # ------------------------------------------------------------------
-    # Equity and time management
-    # ------------------------------------------------------------------
-    def _equity(self, state):
-        hands_left = max(1, self.num_hands - state.hand_number + 1)
-        decisions_left = hands_left * 2.5
-        budget = max(0.0, state.time_left - 3.0) * 0.85 / decisions_left
-        iters = int(budget / self.sec_per_iter) if self.sec_per_iter > 0 else 200
-        iters = max(15, min(300, iters))
-
-        t0 = time.perf_counter()
-        eq = estimate_equity(state.hole_cards, state.board, iters=iters)
-        dt = time.perf_counter() - t0
-        self.sec_per_iter = 0.8 * self.sec_per_iter + 0.2 * (dt / iters)
-        return eq
-
-    def _discount(self, state):
-        facing = state.cost_to_call
-        ratio = facing / max(1, state.pot - facing)          # bet size relative to pot
-        d = DISCOUNT_PER_POT * min(ratio, DISCOUNT_CAP)
-        # An opponent who raises constantly bets with many weak hands, so
-        # a bet from them says less about hand strength.
-        n = self.opp_raises + self.opp_calls + self.opp_checks
-        if n >= 30 and self.opp_raises / n > 0.40:
-            d *= 0.6
-        return d
-
-    # ------------------------------------------------------------------
-    # Bounty-aware expected value of calling vs folding
-    # ------------------------------------------------------------------
-    @staticmethod
-    def _bounty_amount(x):
-        return int(1.5 * x) + 10
-
-    def _p_opp_bounty(self, state, cards_to_come):
-        """Chance the opponent's (unknown, uniform) bounty rank is in their hand
-        or on the board, counting `cards_to_come` unseen cards still to arrive."""
-        board_ranks = len({c[0] for c in state.board})
-        p_board = board_ranks / 13.0
-        unseen = max(1, 52 - 2 - len(state.board))
-        p_miss_one = 1.0 - 4.0 / unseen
-        p_hit_rest = 1.0 - max(0.0, p_miss_one) ** cards_to_come
-        return p_board + (1.0 - p_board) * p_hit_rest
-
-    def _p_my_bounty_final(self, state):
-        if state.bounty_hit:
-            return 1.0
-        unseen = max(1, 52 - 2 - len(state.board))
-        cards_left = 5 - len(state.board)
-        return 1.0 - (1.0 - 4.0 / unseen) ** cards_left
-
-    def _call_is_profitable(self, state, eq):
-        cost = min(state.cost_to_call, state.my_stack)
-        my_in = self.start_stack - state.my_stack
-        opp_in = self.start_stack - state.opp_stack
-        my_after = my_in + cost
-        opp_eff = min(opp_in, my_after)          # unmatched chips are returned
-
-        # If we win: they pay what they put in (+ bounty bonus if ours hits)
-        p_me = self._p_my_bounty_final(state)
-        win = (1 - p_me) * opp_eff + p_me * self._bounty_amount(opp_eff)
-
-        # If we lose: we pay what we put in (+ bonus if theirs hits)
-        cards_left = 5 - len(state.board)
-        p_opp = self._p_opp_bounty(state, 2 + cards_left)
-        lose = (1 - p_opp) * my_after + p_opp * self._bounty_amount(my_after)
-
-        ev_call = eq * win - (1 - eq) * lose
-
-        # If we fold now they win the pot, and their bounty pays if it has hit
-        p_opp_now = self._p_opp_bounty(state, 2)
-        ev_fold = -((1 - p_opp_now) * my_in + p_opp_now * self._bounty_amount(my_in))
-        if my_in == 0:
-            ev_fold = 0.0
-        return ev_call > ev_fold
-
-    # ------------------------------------------------------------------
-    # Value betting
-    # ------------------------------------------------------------------
-    def _value_bet(self, state, eq):
-        bump = BOUNTY_BUMP if state.bounty_hit else 0.0
-        if state.street == "preflop":
-            # Big blind with the option: raise strong hands to 3 big blinds
-            if eq >= OPEN_RAISE_EQ + 0.02 - bump:
-                return Raise(3 * self.big_blind)
-            return None
-        if eq >= 0.78 - bump:
-            frac = 0.80
-        elif eq >= 0.65 - bump:
-            frac = 0.55
-        elif eq >= 0.58 - bump:
-            frac = 0.33
-        else:
-            return None
-        return Raise(state.my_bet + int(frac * state.pot))
-
-    def _value_raise(self, state, eq, adj):
-        bump = BOUNTY_BUMP if state.bounty_hit else 0.0
-        mine = self._count(state, "me", "raise")
-        if state.street == "preflop":
-            if state.opp_bet <= self.big_blind:
-                # They only posted / completed the blind: open-raise strong hands
-                if eq >= OPEN_RAISE_EQ - bump and mine == 0:
-                    return Raise(3 * self.big_blind)
-                return None
-            if adj >= PREFLOP_RERAISE_EQ - bump and mine == 0:
-                return Raise(3 * state.opp_bet)
-            return None
-        # Post-flop: one value raise per street, no endless raising wars
-        mine_street = self._count(state, "me", "raise", street=state.street)
-        if adj >= POSTFLOP_RERAISE_EQ - bump and mine_street == 0:
-            pot_after_call = state.pot + state.cost_to_call
-            return Raise(state.opp_bet + int(0.75 * pot_after_call))
-        return None
-
-    # ------------------------------------------------------------------
-    # Bluffing (when the opponent bets small or checks)
-    # ------------------------------------------------------------------
-    def _fold_rate(self):
-        # Laplace-style estimate with a prior of 40% folds worth 5 observations
-        return (self.my_raises_folded + 2.0) / (self.my_raises_answered + 5.0)
-
-    def _try_bluff(self, state, eq):
-        if state.street == "preflop" or Raise not in state.legal_actions:
-            return None
-        if eq >= BLUFF_MAX_EQ:
-            return None                                   # keep showdown value
-        facing = state.cost_to_call
-
-        # The opponent must look weak: they checked, or made a small bet
-        if facing == 0:
-            if self._count(state, "opp", "check", street=state.street) == 0:
-                return None                               # we act first: no information
-        else:
-            ratio = facing / max(1, state.pot - facing)
-            if ratio > BLUFF_SMALL_BET:
-                return None                               # a big bet means strength
-        if self._count(state, "me", "raise", street=state.street) > 0:
-            return None                                   # one bluff per street
-
-        # How often to bluff
-        fold_rate = self._fold_rate()
-        enough = self.my_raises_answered >= BLUFF_MIN_SAMPLE
-        prob = BLUFF_BASE
-        if enough:
-            if fold_rate > 0.50:
-                prob = 0.30
-            elif fold_rate < 0.25:
-                prob = 0.03
-        if state.bounty_hit:
-            prob += 0.10
-        if random.random() > prob:
-            return None
-
-        # Size: half the pot when betting, 40% of the pot on top of a call when raising
-        pot_after_call = state.pot + facing
-        frac = 0.5 if facing == 0 else 0.4
-        raise_to = int(state.opp_bet + frac * pot_after_call)
-        raise_to = max(state.min_raise, min(state.max_raise, raise_to))
-        risk = raise_to - state.my_bet
-        if risk <= 0 or risk > BLUFF_MAX_STACK_FRAC * state.my_stack:
-            return None
-
-        # Break-even check: they must fold more often than risk / (pot + risk)
-        needed_fold = risk / (state.pot + risk)
-        if enough and fold_rate < needed_fold - 0.05:
-            return None
-        return Raise(raise_to)
-
-    # ------------------------------------------------------------------
-    # Helpers and opponent tracking
-    # ------------------------------------------------------------------
-    @staticmethod
-    def _count(state, who, action, street=None):
-        return sum(1 for (s, w, a, _) in state.history
-                   if w == who and a == action and (street is None or s == street))
+        self._pct = {}
 
     def on_hand_end(self, result):
+        # How often does the opponent fold when we bet or raise?
+        pending = False
+        for _street, who, action, _amount in result.history:
+            if who == "me":
+                pending = action == "raise"
+            elif pending:
+                self.faced += 1
+                self.folds += action == "fold"
+                pending = False
+
+    def get_action(self, state):
         try:
-            h = result.history
-            for i, (street, who, action, amount) in enumerate(h):
-                if who == "opp":
-                    if action == "raise":
-                        self.opp_raises += 1
-                    elif action == "call":
-                        self.opp_calls += 1
-                    elif action == "check":
-                        self.opp_checks += 1
-                    elif action == "fold":
-                        self.opp_folds += 1
-                elif who == "me" and action == "raise":
-                    # how did they answer our raise?
-                    if i + 1 < len(h) and h[i + 1][0] == street and h[i + 1][1] == "opp":
-                        self.my_raises_answered += 1
-                        if h[i + 1][2] == "fold":
-                            self.my_raises_folded += 1
+            return self._decide(state)
         except Exception:
-            pass
+            # A crash would disable the bot for the whole match.
+            return Check() if Check in state.legal_actions else Fold()
+
+    # -- opponent range ------------------------------------------------
+
+    def _range(self, state):
+        p = self.p
+        known = set(state.hole_cards) | set(state.board)
+        combos = list(combinations([c for c in DECK if c not in known], 2))
+        weights = [1.0] * len(combos)
+        sizes = {"preflop": 0, "flop": 3, "turn": 4, "river": 5}
+        raises_seen = {}
+        for street, who, action, _amount in state.history:
+            if who != "opp" or action == "fold":
+                if action == "raise":
+                    raises_seen[street] = raises_seen.get(street, 0) + 1
+                continue
+            if action == "check":
+                if street == "preflop":
+                    continue
+                cut, keep, above = p["check_cut"], p["check_keep"], True
+            else:
+                kind = "pre_" if street == "preflop" else "post_"
+                cut = p[kind + action]
+                if action == "raise" and raises_seen.get(street):
+                    cut += p["reraise"]        # a re-raise means more
+                keep, above = p["bluff_keep"], False
+            if action == "raise":
+                raises_seen[street] = raises_seen.get(street, 0) + 1
+            if street == "preflop":
+                pct = [COMBO_PCT[c] for c in combos]
+            else:
+                if street not in self._pct:
+                    board = state.board[:sizes[street]]
+                    self._pct[street] = dict(zip(combos, strength_percentiles(board, combos)))
+                pct = [self._pct[street][c] for c in combos]
+            for i, x in enumerate(pct):
+                if (x > cut) if above else (x < cut):
+                    weights[i] *= keep
+        return combos, weights
+
+    def _equity(self, state):
+        t = state.time_left
+        iters = 350 if t > 30 else 200 if t > 15 else 80 if t > 4 else 25
+        combos, weights = self._range(state)
+        return range_equity(state.hole_cards, state.board, combos, weights, iters)
+
+    # -- decisions -----------------------------------------------------
+
+    def _raise(self, state, fraction):
+        pot = state.pot + state.cost_to_call
+        total = state.my_bet + state.cost_to_call + int(round(fraction * pot))
+        return Raise(max(state.min_raise, min(state.max_raise, total)))
+
+    def _decide(self, state):
+        p = self.p
+        legal = state.legal_actions
+        equity = self._equity(state)
+        can_raise = Raise in legal
+        preflop = not state.board
+        fold_rate = (self.folds + 2) / (self.faced + 6)
+        bluff_scale = max(0.0, fold_rate - p["bluff_floor"]) * 3
+        boost = p["bounty_boost"] if state.bounty_hit else 0.0
+        cost = state.cost_to_call
+
+        if cost == 0:
+            if can_raise:
+                if equity > p["pre_value" if preflop else "value"] - boost:
+                    big = equity > p["big"]
+                    return self._raise(state, p["size_big" if big else "size_value"])
+                if random.random() < p["bluff"] * bluff_scale:
+                    return self._raise(state, p["size_bluff"])
+            return Check()
+
+        # Extra chips we collect if we win with our bounty card showing.
+        extra = 0.25 * (state.pot + cost) + 10 if state.bounty_hit else 0
+        price = cost / (state.pot + cost + extra)
+        committed = cost / max(1, state.my_stack)
+
+        if can_raise and equity > p["pre_raise" if preflop else "raise"] - boost:
+            return self._raise(state, p["size_raise"])
+        margin = p["pre_margin" if preflop else "margin"] + p["stack_margin"] * min(1.0, committed)
+        if Call in legal and equity > price + margin:
+            return Call()
+        if can_raise and committed < 0.2 and random.random() < p["bluff_raise"] * bluff_scale:
+            return self._raise(state, p["size_bluff"])
+        return Fold()
